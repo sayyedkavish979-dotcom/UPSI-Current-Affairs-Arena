@@ -1,0 +1,20 @@
+{
+  "name": "UPSI 2026 Current Affairs Arena",
+  "short_name": "UPSI Arena",
+  "description": "Listen-first Hinglish current affairs and bilingual UPSI MCQ practice.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#020B2B",
+  "theme_color": "#020B2B",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "./up-police-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
