@@ -8,14 +8,14 @@
   const EXAM_DATE_KEY = "upsiArenaExamDate";
   const LANG_KEY = "upsiArenaLang";
 
-  // ── Arena Registry (7 Modular Arenas) ──
+  // ── Arena Registry (7 Modular Arenas — Hinglish/English names) ──
   const ARENAS = [
     {
       id: "moolvidhi",
       num: "Arena 1",
       icon: "⚖️",
-      title: "Moolvidhi (Law)",
-      hindiTitle: "मूलविधि एवं दंड संहिता",
+      title: "Moolvidhi Arena",
+      hindiTitle: "BNS, BNSS, BSA, IT Act, Traffic, Women/Child & Land Laws",
       desc: "BNS, BNSS, BSA, IT Act, Motor Vehicles, Women/Child & UP Land Laws with Hindi-English MCQs.",
       tags: ["BNS", "BNSS", "BSA", "IT Act", "Traffic", "Women/Child Laws", "Land Laws"],
       subTabs: null,
@@ -26,8 +26,8 @@
       id: "polity",
       num: "Arena 2",
       icon: "🏛️",
-      title: "Samvidhan & Polity",
-      hindiTitle: "भारतीय संविधान एवं राजव्यवस्था",
+      title: "Samvidhan & Polity Arena",
+      hindiTitle: "Preamble, Rights, DPSP, Parliament, Judiciary & Amendments",
       desc: "Preamble, Fundamental Rights, DPSP, Parliament, President, Judiciary, Writs & Amendments.",
       tags: ["Constitutional Framework", "Fundamental Rights & DPSP", "Parliament & President", "Judiciary & Writs", "Panchayati Raj"],
       subTabs: null,
@@ -38,8 +38,8 @@
       id: "history-up",
       num: "Arena 3",
       icon: "🏰",
-      title: "History & UP Special",
-      hindiTitle: "इतिहास एवं उत्तर प्रदेश विशेष",
+      title: "History & UP Special Arena",
+      hindiTitle: "Indian History | UP Special GK & Culture",
       desc: "Two internal sub-tabs: Indian History (Ancient to Freedom Struggle) & UP Special GK.",
       tags: ["History", "UP Special", "2 Sub-Tabs"],
       subTabs: ["History", "UP Special"],
@@ -50,8 +50,8 @@
       id: "geography",
       num: "Arena 4",
       icon: "🗺️",
-      title: "Geography",
-      hindiTitle: "भारत एवं विश्व का भूगोल",
+      title: "Geography Arena",
+      hindiTitle: "Physical Geography, Rivers, Lakes, Soils, Monsoon & Parks",
       desc: "IST, Atmosphere, Indian Rivers, Lakes, Soils, Monsoon, National Parks & Mountain Passes.",
       tags: ["Physical Geography", "Indian Rivers & Lakes", "Climate & Soils", "National Parks"],
       subTabs: null,
@@ -62,8 +62,8 @@
       id: "economy",
       num: "Arena 5",
       icon: "📈",
-      title: "Economy",
-      hindiTitle: "भारतीय अर्थव्यवस्था",
+      title: "Economy Arena",
+      hindiTitle: "RBI, Inflation, Budget, GST, Five-Year Plans & NABARD",
       desc: "RBI & Monetary Policy, CPI/Inflation, Budget, GST, Five-Year Plans, NITI Aayog & NABARD.",
       tags: ["Inflation & RBI", "Budget & Taxation", "Five-Year Plans & NITI", "Agriculture & Banking"],
       subTabs: null,
@@ -74,8 +74,8 @@
       id: "science",
       num: "Arena 6",
       icon: "🔬",
-      title: "General Science",
-      hindiTitle: "सामान्य विज्ञान (भौतिक, रसायन, जीव)",
+      title: "General Science Arena",
+      hindiTitle: "Physics | Chemistry | Biology Chapter-Wise Drills",
       desc: "Three internal sub-tabs: Physics, Chemistry & Biology — each with chapter-wise drills.",
       tags: ["Physics", "Chemistry", "Biology", "3 Sub-Tabs"],
       subTabs: ["Physics", "Chemistry", "Biology"],
@@ -86,8 +86,8 @@
       id: "tests-pyq",
       num: "Arena 7",
       icon: "🎯",
-      title: "Full Combine Test & PYQ Vault",
-      hindiTitle: "पूर्ण मिश्रित टेस्ट एवं विगत वर्ष प्रश्न",
+      title: "Full Combine Test & PYQ Arena",
+      hindiTitle: "Part A: 40Q / 40 Min Mock | Part B: All-Subject PYQ Vault",
       desc: "Part A: Full Combine Test MCQ (40Q / 40 min mock style) • Part B: All-Subject PYQ Only Vault.",
       tags: ["Part A: 40Q / 40 Min Mock", "Part B: All-Subject PYQ Vault"],
       subTabs: ["Combine Test", "PYQ Vault"],
@@ -866,7 +866,58 @@
       renderCurrentMode();
     }
 
-    // ── Mode 1: Listen Briefing ──
+  // ── Bilingual Field Accessors (with fallback for single-language items) ──
+  function getBi(item, base) {
+    const en = item[base + "_en"] || item[base] || "";
+    const hi = item[base + "_hi"] || item[base] || en;
+    return { en: en || hi, hi: hi || en };
+  }
+
+  function getOptionPair(item, idx) {
+    const en = (Array.isArray(item.options) && item.options[idx]) ? String(item.options[idx]) : "";
+    const hi = (Array.isArray(item.options_hi) && item.options_hi[idx]) ? String(item.options_hi[idx]) : en;
+    return { en: en || hi, hi: hi || en };
+  }
+
+  function renderBiTextHtml(en, hi, lang) {
+    const same = en.trim() === hi.trim();
+    if (same) {
+      return `<span class="bi-en">${escapeHtml(en)}</span>`;
+    }
+    return `
+      <span class="bi-en ${lang === "HI" ? "hidden" : ""}">${escapeHtml(en)}</span>
+      <span class="bi-hi ${lang === "EN" ? "hidden" : ""}">${escapeHtml(hi)}</span>
+    `;
+  }
+
+  function renderOptionTextHtml(en, hi, lang) {
+    const same = en.trim() === hi.trim();
+    if (same) {
+      return `<span class="opt-same">${escapeHtml(en)}</span>`;
+    }
+    return `
+      <span class="opt-en ${lang === "HI" ? "hidden" : ""}">${escapeHtml(en)}</span>
+      <span class="opt-sep ${lang !== "Both" ? "hidden" : ""}">/</span>
+      <span class="opt-hi ${lang === "EN" ? "hidden" : ""}">${escapeHtml(hi)}</span>
+    `;
+  }
+
+  function applyLanguageUI(lang) {
+    document.querySelectorAll("[data-lang]").forEach((b) => {
+      b.classList.toggle("active", b.dataset.lang === lang);
+    });
+    document.querySelectorAll(".question-en, .bi-en, .opt-en").forEach((el) => {
+      el.classList.toggle("hidden", lang === "HI");
+    });
+    document.querySelectorAll(".question-hi, .bi-hi, .opt-hi").forEach((el) => {
+      el.classList.toggle("hidden", lang === "EN");
+    });
+    document.querySelectorAll(".opt-sep").forEach((el) => {
+      el.classList.toggle("hidden", lang !== "Both");
+    });
+  }
+
+  // ── Mode 1: Listen Briefing ──
     function renderListen() {
       const items = getFilteredItems();
       $("listenCount").textContent = `${items.length} briefing item${items.length === 1 ? "" : "s"}`;
@@ -886,7 +937,7 @@
               ${isDone ? '<span class="badge done-badge">✓ Done</span>' : ""}
               <span class="speaking-indicator">● Speaking...</span>
             </div>
-            <h3>${escapeHtml(item.q_en)}</h3>
+            <h3>${renderBiTextHtml(item.q_en || item.q_hi || "", item.q_hi || item.q_en || "", state.language)}</h3>
             <p class="briefing">${escapeHtml(item.voiceHinglish)}</p>
             <div class="card-actions">
               <button class="btn small primary" type="button" data-play="${escapeHtml(item.id)}">▶ Play This</button>
@@ -1002,12 +1053,16 @@
       showToast("Saved session cleared.");
     }
 
-    // ── Shared Quiz Card HTML ──
+    // ── Shared Bilingual Quiz Card HTML ──
     function renderQuizCardHtml(item, idx, savedAns, isRedZone = false) {
       const answered = savedAns !== undefined && savedAns !== null;
       const wasCorrect = answered && savedAns === item.answerIndex;
       const cardClasses = ["quiz-card"];
       if (answered) cardClasses.push(wasCorrect ? "is-correct" : "is-wrong");
+
+      const note = getBi(item, "note");
+      const exp = getBi(item, "explanation");
+      const trick = getBi(item, "trick");
 
       return `
         <article class="${cardClasses.join(" ")}" data-id="${escapeHtml(item.id)}" ${answered ? 'data-answered="true"' : ""}>
@@ -1023,22 +1078,23 @@
               <button type="button" class="${state.language === "EN" ? "active" : ""}" data-lang="EN">EN</button>
             </div>
           </div>
-          <p class="question-en ${state.language === "HI" ? "hidden" : ""}">${escapeHtml(item.q_en)}</p>
-          <p class="question-hi ${state.language === "EN" ? "hidden" : ""}">${escapeHtml(item.q_hi)}</p>
+          <p class="question-en ${state.language === "HI" ? "hidden" : ""}">${escapeHtml(item.q_en || item.q_hi || "")}</p>
+          <p class="question-hi ${state.language === "EN" ? "hidden" : ""}">${escapeHtml(item.q_hi || item.q_en || "")}</p>
           <div class="options">
-            ${item.options.map((opt, optIdx) => {
+            ${item.options.map((_, optIdx) => {
+              const pair = getOptionPair(item, optIdx);
               let cls = "option";
               if (answered) {
                 if (optIdx === item.answerIndex) cls += " correct";
                 else if (optIdx === savedAns && !wasCorrect) cls += " wrong";
               }
-              return `<button class="${cls}" type="button" ${answered ? "disabled" : ""} data-answer="${optIdx}" data-id="${escapeHtml(item.id)}" data-zone="${isRedZone ? "redzone" : "practice"}">${String.fromCharCode(65 + optIdx)}. ${escapeHtml(opt)}</button>`;
+              return `<button class="${cls}" type="button" ${answered ? "disabled" : ""} data-answer="${optIdx}" data-id="${escapeHtml(item.id)}" data-zone="${isRedZone ? "redzone" : "practice"}">${String.fromCharCode(65 + optIdx)}. ${renderOptionTextHtml(pair.en, pair.hi, state.language)}</button>`;
             }).join("")}
           </div>
           <div class="feedback ${answered ? "show" : ""}">
-            ${item.note ? `<p><strong>📌 Quick Note:</strong> ${escapeHtml(item.note)}</p>` : ""}
-            <p><strong>Explanation:</strong> ${escapeHtml(item.explanation)}</p>
-            <p class="trick-line"><strong>⚡ Memory Trick:</strong> ${escapeHtml(item.trick)}</p>
+            ${(note.en || note.hi) ? `<div class="bi-block"><strong>📌 Quick Note:</strong> ${renderBiTextHtml(note.en, note.hi, state.language)}</div>` : ""}
+            <div class="bi-block"><strong>Explanation:</strong> ${renderBiTextHtml(exp.en, exp.hi, state.language)}</div>
+            <div class="bi-block trick-line"><strong>⚡ Memory Trick:</strong> ${renderBiTextHtml(trick.en, trick.hi, state.language)}</div>
             <button class="btn small" type="button" data-read="${escapeHtml(item.id)}">🔊 Read Explanation</button>
           </div>
         </article>
@@ -1205,28 +1261,40 @@
       $("openRedZoneFromResultBtn")?.addEventListener("click", () => setMode("redzone"));
     }
 
-    // ── Mode 3: Quick Revision Notes ──
+    // ── Mode 3: Quick Revision Notes (Strictly Bilingual) ──
     function renderNotes() {
       const items = getFilteredItems();
       $("notesCount").textContent = `${items.length} note${items.length === 1 ? "" : "s"}`;
       const list = $("notesList");
+      applyLanguageUI(state.language);
       if (!items.length) {
         list.innerHTML = '<div class="empty">No notes match this filter.</div>';
         return;
       }
       list.innerHTML = items.map((item) => {
         const isDone = progress.readItems.includes(item.id);
+        const note = getBi(item, "note");
+        const exp = getBi(item, "explanation");
+        const trick = getBi(item, "trick");
+        const ansPair = getOptionPair(item, item.answerIndex);
         return `
           <article class="note-card ${isDone ? "completed" : ""}">
-            <div class="meta">
-              <span class="badge section-tag">${escapeHtml(item.section)}</span>
-              <span class="badge">${escapeHtml(item.chapter)}</span>
-              ${item.isPYQ ? `<span class="badge pyq">${escapeHtml(item.pyqYear || "PYQ")}</span>` : ""}
+            <div class="note-head-row">
+              <div class="meta">
+                <span class="badge section-tag">${escapeHtml(item.section)}</span>
+                <span class="badge">${escapeHtml(item.chapter)}</span>
+                ${item.isPYQ ? `<span class="badge pyq">${escapeHtml(item.pyqYear || "PYQ")}</span>` : ""}
+              </div>
+              <div class="lang-toggle" aria-label="Card language">
+                <button type="button" class="${state.language === "Both" ? "active" : ""}" data-lang="Both">Both</button>
+                <button type="button" class="${state.language === "HI" ? "active" : ""}" data-lang="HI">HI</button>
+                <button type="button" class="${state.language === "EN" ? "active" : ""}" data-lang="EN">EN</button>
+              </div>
             </div>
-            <h3>${escapeHtml(item.q_en)}</h3>
-            <p class="note-body"><strong>📌 Quick Note:</strong> ${escapeHtml(item.note || item.explanation)}</p>
-            <p class="note-body" style="margin-top:6px"><strong>Answer:</strong> ${escapeHtml(item.options[item.answerIndex])}</p>
-            <p class="note-trick"><strong>⚡ Memory Trick:</strong> ${escapeHtml(item.trick)}</p>
+            <h3>${renderBiTextHtml(item.q_en || item.q_hi || "", item.q_hi || item.q_en || "", state.language)}</h3>
+            <div class="note-body bi-block"><strong>📌 Quick Note:</strong> ${renderBiTextHtml(note.en || exp.en, note.hi || exp.hi, state.language)}</div>
+            <div class="note-body bi-block"><strong>✅ Answer:</strong> ${renderOptionTextHtml(ansPair.en, ansPair.hi, state.language)}</div>
+            <div class="note-trick"><strong>⚡ Memory Trick:</strong> ${renderBiTextHtml(trick.en, trick.hi, state.language)}</div>
             <div class="card-actions">
               <button class="btn small" type="button" data-read-note="${escapeHtml(item.id)}">🔊 Read Note</button>
               <button class="btn small" type="button" data-mark-read="${escapeHtml(item.id)}">${isDone ? "✓ Completed" : "○ Mark Revised"}</button>
@@ -1378,7 +1446,11 @@
       if (readBtn) {
         const item = getItemById(readBtn.dataset.read);
         if (item) {
-          const text = `${item.q_en}. Correct answer: ${item.options[item.answerIndex]}. Explanation: ${item.explanation}`;
+          const exp = getBi(item, "explanation");
+          const ansPair = getOptionPair(item, item.answerIndex);
+          const text = state.language === "HI"
+            ? `${item.q_hi || item.q_en}. सही उत्तर: ${ansPair.hi}. व्याख्या: ${exp.hi}`
+            : `${item.q_en || item.q_hi}. Correct answer: ${ansPair.en}. Explanation: ${exp.en}`;
           speak(text, null, null);
         }
         return;
@@ -1388,7 +1460,11 @@
       if (readNoteBtn) {
         const item = getItemById(readNoteBtn.dataset.readNote);
         if (item) {
-          const text = `${item.note || item.explanation}. Memory trick: ${item.trick}`;
+          const note = getBi(item, "note");
+          const trick = getBi(item, "trick");
+          const text = state.language === "HI"
+            ? `${note.hi}. ट्रिक: ${trick.hi}`
+            : `${note.en}. Memory trick: ${trick.en}`;
           speak(text, null, null);
         }
         return;
@@ -1398,11 +1474,8 @@
       if (langBtn) {
         state.language = langBtn.dataset.lang;
         localStorage.setItem(LANG_KEY, state.language);
-        document.querySelectorAll(".quiz-card").forEach((card) => {
-          card.querySelectorAll("[data-lang]").forEach((b) => b.classList.toggle("active", b.dataset.lang === state.language));
-          card.querySelector(".question-en")?.classList.toggle("hidden", state.language === "HI");
-          card.querySelector(".question-hi")?.classList.toggle("hidden", state.language === "EN");
-        });
+        applyLanguageUI(state.language);
+        showToast(`Language: ${state.language}`);
         return;
       }
 

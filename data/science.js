@@ -13,10 +13,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "'Light Year' is a standard SI/astronomical unit used to measure which physical quantity?",
     q_hi: "'प्रकाश वर्ष' (Light Year) निम्नलिखित में से किस भौतिक राशि को मापने की इकाई है?",
     options: ["Time", "Speed of Light", "Distance", "Brightness of Stars"],
+    options_hi: ["समय", "प्रकाश की चाल", "दूरी", "तारों की चमक"],
     answerIndex: 2,
-    note: "1 Light Year ≈ 9.46 × 10¹⁵ meters (distance). 1 Parsec ≈ 3.26 Light Years (largest unit of distance). SI unit of Force = Newton; Work/Energy = Joule; Power = Watt.",
-    explanation: "A light year is the distance light travels in a vacuum in one Julian year (~9.46 trillion km), used to express astronomical distances.",
-    trick: "Year dekh kar Time mat lagana! Light Year = Long Distance."
+    note_en: "1 Light Year ≈ 9.46 × 10¹⁵ meters (distance). 1 Parsec ≈ 3.26 Light Years (largest unit of distance). SI unit of Force = Newton; Work/Energy = Joule; Power = Watt.",
+    note_hi: "1 प्रकाश वर्ष ≈ 9.46 × 10¹⁵ मीटर (दूरी)। 1 पारसेक ≈ 3.26 प्रकाश वर्ष (दूरी की सबसे बड़ी इकाई)। बल = न्यूटन; कार्य/ऊर्जा = जूल; शक्ति = वाट।",
+    explanation_en: "A light year is the distance light travels in a vacuum in one Julian year (~9.46 trillion km), used to express astronomical distances.",
+    explanation_hi: "निर्वात में प्रकाश द्वारा एक वर्ष में तय की गई दूरी (~9.46 ट्रिलियन km) प्रकाश वर्ष कहलाती है; यह खगोलीय दूरी मापने की इकाई है।",
+    trick_en: "Don't be fooled by 'Year' — Light Year measures DISTANCE!",
+    trick_hi: "'वर्ष' देखकर समय मत लगाना! प्रकाश वर्ष = लंबी दूरी (Distance)।"
   },
   {
     id: "sci-phy-002",
@@ -29,10 +33,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "The working of a rocket is primarily based on which law of physics?",
     q_hi: "रॉकेट की कार्यप्रणाली मुख्य रूप से भौतिकी के किस नियम पर आधारित है?",
     options: ["Newton's First Law", "Newton's Second Law", "Newton's Third Law / Conservation of Momentum", "Ohm's Law"],
+    options_hi: ["न्यूटन का प्रथम नियम", "न्यूटन का द्वितीय नियम", "न्यूटन का तृतीय नियम / संवेग संरक्षण", "ओम का नियम"],
     answerIndex: 2,
-    note: "Newton's 1st Law = Inertia (seatbelt, shaking tree); 2nd Law = F=ma (catching cricket ball); 3rd Law = Action-Reaction (rocket, swimming, gun recoil).",
-    explanation: "As hot gases are expelled downward from the rocket nozzle (action), an equal and opposite thrust pushes the rocket upward (reaction), conserving momentum.",
-    trick: "Rocket ne gas feki neeche → khud gaya upar = 3rd Law (Action-Reaction)."
+    note_en: "Newton's 1st Law = Inertia (seatbelt, shaking tree); 2nd Law = F=ma (catching cricket ball); 3rd Law = Action-Reaction (rocket, swimming, gun recoil).",
+    note_hi: "न्यूटन का प्रथम नियम = जड़त्व (सीटबेल्ट); द्वितीय = F=ma (कैच पकड़ते समय हाथ पीछे खींचना); तृतीय = क्रिया-प्रतिक्रिया (रॉकेट, तैरना, बंदूक का झटका)।",
+    explanation_en: "As hot gases are expelled downward from the rocket nozzle (action), an equal and opposite thrust pushes the rocket upward (reaction), conserving momentum.",
+    explanation_hi: "रॉकेट के नीचे से तेज़ गैस निकलने (क्रिया) पर उसे बराबर व विपरीत धक्का ऊपर की ओर (प्रतिक्रिया) मिलता है, जो संवेग संरक्षण पर भी आधारित है।",
+    trick_en: "Gas goes down → Rocket goes up = Newton's 3rd Law.",
+    trick_hi: "गैस गई नीचे → रॉकेट गया ऊपर = तीसरा नियम (क्रिया-प्रतिक्रिया)!"
   },
   {
     id: "sci-phy-003",
@@ -45,10 +53,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "Which type of lens is used to correct Myopia (near-sightedness)?",
     q_hi: "निकट दृष्टि दोष (Myopia) को ठीक करने के लिए किस प्रकार के लेंस का उपयोग किया जाता है?",
     options: ["Convex lens", "Concave lens", "Cylindrical lens", "Plane mirror"],
+    options_hi: ["उत्तल लेंस (Convex)", "अवतल लेंस (Concave)", "बेलनाकार लेंस (Cylindrical)", "समतल दर्पण"],
     answerIndex: 1,
-    note: "Myopia (near-sightedness) → Concave lens (diverging). Hypermetropia (far-sightedness) → Convex lens (converging). Astigmatism → Cylindrical lens.",
-    explanation: "In myopia, distant objects focus in front of the retina. A concave (diverging) lens spreads light rays slightly so they focus accurately on the retina.",
-    trick: "M-C-H-V: Myopia → Concave; Hypermetropia → Convex."
+    note_en: "Myopia (near-sightedness) → Concave lens (diverging). Hypermetropia (far-sightedness) → Convex lens (converging). Astigmatism → Cylindrical lens.",
+    note_hi: "निकट दृष्टि दोष (Myopia) → अवतल लेंस (अपसारी)। दूर दृष्टि दोष (Hypermetropia) → उत्तल लेंस (अभिसारी)। अबिंदुकता → बेलनाकार लेंस।",
+    explanation_en: "In myopia, distant objects focus in front of the retina. A concave (diverging) lens spreads light rays slightly so they focus accurately on the retina.",
+    explanation_hi: "निकट दृष्टि दोष में दूर की वस्तु का प्रतिबिंब रेटिना के आगे बनता है। अवतल (अपसारी) लेंस किरणों को फैलाकर सही रेटिना पर केंद्रित करता है।",
+    trick_en: "M-C / H-V: Myopia → Concave; Hypermetropia → Convex.",
+    trick_hi: "निकट (3 अक्षर) → अवतल (4 अक्षर); दूर (2 अक्षर) → उत्तल (3 अक्षर)!"
   },
   {
     id: "sci-phy-004",
@@ -61,10 +73,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "Which metal is used as the filament in an incandescent electric bulb due to its very high melting point?",
     q_hi: "अत्यधिक उच्च गलनांक के कारण विद्युत बल्ब के फिलामेंट में किस धातु का उपयोग किया जाता है?",
     options: ["Copper", "Nichrome", "Tungsten", "Aluminium"],
+    options_hi: ["तांबा (Copper)", "नाइक्रोम (Nichrome)", "टंगस्टन (Tungsten)", "एल्यूमीनियम"],
     answerIndex: 2,
-    note: "Tungsten (W, melting point ~3422°C) = Bulb filament. Nichrome = Heater coil. Fuse wire = Tin + Lead alloy (low melting point, high resistance).",
-    explanation: "Tungsten has the highest melting point among pure metals, allowing it to glow white-hot without melting inside an inert gas-filled bulb.",
-    trick: "Bulb = Tungsten (T se Tej Roshni); Heater = Nichrome."
+    note_en: "Tungsten (W, melting point ~3422°C) = Bulb filament. Nichrome = Heater coil. Fuse wire = Tin + Lead alloy (low melting point, high resistance).",
+    note_hi: "टंगस्टन (W, गलनांक ~3422°C) = बल्ब फिलामेंट। नाइक्रोम = हीटर कॉइल। फ्यूज़ तार = टिन + सीसा मिश्रधातु (कम गलनांक, उच्च प्रतिरोध)।",
+    explanation_en: "Tungsten has the highest melting point among pure metals, allowing it to glow white-hot without melting inside an inert gas-filled bulb.",
+    explanation_hi: "शुद्ध धातुओं में टंगस्टन का गलनांक सर्वाधिक होता है, जिससे वह निष्क्रिय गैस भरे बल्ब में बिना पिघले श्वेत-तप्त होकर प्रकाश देता है।",
+    trick_en: "Bulb → Tungsten (W); Heater → Nichrome.",
+    trick_hi: "बल्ब = टंगस्टन (T से तेज रोशनी); हीटर = नाइक्रोम।"
   },
 
   // ── Internal Sub-Tab 2: Chemistry ──
@@ -79,10 +95,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "What is the normal pH value of healthy human blood?",
     q_hi: "स्वस्थ मानव रक्त का सामान्य pH मान कितना होता है?",
     options: ["6.4 (Slightly Acidic)", "7.0 (Neutral)", "7.4 (Slightly Basic)", "8.5 (Strongly Basic)"],
+    options_hi: ["6.4 (हल्का अम्लीय)", "7.0 (उदासीन)", "7.4 (हल्का क्षारीय)", "8.5 (प्रबल क्षारीय)"],
     answerIndex: 2,
-    note: "pH Scale (0–14, by Sørensen): <7 Acidic, =7 Neutral, >7 Basic. Human blood = 7.4; Gastric juice (HCl) ≈ 1.5–2; Milk ≈ 6.5; Tear ≈ 7.4.",
-    explanation: "Healthy human arterial blood is tightly regulated between pH 7.35 and 7.45, averaging 7.4 (slightly alkaline).",
-    trick: "Blood = 7.4 (Saccha khoon 7.4 — 'Saath-Chaar' yaad rakho!)."
+    note_en: "pH Scale (0–14, by Sørensen): <7 Acidic, =7 Neutral, >7 Basic. Human blood = 7.4; Gastric juice (HCl) ≈ 1.5–2; Milk ≈ 6.5; Tear ≈ 7.4.",
+    note_hi: "pH स्केल (0–14, सोरेनसन): <7 अम्लीय, =7 उदासीन, >7 क्षारीय। मानव रक्त = 7.4; जठर रस ≈ 1.5–2; दूध ≈ 6.5; आँसू ≈ 7.4।",
+    explanation_en: "Healthy human arterial blood is tightly regulated between pH 7.35 and 7.45, averaging 7.4 (slightly alkaline).",
+    explanation_hi: "स्वस्थ मानव रक्त का pH मान 7.35 से 7.45 के बीच नियंत्रित रहता है, जो औसतन 7.4 (हल्का क्षारीय) होता है।",
+    trick_en: "Blood = 7.4 (slightly alkaline; neutral water = 7.0).",
+    trick_hi: "रक्त (Blood) = 7.4 ('सच्चा खून 7-4') — हल्का क्षारीय!"
   },
   {
     id: "sci-che-002",
@@ -95,10 +115,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "What is the chemical name of 'Baking Soda' (NaHCO₃)?",
     q_hi: "'बेकिंग सोडा' (NaHCO₃) का रासायनिक नाम क्या है?",
     options: ["Sodium Carbonate", "Sodium Bicarbonate", "Calcium Carbonate", "Sodium Hydroxide"],
+    options_hi: ["सोडियम कार्बोनेट", "सोडियम बाईकार्बोनेट", "कैल्शियम कार्बोनेट", "सोडियम हाइड्रॉक्साइड"],
     answerIndex: 1,
-    note: "Baking Soda = NaHCO₃ (Sodium Bicarbonate); Washing Soda = Na₂CO₃·10H₂O (Sodium Carbonate); Bleaching Powder = CaOCl₂; Plaster of Paris = CaSO₄·½H₂O.",
-    explanation: "Sodium bicarbonate (NaHCO₃) releases carbon dioxide gas when heated or mixed with mild acid, making dough rise in baking.",
-    trick: "Khane wala (Baking) = 'Bi'-carbonate (B se Baking, B se Bi)!"
+    note_en: "Baking Soda = NaHCO₃ (Sodium Bicarbonate); Washing Soda = Na₂CO₃·10H₂O (Sodium Carbonate); Bleaching Powder = CaOCl₂; Plaster of Paris = CaSO₄·½H₂O.",
+    note_hi: "बेकिंग सोडा = NaHCO₃ (सोडियम बाईकार्बोनेट); धावन सोडा = Na₂CO₃·10H₂O (सोडियम कार्बोनेट); ब्लीचिंग पाउडर = CaOCl₂; POP = CaSO₄·½H₂O।",
+    explanation_en: "Sodium bicarbonate (NaHCO₃) releases carbon dioxide gas when heated or mixed with mild acid, making dough rise in baking.",
+    explanation_hi: "सोडियम बाईकार्बोनेट (NaHCO₃) गर्म करने पर CO₂ गैस छोड़ता है, जिससे बेकिंग में आटा/केक फूलता है।",
+    trick_en: "Baking = 'Bi'-carbonate (both start with 'B')!",
+    trick_hi: "बेकिंग सोडा (Baking) = 'बाई'-कार्बोनेट (दोनों 'B' से)!"
   },
   {
     id: "sci-che-003",
@@ -111,10 +135,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "'Dry Ice', commonly used in refrigeration and stage fog effects, is the solid form of:",
     q_hi: "'शुष्क बर्फ' (Dry Ice) वास्तव में किसका ठोस रूप होती है?",
     options: ["Nitrogen", "Carbon Dioxide", "Ammonia", "Oxygen"],
+    options_hi: ["नाइट्रोजन", "कार्बन डाइऑक्साइड (CO₂)", "अमोनिया", "ऑक्सीजन"],
     answerIndex: 1,
-    note: "Dry Ice = Solid CO₂ (sublimates directly from solid to gas). Laughing Gas = N₂O (Nitrous Oxide). Tear Gas = Chloropicrin / CS gas.",
-    explanation: "Solid carbon dioxide is called dry ice because at normal atmospheric pressure it undergoes sublimation directly into gas without melting into liquid.",
-    trick: "Dry Ice = Solid CO₂ (No Paani, Sirf Gas!)."
+    note_en: "Dry Ice = Solid CO₂ (sublimates directly from solid to gas). Laughing Gas = N₂O (Nitrous Oxide). Tear Gas = Chloropicrin / CS gas.",
+    note_hi: "शुष्क बर्फ = ठोस CO₂ (ऊर्ध्वपातन: ठोस से सीधे गैस)। हँसाने वाली गैस = N₂O (नाइट्रस ऑक्साइड)। अश्रु गैस = क्लोरोपिक्रिन / CS गैस।",
+    explanation_en: "Solid carbon dioxide is called dry ice because at normal atmospheric pressure it undergoes sublimation directly into gas without melting into liquid.",
+    explanation_hi: "ठोस कार्बन डाइऑक्साइड को शुष्क बर्फ कहते हैं क्योंकि यह सामान्य दाब पर द्रव बने बिना सीधे ठोस से गैस में बदल जाती है।",
+    trick_en: "Dry Ice = Solid CO₂ (no liquid water, pure gas).",
+    trick_hi: "शुष्क बर्फ = ठोस CO₂ (नो पानी, सीधे गैस)!"
   },
   {
     id: "sci-che-004",
@@ -127,10 +155,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "Brass (Peetal) is an alloy primarily made of which two metals?",
     q_hi: "पीतल (Brass) मुख्यतः किन दो धातुओं की मिश्रधातु है?",
     options: ["Copper and Tin", "Copper and Zinc", "Iron and Carbon", "Lead and Tin"],
+    options_hi: ["तांबा और टिन", "तांबा और जस्ता (ज़िंक)", "लोहा और कार्बन", "सीसा और टिन"],
     answerIndex: 1,
-    note: "Brass (Peetal) = Copper + Zinc (Cu + Zn). Bronze (Kaansa) = Copper + Tin (Cu + Sn). Solder = Lead + Tin (Pb + Sn).",
-    explanation: "Brass is an alloy of copper and zinc, prized for its acoustic properties, corrosion resistance, and bright gold-like appearance.",
-    trick: "PitaJi = Peetal (Taamba + Zinc)! Bronze mein 'Z' hai par metal 'T' (Tin) — ulta!"
+    note_en: "Brass (Peetal) = Copper + Zinc (Cu + Zn). Bronze (Kaansa) = Copper + Tin (Cu + Sn). Solder = Lead + Tin (Pb + Sn).",
+    note_hi: "पीतल (Brass) = तांबा + जस्ता (Cu + Zn)। कांसा (Bronze) = तांबा + टिन (Cu + Sn)। सोल्डर (टाँका) = सीसा + टिन (Pb + Sn)।",
+    explanation_en: "Brass is an alloy of copper and zinc, prized for its acoustic properties, corrosion resistance, and bright gold-like appearance.",
+    explanation_hi: "पीतल तांबे और जस्ते की मिश्रधातु है, जो चमक, संक्षारण प्रतिरोध और ध्वनि गुणों के लिए उपयोगी है।",
+    trick_en: "PitaJi = Peetal (Taamba + Zinc); Bronze = Copper + Tin.",
+    trick_hi: "'पिताजी' = पीतल (तांबा + ज़िंक)! कांसा = तांबा + टिन।"
   },
 
   // ── Internal Sub-Tab 3: Biology ──
@@ -145,10 +177,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "Which vitamin is essential for proper blood clotting in the human body?",
     q_hi: "मानव शरीर में रक्त का थक्का (Blood Clotting) जमने के लिए कौन सा विटामिन आवश्यक है?",
     options: ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin K"],
+    options_hi: ["विटामिन A", "विटामिन B12", "विटामिन C", "विटामिन K"],
     answerIndex: 3,
-    note: "Fat-soluble: A, D, E, K ('KEDA'). Water-soluble: B & C. Deficiency: A→Night blindness, B1→Beriberi, C→Scurvy, D→Rickets, K→Blood fails to clot.",
-    explanation: "Vitamin K (Phylloquinone) is required by the liver to synthesize prothrombin and other clotting factors needed to stop bleeding.",
-    trick: "K = 'K'lot (Clot) → Blood Clotting!"
+    note_en: "Fat-soluble: A, D, E, K ('KEDA'). Water-soluble: B & C. Deficiency: A→Night blindness, B1→Beriberi, C→Scurvy, D→Rickets, K→Blood fails to clot.",
+    note_hi: "वसा में घुलनशील: A, D, E, K ('कीड़ा')। जल में घुलनशील: B व C। कमी से रोग: A→रतौंधी, B1→बेरीबेरी, C→स्कर्वी, D→रिकेट्स, K→रक्त का थक्का न जमना।",
+    explanation_en: "Vitamin K (Phylloquinone) is required by the liver to synthesize prothrombin and other clotting factors needed to stop bleeding.",
+    explanation_hi: "विटामिन K (फिलोक्विनोन) यकृत को प्रोथ्रॉम्बिन जैसे थक्का जमाने वाले कारक बनाने के लिए आवश्यक है।",
+    trick_en: "Vitamin K = 'K'lot (Blood Clotting)!",
+    trick_hi: "विटामिन K = 'क्लॉट' (रक्त का थक्का जमाना)!"
   },
   {
     id: "sci-bio-002",
@@ -161,10 +197,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "Which cell organelle is famously known as the 'Powerhouse of the Cell'?",
     q_hi: "कोशिका के किस अंग को 'कोशिका का पावरहाउस' (ऊर्जा गृह) कहा जाता है?",
     options: ["Ribosome", "Golgi Apparatus", "Mitochondria", "Lysosome"],
+    options_hi: ["राइबोसोम", "गॉल्जी काय", "माइटोकॉन्ड्रिया", "लाइसोसोम"],
     answerIndex: 2,
-    note: "Mitochondria = Powerhouse (produces ATP). Ribosome = Protein factory. Lysosome = Suicidal bag. Nucleus = Brain of cell (discovered by Robert Brown).",
-    explanation: "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy.",
-    trick: "M = Mighty Powerhouse (Mitochondria); R = Ribosome (Protein banao)."
+    note_en: "Mitochondria = Powerhouse (produces ATP). Ribosome = Protein factory. Lysosome = Suicidal bag. Nucleus = Brain of cell (discovered by Robert Brown).",
+    note_hi: "माइटोकॉन्ड्रिया = पावरहाउस (ATP ऊर्जा)। राइबोसोम = प्रोटीन फैक्ट्री। लाइसोसोम = आत्महत्या की थैली। केंद्रक = कोशिका का मस्तिष्क (खोज: रॉबर्ट ब्राउन)।",
+    explanation_en: "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy.",
+    explanation_hi: "माइटोकॉन्ड्रिया कोशिकीय श्वसन द्वारा ATP के रूप में अधिकांश रासायनिक ऊर्जा उत्पन्न करता है, इसलिए इसे पावरहाउस कहते हैं।",
+    trick_en: "M = Mighty Powerhouse (Mitochondria); R = Ribosome (Protein).",
+    trick_hi: "माइटोकॉन्ड्रिया = 'M' से महा-शक्ति (ऊर्जा गृह / ATP)!"
   },
   {
     id: "sci-bio-003",
@@ -177,10 +217,14 @@ window.UPSI_DATA_BANK.science = [
     q_en: "Which blood group is known as the 'Universal Donor'?",
     q_hi: "किस रक्त समूह को 'सर्वदाता' (Universal Donor) कहा जाता है?",
     options: ["Group A", "Group B", "Group AB", "Group O"],
+    options_hi: ["समूह A", "समूह B", "समूह AB", "समूह O"],
     answerIndex: 3,
-    note: "ABO blood system discovered by Karl Landsteiner (1900). Universal Donor = O (specifically O⁻). Universal Recipient = AB (specifically AB⁺).",
-    explanation: "Type O negative red blood cells lack A, B, and Rh antigens, minimizing the risk of immune rejection when transfused into any recipient.",
-    trick: "O = 'All' ko de sakta hai (Donor); AB = 'A'nd 'B' dono se le sakta hai!"
+    note_en: "ABO blood system discovered by Karl Landsteiner (1900). Universal Donor = O (specifically O⁻). Universal Recipient = AB (specifically AB⁺).",
+    note_hi: "ABO रक्त समूह की खोज: कार्ल लैंडस्टीनर (1900)। सर्वदाता (Universal Donor) = O (विशेषतः O⁻)। सर्वग्राही (Universal Recipient) = AB (विशेषतः AB⁺)।",
+    explanation_en: "Type O negative red blood cells lack A, B, and Rh antigens, minimizing the risk of immune rejection when transfused into any recipient.",
+    explanation_hi: "O निगेटिव लाल रक्त कोशिकाओं पर A, B व Rh एंटीजन नहीं होते, इसलिए यह लगभग किसी भी व्यक्ति को चढ़ाया जा सकता है।",
+    trick_en: "O = Gives to All (Donor); AB = Accepts from Both A & B.",
+    trick_hi: "O = सबको दे सकता है (सर्वदाता); AB = सबसे ले सकता है (सर्वग्राही)!"
   },
   {
     id: "sci-bio-004",
@@ -193,9 +237,13 @@ window.UPSI_DATA_BANK.science = [
     q_en: "Insulin, the hormone that regulates blood glucose levels, is secreted by which organ?",
     q_hi: "रक्त में शर्करा (ग्लूकोज़) के स्तर को नियंत्रित करने वाला इंसुलिन हार्मोन किस अंग से स्रावित होता है?",
     options: ["Liver", "Pancreas", "Thyroid Gland", "Pituitary Gland"],
+    options_hi: ["यकृत (Liver)", "अग्न्याशय (Pancreas)", "थायरॉयड ग्रंथि", "पीयूष ग्रंथि (Pituitary)"],
     answerIndex: 1,
-    note: "Pancreas (Islets of Langerhans → Beta cells) secretes Insulin. Liver = Largest gland in body. Pituitary = Master gland. Thyroid = Largest endocrine gland.",
-    explanation: "The pancreas acts as both an exocrine and endocrine gland; its beta cells in the Islets of Langerhans secrete insulin to lower blood glucose.",
-    trick: "Diabetes → Pancreas (P se Sugar control = Insulin)."
+    note_en: "Pancreas (Islets of Langerhans → Beta cells) secretes Insulin. Liver = Largest gland in body. Pituitary = Master gland. Thyroid = Largest endocrine gland.",
+    note_hi: "अग्न्याशय (लैंगरहैंस द्वीपिका की बीटा कोशिकाएँ) इंसुलिन बनाती हैं। यकृत = सबसे बड़ी ग्रंथि। पीयूष = मास्टर ग्रंथि। थायरॉयड = सबसे बड़ी अंतःस्रावी ग्रंथि।",
+    explanation_en: "The pancreas acts as both an exocrine and endocrine gland; its beta cells in the Islets of Langerhans secrete insulin to lower blood glucose.",
+    explanation_hi: "अग्न्याशय एक मिश्रित ग्रंथि है; इसकी बीटा कोशिकाएँ इंसुलिन स्रावित करती हैं जो रक्त शर्करा को नियंत्रित करता है।",
+    trick_en: "Diabetes → Insulin → Pancreas ('P' protects against sugar spikes).",
+    trick_hi: "शुगर / डायबिटीज़ → इंसुलिन → अग्न्याशय (Pancreas)!"
   }
 ];

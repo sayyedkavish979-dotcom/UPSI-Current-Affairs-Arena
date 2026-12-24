@@ -13,10 +13,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which Constitutional Amendment Act added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble?",
     q_hi: "किस संविधान संशोधन अधिनियम द्वारा प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए?",
     options: ["24th Amendment, 1971", "42nd Amendment, 1976", "44th Amendment, 1978", "86th Amendment, 2002"],
+    options_hi: ["24वाँ संशोधन, 1971", "42वाँ संशोधन, 1976", "44वाँ संशोधन, 1978", "86वाँ संशोधन, 2002"],
     answerIndex: 1,
-    note: "42nd Amendment (1976) is called 'Mini-Constitution'. Preamble amended only once, adding Socialist, Secular, Integrity. Also added Fundamental Duties (Part IVA, Art 51A).",
-    explanation: "The 42nd Amendment Act of 1976 amended the Preamble for the first and only time, adding three words: Socialist, Secular, and Integrity.",
-    trick: "42 = S-S-I (Socialist, Secular, Integrity) — 4+2=6 letters logic ya 'Mini Constitution 1976'."
+    note_en: "42nd Amendment (1976) is called 'Mini-Constitution'. Preamble amended only once, adding Socialist, Secular, Integrity. Also added Fundamental Duties (Part IVA, Art 51A).",
+    note_hi: "42वाँ संशोधन (1976) 'मिनी संविधान' कहलाता है। प्रस्तावना में केवल एक बार संशोधन हुआ — समाजवादी, पंथनिरपेक्ष, अखंडता जोड़े गए। साथ ही मौलिक कर्तव्य (भाग IVA, अनुच्छेद 51A) जुड़े।",
+    explanation_en: "The 42nd Amendment Act of 1976 amended the Preamble for the first and only time, adding three words: Socialist, Secular, and Integrity.",
+    explanation_hi: "42वें संविधान संशोधन अधिनियम 1976 द्वारा प्रस्तावना में पहली और एकमात्र बार संशोधन कर समाजवादी, पंथनिरपेक्ष और अखंडता शब्द जोड़े गए।",
+    trick_en: "42nd (1976) = S-S-I (Socialist, Secular, Integrity) — Mini Constitution.",
+    trick_hi: "42वाँ संशोधन (1976) = 'मिनी संविधान' = S-S-I (समाजवादी, पंथनिरपेक्ष, अखंडता)।"
   },
   {
     id: "pol-fw-002",
@@ -29,10 +33,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "The Tenth Schedule of the Indian Constitution, relating to the Anti-Defection Law, was added by which amendment?",
     q_hi: "दल-बदल विरोधी कानून से संबंधित भारतीय संविधान की दसवीं अनुसूची किस संशोधन द्वारा जोड़ी गई थी?",
     options: ["44th Amendment, 1978", "52nd Amendment, 1985", "61st Amendment, 1989", "73rd Amendment, 1992"],
+    options_hi: ["44वाँ संशोधन, 1978", "52वाँ संशोधन, 1985", "61वाँ संशोधन, 1989", "73वाँ संशोधन, 1992"],
     answerIndex: 1,
-    note: "10th Schedule = Anti-Defection Law (52nd Amendment, 1985). Final authority to decide disqualification in House rests with Speaker/Chairman (subject to judicial review — Kihoto Hollohan case).",
-    explanation: "The 52nd Constitutional Amendment Act of 1985 inserted the Tenth Schedule containing provisions for disqualification of legislators on the ground of defection.",
-    trick: "10th Schedule = 'Das' = 'Dal-badal' (D for Das, D for Dal-badal); 52nd Amendment (5+2=7, 1985)."
+    note_en: "10th Schedule = Anti-Defection Law (52nd Amendment, 1985). Final authority to decide disqualification in House rests with Speaker/Chairman (subject to judicial review).",
+    note_hi: "10वीं अनुसूची = दल-बदल विरोधी कानून (52वाँ संशोधन, 1985)। सदन में अयोग्यता का निर्णय अध्यक्ष/सभापति लेते हैं (न्यायिक समीक्षा के अधीन)।",
+    explanation_en: "The 52nd Constitutional Amendment Act of 1985 inserted the Tenth Schedule containing provisions for disqualification of legislators on the ground of defection.",
+    explanation_hi: "52वें संविधान संशोधन अधिनियम 1985 द्वारा 10वीं अनुसूची जोड़ी गई, जिसमें दल-बदल के आधार पर सांसदों व विधायकों की अयोग्यता के नियम हैं।",
+    trick_en: "10th Schedule = 'Das' = 'Dal-badal' (Anti-Defection) via 52nd (1985).",
+    trick_hi: "10वीं अनुसूची = 'दस' = 'दल-बदल' कानून, 52वाँ संशोधन 1985!"
   },
 
   // ── Fundamental Rights & DPSP ──
@@ -47,10 +55,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which Article of the Indian Constitution was described by Dr. B.R. Ambedkar as the 'Heart and Soul' of the Constitution?",
     q_hi: "डॉ. बी.आर. अंबेडकर ने भारतीय संविधान के किस अनुच्छेद को संविधान की 'हृदय और आत्मा' कहा था?",
     options: ["Article 14", "Article 19", "Article 21", "Article 32"],
+    options_hi: ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
     answerIndex: 3,
-    note: "Article 32 = Supreme Court writs (Right to Constitutional Remedies). Article 226 = High Court writs (wider scope: covers both FR & legal rights).",
-    explanation: "Article 32 empowers citizens to directly approach the Supreme Court for enforcement of Fundamental Rights through five writs, making Fundamental Rights meaningful.",
-    trick: "32 = Daant bhi 32, aur bina dil-atma (Art 32) ke rights bekaar!"
+    note_en: "Article 32 = Supreme Court writs (Right to Constitutional Remedies). Article 226 = High Court writs (wider scope: covers both FR & legal rights).",
+    note_hi: "अनुच्छेद 32 = सुप्रीम कोर्ट रिट (संवैधानिक उपचारों का अधिकार)। अनुच्छेद 226 = हाई कोर्ट रिट (मौलिक व कानूनी दोनों अधिकारों पर व्यापक क्षेत्र)।",
+    explanation_en: "Article 32 empowers citizens to directly approach the Supreme Court for enforcement of Fundamental Rights through five writs, making Fundamental Rights meaningful.",
+    explanation_hi: "अनुच्छेद 32 नागरिकों को मौलिक अधिकारों के उल्लंघन पर सीधे सुप्रीम कोर्ट जाने और 5 प्रकार की रिट प्राप्त करने का अधिकार देता है, जिससे अन्य सभी अधिकार प्रभावी होते हैं।",
+    trick_en: "Article 32 = Heart & Soul (32 teeth protect health; Art 32 protects all rights).",
+    trick_hi: "अनुच्छेद 32 = जैसे 32 दांत ज़रूरी, वैसे ही संविधान की आत्मा है अनुच्छेद 32!"
   },
   {
     id: "pol-fr-002",
@@ -63,10 +75,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which Article of the Indian Constitution directs the State to endeavour to secure a Uniform Civil Code (UCC)?",
     q_hi: "भारतीय संविधान का कौन सा अनुच्छेद राज्य को समान नागरिक संहिता (UCC) लागू करने का निर्देश देता है?",
     options: ["Article 40", "Article 42", "Article 44", "Article 48"],
+    options_hi: ["अनुच्छेद 40", "अनुच्छेद 42", "अनुच्छेद 44", "अनुच्छेद 48"],
     answerIndex: 2,
-    note: "Important DPSP Articles: Art 40 = Village Panchayats; Art 44 = Uniform Civil Code; Art 48 = Agriculture & Cow slaughter; Art 50 = Separation of Judiciary & Executive; Art 51 = International Peace.",
-    explanation: "Article 44 in Part IV (DPSP) directs the State to secure for citizens a Uniform Civil Code throughout the territory of India.",
-    trick: "4 aur 4 ek jaise (Saman) = Article 44 = Saman Nagrik Sanhita (UCC)."
+    note_en: "Important DPSP Articles: Art 40 = Village Panchayats; Art 44 = Uniform Civil Code; Art 48 = Agriculture & Cow slaughter; Art 50 = Separation of Judiciary & Executive; Art 51 = International Peace.",
+    note_hi: "प्रमुख DPSP अनुच्छेद: 40 = ग्राम पंचायत; 44 = समान नागरिक संहिता (UCC); 48 = कृषि व गो-वध निषेध; 50 = न्यायपालिका व कार्यपालिका पृथक्करण; 51 = अंतर्राष्ट्रीय शांति।",
+    explanation_en: "Article 44 in Part IV (DPSP) directs the State to secure for citizens a Uniform Civil Code throughout the territory of India.",
+    explanation_hi: "भाग IV (नीति निदेशक तत्व) का अनुच्छेद 44 राज्य को पूरे भारत में नागरिकों के लिए समान नागरिक संहिता (UCC) सुनिश्चित करने का निर्देश देता है।",
+    trick_en: "44 = Two equal digits (4 & 4) = Uniform (Equal) Civil Code.",
+    trick_hi: "4 और 4 दोनों एक जैसे (समान) = अनुच्छेद 44 = समान नागरिक संहिता (UCC)।"
   },
 
   // ── Parliament & President ──
@@ -81,10 +97,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Who presides over a Joint Sitting of both Houses of Parliament called under Article 108?",
     q_hi: "अनुच्छेद 108 के तहत बुलाई गई संसद की संयुक्त बैठक की अध्यक्षता कौन करता है?",
     options: ["President of India", "Vice-President (Chairman, Rajya Sabha)", "Speaker of Lok Sabha", "Prime Minister"],
+    options_hi: ["भारत के राष्ट्रपति", "उपराष्ट्रपति (राज्यसभा सभापति)", "लोकसभा अध्यक्ष (Speaker)", "प्रधानमंत्री"],
     answerIndex: 2,
-    note: "Article 108 = Joint Sitting summoned by President, presided by Lok Sabha Speaker (Art 118(4)). If Speaker absent → Deputy Speaker → Deputy Chairman of RS. Never Chairman of RS!",
-    explanation: "While the President summons a joint sitting under Article 108 to break a deadlock on an ordinary bill, the Speaker of the Lok Sabha presides over it.",
-    trick: "President Bulata hai (108), Speaker Chalata hai (LS)!"
+    note_en: "Article 108 = Joint Sitting summoned by President, presided by Lok Sabha Speaker (Art 118(4)). If Speaker absent → Deputy Speaker → Deputy Chairman of RS. Never Chairman of RS!",
+    note_hi: "अनुच्छेद 108 = संयुक्त बैठक राष्ट्रपति बुलाते हैं और लोकसभा अध्यक्ष अध्यक्षता करते हैं (अनुच्छेद 118(4))। अनुपस्थिति में: उपाध्यक्ष → राज्यसभा उपसभापति। राज्यसभा सभापति कभी नहीं!",
+    explanation_en: "While the President summons a joint sitting under Article 108 to break a deadlock on an ordinary bill, the Speaker of the Lok Sabha presides over it.",
+    explanation_hi: "साधारण विधेयक पर गतिरोध तोड़ने के लिए राष्ट्रपति अनुच्छेद 108 के तहत संयुक्त बैठक बुलाते हैं, किंतु उसकी अध्यक्षता लोकसभा अध्यक्ष करते हैं।",
+    trick_en: "President summons (108), Speaker presides (Lok Sabha).",
+    trick_hi: "राष्ट्रपति बुलाता है (108), लोकसभा अध्यक्ष चलाता है!"
   },
   {
     id: "pol-par-002",
@@ -97,10 +117,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Under which Article can the President of India promulgate an Ordinance when Parliament is not in session?",
     q_hi: "जब संसद सत्र में न हो, तब भारत के राष्ट्रपति किस अनुच्छेद के अंतर्गत अध्यादेश (Ordinance) जारी कर सकते हैं?",
     options: ["Article 72", "Article 110", "Article 123", "Article 213"],
+    options_hi: ["अनुच्छेद 72", "अनुच्छेद 110", "अनुच्छेद 123", "अनुच्छेद 213"],
     answerIndex: 2,
-    note: "President Ordinance = Art 123 (valid max 6 weeks after Parliament reassembles). Governor Ordinance = Art 213. President Pardoning Power = Art 72; Money Bill = Art 110.",
-    explanation: "Article 123 empowers the President to promulgate ordinances during the recess of Parliament whenever immediate legislative action is needed.",
-    trick: "1-2-3 = President Adhyadesh (123); 2-1-3 = Governor Adhyadesh (213)!"
+    note_en: "President Ordinance = Art 123 (valid max 6 weeks after Parliament reassembles). Governor Ordinance = Art 213. President Pardoning Power = Art 72; Money Bill = Art 110.",
+    note_hi: "राष्ट्रपति अध्यादेश = अनुच्छेद 123 (संसद सत्र शुरू होने के 6 सप्ताह तक वैध)। राज्यपाल अध्यादेश = 213। क्षमादान शक्ति = 72; धन विधेयक = 110।",
+    explanation_en: "Article 123 empowers the President to promulgate ordinances during the recess of Parliament whenever immediate legislative action is needed.",
+    explanation_hi: "अनुच्छेद 123 राष्ट्रपति को संसद के अवकाश के दौरान तत्काल कानून बनाने हेतु अध्यादेश जारी करने की शक्ति देता है।",
+    trick_en: "1-2-3 = President Ordinance; swap 1 & 2 → 2-1-3 = Governor Ordinance.",
+    trick_hi: "1-2-3 = राष्ट्रपति अध्यादेश; 1 और 2 पलट दो → 2-1-3 = राज्यपाल अध्यादेश!"
   },
 
   // ── Judiciary & Writs ──
@@ -115,10 +139,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which writ literally means 'You may have the body' and protects individuals against illegal detention?",
     q_hi: "किस रिट (याचिका) का शाब्दिक अर्थ 'शरीर को प्रस्तुत किया जाए' होता है और यह अवैध निरोध से सुरक्षा देती है?",
     options: ["Mandamus", "Habeas Corpus", "Quo Warranto", "Certiorari"],
+    options_hi: ["परमादेश (Mandamus)", "बंदी प्रत्यक्षीकरण (Habeas Corpus)", "अधिकार पृच्छा (Quo Warranto)", "उत्प्रेषण (Certiorari)"],
     answerIndex: 1,
-    note: "5 Writs: Habeas Corpus (have the body), Mandamus (we command), Prohibition (to forbid), Certiorari (to be certified), Quo Warranto (by what authority).",
-    explanation: "Habeas Corpus is issued by a court to verify the legality of a person's detention and secure immediate release if the detention is unlawful.",
-    trick: "Habeas = 'Have the Body' (Corpus = Body, jaise Corps!)."
+    note_en: "5 Writs: Habeas Corpus (have the body), Mandamus (we command), Prohibition (to forbid), Certiorari (to be certified), Quo Warranto (by what authority).",
+    note_hi: "5 रिट: बंदी प्रत्यक्षीकरण (शरीर प्रस्तुत करें), परमादेश (हम आदेश देते हैं), प्रतिषेध (रोकना), उत्प्रेषण (सूचित/प्रमाणित करना), अधिकार पृच्छा (किस अधिकार से)।",
+    explanation_en: "Habeas Corpus is issued by a court to verify the legality of a person's detention and secure immediate release if the detention is unlawful.",
+    explanation_hi: "बंदी प्रत्यक्षीकरण (Habeas Corpus) अवैध रूप से बंदी बनाए गए व्यक्ति को न्यायालय के समक्ष प्रस्तुत करने और मुक्त कराने के लिए जारी की जाती है।",
+    trick_en: "Habeas = 'Have the Body' (Corpus = Body).",
+    trick_hi: "Habeas = 'बॉडी को हाज़िर करो' = बंदी प्रत्यक्षीकरण!"
   },
   {
     id: "pol-jud-002",
@@ -131,10 +159,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which landmark case established the 'Basic Structure Doctrine' of the Indian Constitution?",
     q_hi: "किस ऐतिहासिक मामले में भारतीय संविधान के 'मूल ढांचे का सिद्धांत' (Basic Structure Doctrine) स्थापित किया गया?",
     options: ["Golaknath Case (1967)", "Kesavananda Bharati Case (1973)", "Minerva Mills Case (1980)", "S.R. Bommai Case (1994)"],
+    options_hi: ["गोलकनाथ वाद (1967)", "केशवानंद भारती वाद (1973)", "मिनर्वा मिल्स वाद (1980)", "एस.आर. बोम्मई वाद (1994)"],
     answerIndex: 1,
-    note: "Kesavananda Bharati v. State of Kerala (1973): Largest ever 13-judge bench (7:6 verdict). Established Basic Structure Doctrine limiting Parliament's amending power under Art 368.",
-    explanation: "In Kesavananda Bharati v. State of Kerala (1973), the Supreme Court held that Parliament can amend any part of the Constitution including Fundamental Rights, provided it does not alter the 'Basic Structure'.",
-    trick: "1973 = Kesavananda = 13 Judges (73 & 13 dono mein 3!)."
+    note_en: "Kesavananda Bharati v. State of Kerala (1973): Largest ever 13-judge bench (7:6 verdict). Established Basic Structure Doctrine limiting Parliament's amending power under Art 368.",
+    note_hi: "केशवानंद भारती बनाम केरल राज्य (1973): अब तक की सबसे बड़ी 13 जजों की पीठ (7:6 निर्णय)। अनुच्छेद 368 के तहत संशोधन शक्ति पर 'मूल ढांचे' की सीमा तय हुई।",
+    explanation_en: "In Kesavananda Bharati v. State of Kerala (1973), the Supreme Court held that Parliament can amend any part of the Constitution including Fundamental Rights, provided it does not alter the 'Basic Structure'.",
+    explanation_hi: "केशवानंद भारती वाद (1973) में सुप्रीम कोर्ट ने माना कि संसद मौलिक अधिकारों सहित संविधान का संशोधन कर सकती है, पर 'मूल ढांचे' को नहीं बदल सकती।",
+    trick_en: "1973 = Kesavananda = 13 Judges (both end in 3).",
+    trick_hi: "1973 = केशवानंद भारती = 13 जजों की पीठ (दोनों के अंत में 3)!"
   },
 
   // ── Panchayati Raj & Amendments ──
@@ -149,10 +181,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "How many functional subjects are listed in the Eleventh Schedule of the Constitution added by the 73rd Amendment Act?",
     q_hi: "73वें संविधान संशोधन अधिनियम द्वारा जोड़ी गई ग्यारहवीं अनुसूची में पंचायती राज के लिए कितने विषय रखे गए हैं?",
     options: ["18 subjects", "22 subjects", "29 subjects", "32 subjects"],
+    options_hi: ["18 विषय", "22 विषय", "29 विषय", "32 विषय"],
     answerIndex: 2,
-    note: "73rd Amendment (1992, enforced 24 April 1993) → Part IX, 11th Schedule (29 subjects). 74th Amendment → Part IXA, 12th Schedule (18 Municipal subjects).",
-    explanation: "The Eleventh Schedule contains 29 functional items over which Panchayats have jurisdiction. The 74th Amendment added the Twelfth Schedule with 18 items for Municipalities.",
-    trick: "11th Schedule (Panchayat) = 2+9 = 11 → 29 Subjects! (12th = 18)."
+    note_en: "73rd Amendment (1992, enforced 24 April 1993) → Part IX, 11th Schedule (29 subjects). 74th Amendment → Part IXA, 12th Schedule (18 Municipal subjects).",
+    note_hi: "73वाँ संशोधन (1992, लागू 24 अप्रैल 1993) → भाग IX, 11वीं अनुसूची (29 विषय)। 74वाँ संशोधन → भाग IXA, 12वीं अनुसूची (18 नगरपालिका विषय)।",
+    explanation_en: "The Eleventh Schedule contains 29 functional items over which Panchayats have jurisdiction. The 74th Amendment added the Twelfth Schedule with 18 items for Municipalities.",
+    explanation_hi: "11वीं अनुसूची में पंचायतों के कार्यक्षेत्र के 29 विषय शामिल हैं, जबकि 74वें संशोधन की 12वीं अनुसूची में नगरपालिकाओं के 18 विषय हैं।",
+    trick_en: "11th Schedule (Panchayat) = 29 subjects (2 + 9 = 11); 12th Schedule = 18.",
+    trick_hi: "11वीं अनुसूची = 29 विषय (2 + 9 = 11)! 12वीं अनुसूची = 18 विषय।"
   },
   {
     id: "pol-pr-002",
@@ -165,10 +201,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which Constitutional Amendment Act introduced the Goods and Services Tax (GST) in India?",
     q_hi: "किस संविधान संशोधन अधिनियम द्वारा भारत में वस्तु एवं सेवा कर (GST) लागू किया गया?",
     options: ["99th Amendment", "100th Amendment", "101st Amendment", "103rd Amendment"],
+    options_hi: ["99वाँ संशोधन", "100वाँ संशोधन", "101वाँ संशोधन", "103वाँ संशोधन"],
     answerIndex: 2,
-    note: "101st Amendment (2016) = GST (enforced 1 July 2017); 100th = India-Bangladesh Land Boundary; 102nd = NCBC; 103rd = 10% EWS; 106th = Nari Shakti Vandan (Women's Reservation).",
-    explanation: "The 101st Constitutional Amendment Act, 2016 enabled the rollout of GST on 1 July 2017 and created the GST Council under Article 279A.",
-    trick: "GST = ₹101 ka shagun = 101st Amendment!"
+    note_en: "101st Amendment (2016) = GST (enforced 1 July 2017); 100th = India-Bangladesh Land Boundary; 102nd = NCBC; 103rd = 10% EWS; 106th = Nari Shakti Vandan (Women's Reservation).",
+    note_hi: "101वाँ संशोधन (2016) = GST (1 जुलाई 2017 लागू); 100वाँ = भारत-बांग्लादेश भूमि समझौता; 102वाँ = NCBC; 103वाँ = 10% EWS; 106वाँ = नारी शक्ति वंदन (महिला आरक्षण)।",
+    explanation_en: "The 101st Constitutional Amendment Act, 2016 enabled the rollout of GST on 1 July 2017 and created the GST Council under Article 279A.",
+    explanation_hi: "101वें संविधान संशोधन अधिनियम 2016 ने 1 जुलाई 2017 से GST लागू किया और अनुच्छेद 279A के अंतर्गत GST परिषद का गठन किया।",
+    trick_en: "GST = ₹101 auspicious gift = 101st Amendment!",
+    trick_hi: "GST = ₹101 का शगुन = 101वाँ संविधान संशोधन!"
   },
   {
     id: "pol-pr-003",
@@ -181,10 +221,14 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which type of Emergency under the Indian Constitution has NEVER been proclaimed in India so far?",
     q_hi: "भारतीय संविधान के अंतर्गत किस प्रकार का आपातकाल भारत में अब तक कभी लागू नहीं किया गया है?",
     options: ["National Emergency (Art 352)", "State Emergency / President's Rule (Art 356)", "Financial Emergency (Art 360)", "Internal Disturbance Emergency"],
+    options_hi: ["राष्ट्रीय आपातकाल (अनु. 352)", "राष्ट्रपति शासन (अनु. 356)", "वित्तीय आपातकाल (अनु. 360)", "आंतरिक अशांति आपातकाल"],
     answerIndex: 2,
-    note: "Art 352 = National Emergency (3 times: 1962, 1971, 1975); Art 356 = President's Rule (many times); Art 360 = Financial Emergency (0 times).",
-    explanation: "Financial Emergency under Article 360 has never been declared in India, even during the 1991 balance of payments crisis.",
-    trick: "352 (+4) = 356 (+4) = 360; 360° zero shape = 0 baar laga!"
+    note_en: "Art 352 = National Emergency (3 times: 1962, 1971, 1975); Art 356 = President's Rule (many times); Art 360 = Financial Emergency (0 times).",
+    note_hi: "अनुच्छेद 352 = राष्ट्रीय आपातकाल (3 बार: 1962, 1971, 1975); अनुच्छेद 356 = राष्ट्रपति शासन (कई बार); अनुच्छेद 360 = वित्तीय आपातकाल (0 बार)।",
+    explanation_en: "Financial Emergency under Article 360 has never been declared in India, even during the 1991 balance of payments crisis.",
+    explanation_hi: "अनुच्छेद 360 के तहत वित्तीय आपातकाल भारत में आज तक कभी नहीं लगा, यहाँ तक कि 1991 के आर्थिक संकट में भी नहीं।",
+    trick_en: "352 (+4) = 356 (+4) = 360; 360 ends in ZERO = 0 times proclaimed!",
+    trick_hi: "352 (+4) = 356 (+4) = 360; 360 में ज़ीरो (0) = आज तक 0 बार लागू!"
   },
   {
     id: "pol-pr-004",
@@ -197,9 +241,13 @@ window.UPSI_DATA_BANK.polity = [
     q_en: "Which Constitutional Amendment reduced the voting age in India from 21 years to 18 years?",
     q_hi: "किस संविधान संशोधन द्वारा भारत में मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी गई थी?",
     options: ["42nd Amendment", "52nd Amendment", "61st Amendment", "73rd Amendment"],
+    options_hi: ["42वाँ संशोधन", "52वाँ संशोधन", "61वाँ संशोधन", "73वाँ संशोधन"],
     answerIndex: 2,
-    note: "61st Amendment (1988, enforced 28 March 1989) amended Article 326 to lower voting age from 21 to 18. Election Commission is under Article 324.",
-    explanation: "The 61st Amendment Act amended Article 326 of the Constitution to lower the minimum voting age for Lok Sabha and State Assembly elections from 21 to 18 years.",
-    trick: "61st = '6-1' → 21 se 18 (1989 mein ek-aath)."
+    note_en: "61st Amendment (1988, enforced 28 March 1989) amended Article 326 to lower voting age from 21 to 18. Election Commission is under Article 324.",
+    note_hi: "61वें संशोधन (1988, लागू 28 मार्च 1989) ने अनुच्छेद 326 बदलकर मतदान आयु 21 से 18 की। चुनाव आयोग अनुच्छेद 324 में है।",
+    explanation_en: "The 61st Amendment Act amended Article 326 of the Constitution to lower the minimum voting age for Lok Sabha and State Assembly elections from 21 to 18 years.",
+    explanation_hi: "61वें संविधान संशोधन द्वारा अनुच्छेद 326 में संशोधन करके लोकसभा और विधानसभा चुनावों में मतदान की न्यूनतम आयु 21 से घटाकर 18 वर्ष की गई।",
+    trick_en: "61st (1989) = Voting age 21 → 18 (Article 326).",
+    trick_hi: "61वाँ संशोधन (1989) = मतदान आयु 21 से 18 (अनुच्छेद 326)।"
   }
 ];

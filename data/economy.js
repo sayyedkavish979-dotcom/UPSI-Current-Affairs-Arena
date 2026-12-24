@@ -13,10 +13,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "The Reserve Bank of India (RBI) was established on 1 April 1935 on the recommendation of which Commission?",
     q_hi: "भारतीय रिज़र्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को किस आयोग की सिफारिश पर की गई थी?",
     options: ["Sarkaria Commission", "Hilton Young Commission", "Narasimham Committee", "Kelkar Committee"],
+    options_hi: ["सरकारिया आयोग", "हिल्टन यंग आयोग", "नरसिंहम समिति", "केलकर समिति"],
     answerIndex: 1,
-    note: "RBI Act 1934; Established 1 April 1935 (Hilton Young Commission / Royal Commission on Indian Currency and Finance); Nationalised 1 Jan 1949. HQ: Mumbai.",
-    explanation: "Based on the recommendations of the Hilton Young Commission (1926), the RBI Act of 1934 was passed and RBI began operations on 1 April 1935.",
-    trick: "RBI Young tha 1935 mein → Hilton Young Commission!"
+    note_en: "RBI Act 1934; Established 1 April 1935 (Hilton Young Commission / Royal Commission on Indian Currency and Finance); Nationalised 1 Jan 1949. HQ: Mumbai.",
+    note_hi: "RBI अधिनियम 1934; स्थापना 1 अप्रैल 1935 (हिल्टन यंग आयोग की सिफारिश पर); राष्ट्रीयकरण 1 जनवरी 1949। मुख्यालय: मुंबई।",
+    explanation_en: "Based on the recommendations of the Hilton Young Commission (1926), the RBI Act of 1934 was passed and RBI began operations on 1 April 1935.",
+    explanation_hi: "हिल्टन यंग आयोग (1926) की सिफारिशों के आधार पर RBI अधिनियम 1934 पारित हुआ और 1 अप्रैल 1935 को RBI ने कार्य शुरू किया।",
+    trick_en: "RBI was born 'Young' in 1935 → Hilton Young Commission!",
+    trick_hi: "RBI 1935 में 'यंग' (जवान) था → हिल्टन यंग आयोग!"
   },
   {
     id: "eco-rbi-002",
@@ -29,10 +33,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "Which price index is used by the RBI as the primary nominal anchor for measuring retail inflation in India?",
     q_hi: "भारत में खुदरा मुद्रास्फीति (Retail Inflation) मापने के लिए RBI द्वारा मुख्यतः किस सूचकांक का उपयोग किया जाता है?",
     options: ["Wholesale Price Index (WPI)", "Consumer Price Index (CPI)", "Sensex", "GDP Deflator"],
+    options_hi: ["थोक मूल्य सूचकांक (WPI)", "उपभोक्ता मूल्य सूचकांक (CPI)", "सेंसेक्स (Sensex)", "GDP अपस्फीतिकारक"],
     answerIndex: 1,
-    note: "CPI (Combined, base 2012) = Retail inflation (includes goods & services). Released by NSO. RBI MPC target: 4% ± 2% (2% to 6%).",
-    explanation: "Since adopting flexible inflation targeting (2016), RBI tracks Consumer Price Index (CPI) Combined as the headline measure of retail inflation.",
-    trick: "Retail = Consumer (C for CPI); Wholesale = WPI."
+    note_en: "CPI (Combined, base 2012) = Retail inflation (includes goods & services). Released by NSO. RBI MPC target: 4% ± 2% (2% to 6%).",
+    note_hi: "CPI संयुक्त (आधार वर्ष 2012) = खुदरा मुद्रास्फीति (वस्तुएँ व सेवाएँ दोनों)। NSO द्वारा जारी। RBI MPC लक्ष्य: 4% ± 2% (2% से 6%)।",
+    explanation_en: "Since adopting flexible inflation targeting (2016), RBI tracks Consumer Price Index (CPI) Combined as the headline measure of retail inflation.",
+    explanation_hi: "2016 में लचीली मुद्रास्फीति लक्ष्यीकरण नीति अपनाने के बाद से RBI खुदरा महंगाई के मुख्य माप के रूप में CPI (संयुक्त) को ट्रैक करता है।",
+    trick_en: "Retail = Consumer ('C' for CPI); Wholesale = 'W' for WPI.",
+    trick_hi: "खुदरा = उपभोक्ता (Consumer = CPI); थोक = Wholesale (WPI)।"
   },
   {
     id: "eco-rbi-003",
@@ -45,10 +53,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "What is the interest rate at which the RBI lends short-term funds to commercial banks against government securities called?",
     q_hi: "जिस ब्याज दर पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है, उसे क्या कहा जाता है?",
     options: ["Bank Rate", "Repo Rate", "Reverse Repo Rate", "Cash Reserve Ratio (CRR)"],
+    options_hi: ["बैंक दर (Bank Rate)", "रेपो दर (Repo Rate)", "रिवर्स रेपो दर", "नकद आरक्षित अनुपात (CRR)"],
     answerIndex: 1,
-    note: "Repo Rate = Short-term lending by RBI to banks (with repo agreement). CRR = Cash fraction kept by banks with RBI. SLR = Liquid assets kept by bank itself.",
-    explanation: "Repo Rate (Repurchase Option Rate) is RBI's key policy rate for injecting short-term liquidity into the banking system and controlling inflation.",
-    trick: "Repo = Banks RBI se paise 'Repay' karte hain; CRR = Cash Reserve with RBI."
+    note_en: "Repo Rate = Short-term lending by RBI to banks (with repo agreement). CRR = Cash fraction kept by banks with RBI. SLR = Liquid assets kept by bank itself.",
+    note_hi: "रेपो दर = RBI द्वारा बैंकों को अल्पकालिक ऋण। CRR = बैंकों द्वारा RBI के पास रखा नकद हिस्सा। SLR = बैंकों द्वारा स्वयं के पास रखी तरल संपत्तियाँ।",
+    explanation_en: "Repo Rate (Repurchase Option Rate) is RBI's key policy rate for injecting short-term liquidity into the banking system and controlling inflation.",
+    explanation_hi: "रेपो दर (Repurchase Option Rate) RBI की मुख्य नीतिगत दर है जिसके द्वारा अल्पकालिक तरलता और मुद्रास्फीति नियंत्रित की जाती है।",
+    trick_en: "Repo = Banks borrow from RBI & 'Repay' (short term); Reverse Repo = RBI absorbs cash.",
+    trick_hi: "रेपो = बैंक RBI से उधार लें; रिवर्स रेपो = बैंक RBI के पास जमा करें।"
   },
 
   // ── Budget & Taxation ──
@@ -63,10 +75,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "In the Indian Constitution, the Union Budget is referred to as the 'Annual Financial Statement' under which Article?",
     q_hi: "भारतीय संविधान में केंद्रीय बजट को किस अनुच्छेद के अंतर्गत 'वार्षिक वित्तीय विवरण' कहा गया है?",
     options: ["Article 108", "Article 110", "Article 112", "Article 280"],
+    options_hi: ["अनुच्छेद 108", "अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 280"],
     answerIndex: 2,
-    note: "Art 112 = Annual Financial Statement (Union Budget). Art 202 = State Budget. Art 110 = Money Bill. Art 280 = Finance Commission.",
-    explanation: "The word 'Budget' does not appear in the Constitution; Article 112 designates it as the Annual Financial Statement of estimated receipts and expenditure.",
-    trick: "112 = Emergency Helpline + Budget Financial Statement! (112 se Budget yaad rakho)."
+    note_en: "Art 112 = Annual Financial Statement (Union Budget). Art 202 = State Budget. Art 110 = Money Bill. Art 280 = Finance Commission.",
+    note_hi: "अनुच्छेद 112 = वार्षिक वित्तीय विवरण (केंद्रीय बजट)। अनुच्छेद 202 = राज्य बजट। अनुच्छेद 110 = धन विधेयक। अनुच्छेद 280 = वित्त आयोग।",
+    explanation_en: "The word 'Budget' does not appear in the Constitution; Article 112 designates it as the Annual Financial Statement of estimated receipts and expenditure.",
+    explanation_hi: "संविधान में 'बजट' शब्द का प्रयोग नहीं है; अनुच्छेद 112 इसे अनुमानित आय-व्यय के 'वार्षिक वित्तीय विवरण' के रूप में उल्लेखित करता है।",
+    trick_en: "112 = Emergency number + Union Budget Article!",
+    trick_hi: "112 = इमरजेंसी नंबर + केंद्रीय बजट का अनुच्छेद!"
   },
   {
     id: "eco-bud-002",
@@ -79,10 +95,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "Which of the following is an example of an INDIRECT tax in India?",
     q_hi: "निम्नलिखित में से कौन सा भारत में एक अप्रत्यक्ष कर (Indirect Tax) का उदाहरण है?",
     options: ["Income Tax", "Corporate Tax", "Goods and Services Tax (GST)", "Capital Gains Tax"],
+    options_hi: ["आयकर (Income Tax)", "निगम कर (Corporate Tax)", "वस्तु एवं सेवा कर (GST)", "पूंजीगत लाभ कर"],
     answerIndex: 2,
-    note: "Direct Tax (cannot shift burden): Income Tax, Corporate Tax, Capital Gains Tax. Indirect Tax (burden shifted to consumer): GST, Customs Duty.",
-    explanation: "GST is a comprehensive, multi-stage, destination-based indirect tax whose burden is ultimately borne by the end consumer.",
-    trick: "Indirect = 'G' for GST & Customs (Grahak par shifted)."
+    note_en: "Direct Tax (cannot shift burden): Income Tax, Corporate Tax, Capital Gains Tax. Indirect Tax (burden shifted to consumer): GST, Customs Duty.",
+    note_hi: "प्रत्यक्ष कर (भार स्थानांतरित नहीं): आयकर, निगम कर, पूंजीगत लाभ कर। अप्रत्यक्ष कर (भार उपभोक्ता पर): GST, सीमा शुल्क।",
+    explanation_en: "GST is a comprehensive, multi-stage, destination-based indirect tax whose burden is ultimately borne by the end consumer.",
+    explanation_hi: "GST एक व्यापक, बहु-चरणीय और गंतव्य-आधारित अप्रत्यक्ष कर है जिसका अंतिम भार उपभोक्ता पर पड़ता है।",
+    trick_en: "Indirect Tax = GST & Customs (passed on to consumer).",
+    trick_hi: "अप्रत्यक्ष कर = GST व सीमा शुल्क (सीधे ग्राहक पर ट्रांसफर)!"
   },
 
   // ── Five-Year Plans & NITI ──
@@ -97,10 +117,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "NITI Aayog, which replaced the Planning Commission, came into existence on which date?",
     q_hi: "योजना आयोग के स्थान पर गठित नीति आयोग (NITI Aayog) किस तिथि को अस्तित्व में आया?",
     options: ["15 August 2014", "1 January 2015", "1 April 2015", "2 October 2014"],
+    options_hi: ["15 अगस्त 2014", "1 जनवरी 2015", "1 अप्रैल 2015", "2 अक्टूबर 2014"],
     answerIndex: 1,
-    note: "NITI Aayog: Formed 1 Jan 2015. Think-tank promoting cooperative federalism. Ex-officio Chairman: PM of India. Non-constitutional, non-statutory body.",
-    explanation: "The Government of India constituted NITI Aayog (National Institution for Transforming India) via a Cabinet resolution on 1 January 2015.",
-    trick: "Naya Saal, Naya NITI = 1 January 2015!"
+    note_en: "NITI Aayog: Formed 1 Jan 2015. Think-tank promoting cooperative federalism. Ex-officio Chairman: PM of India. Non-constitutional, non-statutory body.",
+    note_hi: "नीति आयोग: गठन 1 जनवरी 2015। सहकारी संघवाद को बढ़ावा देने वाला थिंक-टैंक। पदेन अध्यक्ष: प्रधानमंत्री। गैर-संवैधानिक, गैर-वैधानिक निकाय।",
+    explanation_en: "The Government of India constituted NITI Aayog (National Institution for Transforming India) via a Cabinet resolution on 1 January 2015.",
+    explanation_hi: "भारत सरकार ने कैबिनेट प्रस्ताव द्वारा 1 जनवरी 2015 को नीति आयोग (National Institution for Transforming India) का गठन किया।",
+    trick_en: "New Year, New NITI = 1 January 2015!",
+    trick_hi: "नया साल, नया नीति आयोग = 1 जनवरी 2015!"
   },
   {
     id: "eco-pl-002",
@@ -113,10 +137,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "Which economic model served as the basis for India's Second Five-Year Plan (1956–1961)?",
     q_hi: "भारत की दूसरी पंचवर्षीय योजना (1956–1961) किस आर्थिक मॉडल पर आधारित थी?",
     options: ["Harrod-Domar Model", "P.C. Mahalanobis Model", "Gadgil Formula", "LPG Model"],
+    options_hi: ["हैरोड-डोमर मॉडल", "पी.सी. महालनोबिस मॉडल", "गाडगिल फॉर्मूला", "LPG मॉडल"],
     answerIndex: 1,
-    note: "1st FYP (1951-56): Harrod-Domar model (Agriculture). 2nd FYP (1956-61): P.C. Mahalanobis model (Heavy Industry — Bhilai, Durgapur, Rourkela steel plants).",
-    explanation: "The Second Five-Year Plan emphasized rapid industrialization and public sector development following the P.C. Mahalanobis four-sector growth model.",
-    trick: "1st = H (Harrod-Hal-Agriculture); 2nd = M (Mahalanobis-Machines-Industry)."
+    note_en: "1st FYP (1951-56): Harrod-Domar model (Agriculture). 2nd FYP (1956-61): P.C. Mahalanobis model (Heavy Industry — Bhilai, Durgapur, Rourkela steel plants).",
+    note_hi: "पहली योजना (1951–56): हैरोड-डोमर मॉडल (कृषि)। दूसरी योजना (1956–61): पी.सी. महालनोबिस मॉडल (भारी उद्योग — भिलाई, दुर्गापुर, राउरकेला इस्पात संयंत्र)।",
+    explanation_en: "The Second Five-Year Plan emphasized rapid industrialization and public sector development following the P.C. Mahalanobis four-sector growth model.",
+    explanation_hi: "दूसरी पंचवर्षीय योजना ने पी.सी. महालनोबिस मॉडल पर आधारित होकर तीव्र औद्योगीकरण और भारी उद्योगों के विकास पर बल दिया।",
+    trick_en: "1st = Harrod-Domar (Agriculture); 2nd = Mahalanobis (Machines/Industry).",
+    trick_hi: "पहली = हैरोड (हल = कृषि); दूसरी = महालनोबिस (मशीन = उद्योग)।"
   },
 
   // ── Agriculture & Banking ──
@@ -130,11 +158,15 @@ window.UPSI_DATA_BANK.economy = [
     voiceHinglish: "NABARD — National Bank for Agriculture and Rural Development — ki sthapna 12 July 1982 ko B. Sivaraman Committee ki recommendation par hui thi. Yeh rural credit aur agricultural development ka apex bank hai.",
     q_en: "NABARD was established in 1982 on the recommendation of which committee?",
     q_hi: "वर्ष 1982 में नाबार्ड (NABARD) की स्थापना किस समिति की सिफारिश पर की गई थी?",
-    options: ["Narshimham Committee", "B. Sivaraman Committee", "Rangarajan Committee", "Sarkaria Commission"],
+    options: ["Narasimham Committee", "B. Sivaraman Committee", "Rangarajan Committee", "Sarkaria Commission"],
+    options_hi: ["नरसिंहम समिति", "बी. शिवरामन समिति", "रंगराजन समिति", "सरकारिया आयोग"],
     answerIndex: 1,
-    note: "NABARD: Established 12 July 1982 (B. Sivaraman Committee / CRAFICARD). HQ: Mumbai. Apex development bank for agriculture & rural sector.",
-    explanation: "NABARD was created on 12 July 1982 by transferring the agricultural credit functions of RBI following the B. Sivaraman Committee report.",
-    trick: "NABARD = Gaon-Khet (Shiv ji) = B. Sivaraman Committee!"
+    note_en: "NABARD: Established 12 July 1982 (B. Sivaraman Committee / CRAFICARD). HQ: Mumbai. Apex development bank for agriculture & rural sector.",
+    note_hi: "नाबार्ड (NABARD): स्थापना 12 जुलाई 1982 (बी. शिवरामन समिति / CRAFICARD)। मुख्यालय: मुंबई। कृषि व ग्रामीण विकास का शीर्ष बैंक।",
+    explanation_en: "NABARD was created on 12 July 1982 by transferring the agricultural credit functions of RBI following the B. Sivaraman Committee report.",
+    explanation_hi: "बी. शिवरामन समिति की रिपोर्ट के बाद 12 जुलाई 1982 को RBI के कृषि ऋण कार्यों को हस्तांतरित कर नाबार्ड की स्थापना की गई।",
+    trick_en: "NABARD (1982) = Rural/Agriculture = B. Sivaraman Committee.",
+    trick_hi: "नाबार्ड = गाँव-खेती = बी. शिवरामन समिति (12 जुलाई 1982)!"
   },
   {
     id: "eco-ag-002",
@@ -147,10 +179,14 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "Who is widely regarded as the 'Father of the Green Revolution' in India?",
     q_hi: "भारत में 'हरित क्रांति का जनक' किसे माना जाता है?",
     options: ["Verghese Kurien", "M.S. Swaminathan", "Norman Borlaug", "C. Subramaniam"],
+    options_hi: ["वर्गीज़ कुरियन", "एम.एस. स्वामीनाथन", "नॉर्मन बोरलॉग", "सी. सुब्रमण्यम"],
     answerIndex: 1,
-    note: "Green Revolution (India): M.S. Swaminathan (Bharat Ratna 2024). World: Norman Borlaug. White Revolution (Milk): Dr. Verghese Kurien. Yellow: Oilseeds; Blue: Fisheries.",
-    explanation: "Dr. M.S. Swaminathan spearheaded the introduction of high-yielding wheat and rice varieties in India during the 1960s, achieving food self-sufficiency.",
-    trick: "Swami = Green (Khet); Kurien = White (Milk/Amul)."
+    note_en: "Green Revolution (India): M.S. Swaminathan (Bharat Ratna 2024). World: Norman Borlaug. White Revolution (Milk): Dr. Verghese Kurien. Yellow: Oilseeds; Blue: Fisheries.",
+    note_hi: "हरित क्रांति (भारत): एम.एस. स्वामीनाथन (भारत रत्न 2024)। विश्व स्तर पर: नॉर्मन बोरलॉग। श्वेत क्रांति (दूध): वर्गीज़ कुरियन। पीली: तिलहन; नीली: मत्स्य।",
+    explanation_en: "Dr. M.S. Swaminathan spearheaded the introduction of high-yielding wheat and rice varieties in India during the 1960s, achieving food self-sufficiency.",
+    explanation_hi: "डॉ. एम.एस. स्वामीनाथन ने 1960 के दशक में उच्च उपज वाली गेहूँ और धान की किस्मों की शुरुआत कर भारत को खाद्यान्न आत्मनिर्भर बनाया।",
+    trick_en: "Swaminathan = Green (crops); Kurien = White (milk).",
+    trick_hi: "स्वामीनाथन = हरी (फसल/हरित); कुरियन = सफेद (दूध/श्वेत)।"
   },
   {
     id: "eco-ag-003",
@@ -163,9 +199,13 @@ window.UPSI_DATA_BANK.economy = [
     q_en: "Which sector of the Indian economy contributes the largest share to India's GDP?",
     q_hi: "भारतीय अर्थव्यवस्था का कौन सा क्षेत्र भारत के सकल घरेलू उत्पाद (GDP) में सर्वाधिक योगदान देता है?",
     options: ["Primary Sector", "Secondary Sector", "Tertiary (Service) Sector", "Quinary Sector"],
+    options_hi: ["प्राथमिक क्षेत्र", "द्वितीयक क्षेत्र", "तृतीयक (सेवा) क्षेत्र", "पंचम क्षेत्र"],
     answerIndex: 2,
-    note: "Tertiary (Service) sector contributes over 50% of India's GDP, while Primary (Agriculture) employs the largest share of the workforce.",
-    explanation: "The Tertiary (Service) sector — covering IT, finance, trade, transport, and public services — generates the highest share of India's Gross Value Added / GDP.",
-    trick: "GDP mein Top = Tertiary (T for Top = Services); Jobs mein Top = Primary (Agriculture)."
+    note_en: "Tertiary (Service) sector contributes over 50% of India's GDP, while Primary (Agriculture) employs the largest share of the workforce.",
+    note_hi: "तृतीयक (सेवा) क्षेत्र भारत की GDP में 50% से अधिक योगदान देता है, जबकि प्राथमिक (कृषि) क्षेत्र सर्वाधिक रोजगार देता है।",
+    explanation_en: "The Tertiary (Service) sector — covering IT, finance, trade, transport, and public services — generates the highest share of India's Gross Value Added / GDP.",
+    explanation_hi: "IT, बैंकिंग, व्यापार, परिवहन और लोक सेवाओं से बना तृतीयक (सेवा) क्षेत्र भारत की GDP में सबसे बड़ा योगदानकर्ता है।",
+    trick_en: "GDP Top = Tertiary (T = Top = Services); Jobs Top = Primary.",
+    trick_hi: "GDP में टॉप = तृतीयक (सेवा); रोजगार में टॉप = प्राथमिक (कृषि)।"
   }
 ];

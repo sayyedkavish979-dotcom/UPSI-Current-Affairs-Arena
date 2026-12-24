@@ -2,7 +2,7 @@ window.UPSI_DATA_BANK = window.UPSI_DATA_BANK || {};
 
 window.UPSI_DATA_BANK["tests-pyq"] = [
   // ── Part A: Dedicated Full Combine Test Mock Pool (40Q / 40 min style) ──
-  // Note: Arena 7 Part A starts with these curated mock items and automatically tops up
+  // Arena 7 Part A starts with these curated mock items and automatically tops up
   // to 40 unique questions from Arenas 1–6 (Moolvidhi, Polity, History-UP, Geography, Economy, Science).
   {
     id: "mock-001",
@@ -15,10 +15,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Which section of the Bharatiya Nyaya Sanhita (BNS), 2023 makes 'Snatching' a distinct standalone offence?",
     q_hi: "भारतीय न्याय संहिता (BNS), 2023 की किस धारा में 'झपटमारी' (Snatching) को एक अलग स्वतंत्र अपराध बनाया गया है?",
     options: ["Section 301", "Section 303", "Section 304", "Section 309"],
+    options_hi: ["धारा 301", "धारा 303", "धारा 304", "धारा 309"],
     answerIndex: 2,
-    note: "BNS 2023 Property Offences: Sec 303 = Theft; Sec 304 = Snatching (newly added); Sec 309 = Robbery; Sec 310 = Dacoity (5+ persons).",
-    explanation: "Section 304 of BNS 2023 newly defines snatching as suddenly, quickly, or forcibly seizing movable property from a person, punishable up to 3 years imprisonment and fine.",
-    trick: "303 = Chori (Theft), 304 = Jhatpat Chhinna (Snatching) — 1 step upar!"
+    note_en: "BNS 2023 Property Offences: Sec 303 = Theft; Sec 304 = Snatching (newly added); Sec 309 = Robbery; Sec 310 = Dacoity (5+ persons).",
+    note_hi: "BNS 2023 संपत्ति अपराध: धारा 303 = चोरी; धारा 304 = झपटमारी (नया प्रावधान); धारा 309 = लूट; धारा 310 = डकैती (5+ व्यक्ति)।",
+    explanation_en: "Section 304 of BNS 2023 newly defines snatching as suddenly, quickly, or forcibly seizing movable property from a person, punishable up to 3 years imprisonment and fine.",
+    explanation_hi: "BNS 2023 की धारा 304 अचानक, तेजी से या बलपूर्वक चल संपत्ति छीनने (झपटमारी) को अलग अपराध बनाती है, जिसमें 3 वर्ष तक सजा व जुर्माना है।",
+    trick_en: "303 = Theft, 304 = Snatching (one step above Theft).",
+    trick_hi: "303 = चोरी, 304 = झपटमारी (चोरी से 1 कदम आगे)!"
   },
   {
     id: "mock-002",
@@ -31,10 +35,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Under BNSS 2023, which section mandates audio-video electronic recording of search and seizure proceedings?",
     q_hi: "BNSS 2023 की किस धारा के तहत तलाशी और जब्ती (Search and Seizure) की ऑडियो-वीडियो रिकॉर्डिंग अनिवार्य है?",
     options: ["Section 35", "Section 105", "Section 173", "Section 193"],
+    options_hi: ["धारा 35", "धारा 105", "धारा 173", "धारा 193"],
     answerIndex: 1,
-    note: "BNSS Section 105: Mandatory audio-video recording (even via mobile phone) of search & seizure; forwarded to District Magistrate/SDJM/JM without delay.",
-    explanation: "Section 105 enhances transparency and curbs planted evidence claims by mandating electronic videography during search and seizure operations.",
-    trick: "105 = '1-0-5' (Search ka Camera ON!)."
+    note_en: "BNSS Section 105: Mandatory audio-video recording (even via mobile phone) of search & seizure; forwarded to District Magistrate/SDJM/JM without delay.",
+    note_hi: "BNSS धारा 105: तलाशी व जब्ती की ऑडियो-वीडियो रिकॉर्डिंग (मोबाइल से भी) अनिवार्य; बिना देरी DM/SDJM/JM को प्रेषित की जाएगी।",
+    explanation_en: "Section 105 enhances transparency and curbs planted evidence claims by mandating electronic videography during search and seizure operations.",
+    explanation_hi: "धारा 105 तलाशी और जब्ती के दौरान इलेक्ट्रॉनिक वीडियोग्राफी अनिवार्य करके पारदर्शिता बढ़ाती है और फर्जी साक्ष्य के आरोपों पर रोक लगाती है।",
+    trick_en: "105 = 'Camera ON' during Search & Seizure.",
+    trick_hi: "105 = तलाशी में कैमरा ON (ऑडियो-वीडियो रिकॉर्डिंग)!"
   },
   {
     id: "mock-003",
@@ -47,10 +55,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Which pair of Fundamental Rights CANNOT be suspended even during a National Emergency?",
     q_hi: "राष्ट्रीय आपातकाल के दौरान भी किन दो मौलिक अधिकारों को निलंबित नहीं किया जा सकता?",
     options: ["Articles 14 and 19", "Articles 19 and 21", "Articles 20 and 21", "Articles 21 and 32"],
+    options_hi: ["अनुच्छेद 14 और 19", "अनुच्छेद 19 और 21", "अनुच्छेद 20 और 21", "अनुच्छेद 21 और 32"],
     answerIndex: 2,
-    note: "44th Amendment Act 1978 amended Art 359: Articles 20 (conviction protection) and 21 (life & personal liberty) can never be suspended during emergency.",
-    explanation: "Under Article 359 (post-44th Amendment), enforcement of Articles 20 and 21 remains intact even when a National Emergency under Article 352 is in force.",
-    trick: "20-21 = 'Bimaar ya Jaan ka Khatra' — emergency mein bhi nahi ruke!"
+    note_en: "44th Amendment Act 1978 amended Art 359: Articles 20 (conviction protection) and 21 (life & personal liberty) can never be suspended during emergency.",
+    note_hi: "44वें संशोधन (1978) ने अनुच्छेद 359 में बदलाव कर गारंटी दी कि आपातकाल में भी अनुच्छेद 20 (दोषसिद्धि संरक्षण) और 21 (जीवन व दैहिक स्वतंत्रता) निलंबित नहीं होंगे।",
+    explanation_en: "Under Article 359 (post-44th Amendment), enforcement of Articles 20 and 21 remains intact even when a National Emergency under Article 352 is in force.",
+    explanation_hi: "अनुच्छेद 359 के अंतर्गत राष्ट्रीय आपातकाल (अनुच्छेद 352) लागू होने पर भी अनुच्छेद 20 व 21 पूरी तरह सुरक्षित रहते हैं।",
+    trick_en: "20–21 = Never suspended (44th Amendment protection).",
+    trick_hi: "20–21 = आपातकाल में भी कभी बंद नहीं होते (44वाँ संशोधन)!"
   },
   {
     id: "mock-004",
@@ -63,10 +75,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "In Uttar Pradesh, where was the state's first Police Commissionerate established alongside Lucknow in January 2020?",
     q_hi: "उत्तर प्रदेश में जनवरी 2020 में लखनऊ के साथ राज्य का पहला पुलिस कमिश्नरेट कहां स्थापित किया गया था?",
     options: ["Kanpur", "Varanasi", "Gautam Buddh Nagar (Noida)", "Agra"],
+    options_hi: ["कानपुर", "वाराणसी", "गौतम बुद्ध नगर (नोएडा)", "आगरा"],
     answerIndex: 2,
-    note: "UP Police Commissionerate cities (7 total): Lucknow & Gautam Buddh Nagar (Jan 2020), Kanpur & Varanasi (Mar 2021), Agra, Ghaziabad & Prayagraj (Nov 2022).",
-    explanation: "Uttar Pradesh introduced the Police Commissionerate system in January 2020 first in Lucknow and Gautam Buddh Nagar (Noida), later expanding to 7 districts.",
-    trick: "First 2 Commissionerates = Capital (Lucknow) + NCR (Noida/GB Nagar)."
+    note_en: "UP Police Commissionerate cities (7 total): Lucknow & Gautam Buddh Nagar (Jan 2020), Kanpur & Varanasi (Mar 2021), Agra, Ghaziabad & Prayagraj (Nov 2022).",
+    note_hi: "UP में कुल 7 पुलिस कमिश्नरेट शहर: लखनऊ व गौतम बुद्ध नगर (जन. 2020), कानपुर व वाराणसी (मार्च 2021), आगरा, गाजियाबाद व प्रयागराज (नवं. 2022)।",
+    explanation_en: "Uttar Pradesh introduced the Police Commissionerate system in January 2020 first in Lucknow and Gautam Buddh Nagar (Noida), later expanding to 7 districts.",
+    explanation_hi: "UP में पुलिस कमिश्नरेट प्रणाली जनवरी 2020 में सबसे पहले लखनऊ और गौतम बुद्ध नगर (नोएडा) में लागू हुई और बाद में 7 जिलों तक विस्तारित हुई।",
+    trick_en: "First 2 Commissionerates = Capital (Lucknow) + NCR (Noida).",
+    trick_hi: "पहले 2 कमिश्नरेट = राजधानी (लखनऊ) + NCR (नोएडा/गौतम बुद्ध नगर)।"
   },
   {
     id: "mock-005",
@@ -79,10 +95,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Which river is associated with the Kumbh Mela held at Ujjain?",
     q_hi: "उज्जैन में आयोजित होने वाला कुंभ मेला किस नदी के तट पर लगता है?",
     options: ["Narmada", "Shipra", "Godavari", "Yamuna"],
+    options_hi: ["नर्मदा", "क्षिप्रा (Shipra)", "गोदावरी", "यमुना"],
     answerIndex: 1,
-    note: "4 Kumbh Sites: Prayagraj (Sangam), Haridwar (Ganga), Ujjain (Shipra), Nashik (Godavari). Maha Kumbh occurs every 12 years.",
-    explanation: "The Ujjain Simhastha Kumbh Mela is celebrated on the banks of the sacred Shipra River in Madhya Pradesh.",
-    trick: "PHUN (Prayagraj, Haridwar, Ujjain, Nashik) — Ujjain = Shipra!"
+    note_en: "4 Kumbh Sites: Prayagraj (Sangam), Haridwar (Ganga), Ujjain (Shipra), Nashik (Godavari). Maha Kumbh occurs every 12 years.",
+    note_hi: "4 कुंभ स्थल: प्रयागराज (संगम), हरिद्वार (गंगा), उज्जैन (क्षिप्रा), नासिक (गोदावरी)। महाकुंभ हर 12 वर्ष में लगता है।",
+    explanation_en: "The Ujjain Simhastha Kumbh Mela is celebrated on the banks of the sacred Shipra River in Madhya Pradesh.",
+    explanation_hi: "उज्जैन का सिंहस्थ कुंभ मेला मध्य प्रदेश में पवित्र क्षिप्रा नदी के तट पर आयोजित होता है।",
+    trick_en: "PHUN (Prayagraj, Haridwar, Ujjain, Nashik) — Ujjain = Shipra!",
+    trick_hi: "PHUN (प्रयागराज, हरिद्वार, उज्जैन, नासिक) — उज्जैन = क्षिप्रा नदी!"
   },
   {
     id: "mock-006",
@@ -95,10 +115,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Through which of the following media can SOUND waves NOT travel?",
     q_hi: "निम्नलिखित में से किस माध्यम में ध्वनि तरंगें (Sound Waves) संचरण नहीं कर सकतीं?",
     options: ["Steel (Solid)", "Water (Liquid)", "Air (Gas)", "Vacuum"],
+    options_hi: ["इस्पात (ठोस)", "जल (द्रव)", "वायु (गैस)", "निर्वात (Vacuum)"],
     answerIndex: 3,
-    note: "Sound needs a material medium (speed order: Solid > Liquid > Gas). Light can travel through vacuum (3 × 10⁸ m/s).",
-    explanation: "Sound travels via mechanical vibrations of particles; since a vacuum has no particles, sound cannot propagate through it.",
-    trick: "Space (Vacuum) mein aawaz nahi sunai deti — Sound needs Medium!"
+    note_en: "Sound needs a material medium (speed order: Solid > Liquid > Gas). Light can travel through vacuum (3 × 10⁸ m/s).",
+    note_hi: "ध्वनि को माध्यम चाहिए (चाल क्रम: ठोस > द्रव > गैस)। प्रकाश निर्वात में भी चल सकता है (3 × 10⁸ m/s)।",
+    explanation_en: "Sound travels via mechanical vibrations of particles; since a vacuum has no particles, sound cannot propagate through it.",
+    explanation_hi: "ध्वनि कणों के यांत्रिक कंपन से आगे बढ़ती है; निर्वात में कण न होने से ध्वनि संचरण नहीं कर सकती।",
+    trick_en: "Space (vacuum) is silent — Sound needs a medium!",
+    trick_hi: "अंतरिक्ष (निर्वात) में आवाज़ नहीं आती — ध्वनि को माध्यम चाहिए!"
   },
   {
     id: "mock-007",
@@ -111,10 +135,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Under the RTI Act, 2005, within what maximum time must information concerning a person's 'life or liberty' be provided?",
     q_hi: "सूचना का अधिकार (RTI) अधिनियम, 2005 के अंतर्गत किसी व्यक्ति के 'जीवन या स्वतंत्रता' से संबंधित सूचना अधिकतम कितने समय में दी जानी चाहिए?",
     options: ["24 hours", "48 hours", "7 days", "30 days"],
+    options_hi: ["24 घंटे", "48 घंटे", "7 दिन", "30 दिन"],
     answerIndex: 1,
-    note: "RTI Act 2005 (enforced 12 Oct 2005): Normal reply = 30 days; Life or liberty = 48 hours; Third party = 40 days.",
-    explanation: "Section 7(1) of the RTI Act, 2005 mandates a response within 48 hours where the information sought concerns the life or liberty of a person.",
-    trick: "Jaan par ban aaye toh sirf 48 hours (2 din)!"
+    note_en: "RTI Act 2005 (enforced 12 Oct 2005): Normal reply = 30 days; Life or liberty = 48 hours; Third party = 40 days.",
+    note_hi: "RTI अधिनियम 2005 (12 अक्टूबर 2005 लागू): सामान्य जवाब = 30 दिन; जीवन या स्वतंत्रता = 48 घंटे; तृतीय पक्ष = 40 दिन।",
+    explanation_en: "Section 7(1) of the RTI Act, 2005 mandates a response within 48 hours where the information sought concerns the life or liberty of a person.",
+    explanation_hi: "RTI अधिनियम 2005 की धारा 7(1) के अनुसार व्यक्ति के जीवन या स्वतंत्रता से जुड़ी सूचना 48 घंटे के भीतर देना अनिवार्य है।",
+    trick_en: "Life & Liberty urgent = 48 hours (2 days)!",
+    trick_hi: "जान पर बन आए तो सिर्फ 48 घंटे (2 दिन)!"
   },
   {
     id: "mock-008",
@@ -127,10 +155,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Under which Article of the Indian Constitution is the Finance Commission constituted every five years?",
     q_hi: "भारतीय संविधान के किस अनुच्छेद के अंतर्गत प्रत्येक पाँच वर्ष में वित्त आयोग का गठन किया जाता है?",
     options: ["Article 263", "Article 279A", "Article 280", "Article 315"],
+    options_hi: ["अनुच्छेद 263", "अनुच्छेद 279A", "अनुच्छेद 280", "अनुच्छेद 315"],
     answerIndex: 2,
-    note: "Art 280 = Finance Commission (quasi-judicial body). Art 279A = GST Council. Art 263 = Inter-State Council. Art 315 = UPSC/SPSC.",
-    explanation: "Article 280 empowers the President of India to constitute a Finance Commission every five years to recommend distribution of net tax proceeds between Centre and States.",
-    trick: "280 = Finance Commission (2-8-0 = Paisa Baanto!)."
+    note_en: "Art 280 = Finance Commission (quasi-judicial body). Art 279A = GST Council. Art 263 = Inter-State Council. Art 315 = UPSC/SPSC.",
+    note_hi: "अनुच्छेद 280 = वित्त आयोग (अर्ध-न्यायिक निकाय)। अनुच्छेद 279A = GST परिषद। अनुच्छेद 263 = अंतर्राज्यीय परिषद। अनुच्छेद 315 = UPSC/SPSC।",
+    explanation_en: "Article 280 empowers the President of India to constitute a Finance Commission every five years to recommend distribution of net tax proceeds between Centre and States.",
+    explanation_hi: "अनुच्छेद 280 राष्ट्रपति को केंद्र और राज्यों के बीच करों के बंटवारे की सिफारिश हेतु हर पाँच वर्ष में वित्त आयोग गठित करने का अधिकार देता है।",
+    trick_en: "280 = Finance Commission (Revenue distribution).",
+    trick_hi: "280 = वित्त आयोग ('2-8-0 = पैसा बाँटो')!"
   },
   {
     id: "mock-009",
@@ -143,10 +175,14 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "Human Rights Day is observed worldwide every year on which date?",
     q_hi: "विश्व भर में मानवाधिकार दिवस (Human Rights Day) प्रतिवर्ष किस तिथि को मनाया जाता है?",
     options: ["24 October", "10 December", "26 November", "14 November"],
+    options_hi: ["24 अक्टूबर", "10 दिसंबर", "26 नवंबर", "14 नवंबर"],
     answerIndex: 1,
-    note: "Human Rights Day = 10 December (UDHR 1948). India's NHRC established on 12 Oct 1993 (Protection of Human Rights Act 1993). Constitution Day = 26 Nov.",
-    explanation: "10 December commemorates the adoption of the Universal Declaration of Human Rights (UDHR) by the UN General Assembly in 1948.",
-    trick: "10 Dec = Human Rights + Nobel Prize Day (dono ek din!)."
+    note_en: "Human Rights Day = 10 December (UDHR 1948). India's NHRC established on 12 Oct 1993 (Protection of Human Rights Act 1993). Constitution Day = 26 Nov.",
+    note_hi: "मानवाधिकार दिवस = 10 दिसंबर (UDHR 1948)। भारत का NHRC गठन: 12 अक्टूबर 1993। संविधान दिवस = 26 नवंबर।",
+    explanation_en: "10 December commemorates the adoption of the Universal Declaration of Human Rights (UDHR) by the UN General Assembly in 1948.",
+    explanation_hi: "10 दिसंबर 1948 को संयुक्त राष्ट्र महासभा द्वारा मानवाधिकारों की सार्वभौम घोषणा (UDHR) अपनाने की स्मृति में यह दिवस मनाया जाता है।",
+    trick_en: "10 December = Human Rights Day + Nobel Prize Day.",
+    trick_hi: "10 दिसंबर = मानवाधिकार दिवस + नोबेल पुरस्कार दिवस (दोनों एक दिन)!"
   },
   {
     id: "mock-010",
@@ -159,9 +195,13 @@ window.UPSI_DATA_BANK["tests-pyq"] = [
     q_en: "How many sections are there in the three new criminal laws (BNS, BNSS, BSA) respectively?",
     q_hi: "तीनों नए आपराधिक कानूनों (BNS, BNSS, BSA) में क्रमशः कुल कितनी धाराएँ हैं?",
     options: ["358, 531, 170", "511, 484, 167", "360, 520, 165", "358, 484, 170"],
+    options_hi: ["358, 531, 170", "511, 484, 167", "360, 520, 165", "358, 484, 170"],
     answerIndex: 0,
-    note: "New Laws (enforced 1 July 2024): BNS = 358 (old IPC 511), BNSS = 531 (old CrPC 484), BSA = 170 (old IEA 167).",
-    explanation: "BNS 2023 contains 358 sections, BNSS 2023 contains 531 sections, and BSA 2023 contains 170 sections — all effective from 1 July 2024.",
-    trick: "358 – 531 – 170: Phone number ki tarah rat lo — '358-531-170'!"
+    note_en: "New Laws (enforced 1 July 2024): BNS = 358 (old IPC 511), BNSS = 531 (old CrPC 484), BSA = 170 (old IEA 167).",
+    note_hi: "नए कानून (1 जुलाई 2024 से लागू): BNS = 358 (पुरानी IPC 511), BNSS = 531 (पुरानी CrPC 484), BSA = 170 (पुराना साक्ष्य अधिनियम 167)।",
+    explanation_en: "BNS 2023 contains 358 sections, BNSS 2023 contains 531 sections, and BSA 2023 contains 170 sections — all effective from 1 July 2024.",
+    explanation_hi: "BNS 2023 में 358 धाराएँ, BNSS 2023 में 531 धाराएँ, और BSA 2023 में 170 धाराएँ हैं — तीनों 1 जुलाई 2024 से लागू हुए।",
+    trick_en: "Memorize like a phone number: 358 – 531 – 170!",
+    trick_hi: "फ़ोन नंबर की तरह रट लो: 358 – 531 – 170!"
   }
 ];

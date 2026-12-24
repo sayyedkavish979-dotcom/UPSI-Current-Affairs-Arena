@@ -13,10 +13,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "The Indian Standard Time (IST) meridian (82°30' E) passes through which place in Uttar Pradesh?",
     q_hi: "भारतीय मानक समय (IST) रेखा (82°30' पूर्व) उत्तर प्रदेश के किस स्थान से होकर गुजरती है?",
     options: ["Lucknow", "Varanasi", "Mirzapur / Naini (Prayagraj)", "Kanpur"],
+    options_hi: ["लखनऊ", "वाराणसी", "मिर्जापुर / नैनी (प्रयागराज)", "कानपुर"],
     answerIndex: 2,
-    note: "IST = 82°30' E (GMT + 5:30 hrs). Passes through 5 states: UP (Mirzapur/Naini), MP, Chhattisgarh, Odisha, Andhra Pradesh.",
-    explanation: "The 82°30' E longitude passes near Mirzapur (and Naini near Prayagraj) in UP and runs through 5 Indian states.",
-    trick: "5 IST States = 'UMCOA' (UP, MP, Chhattisgarh, Odisha, Andhra Pradesh)."
+    note_en: "IST = 82°30' E (GMT + 5:30 hrs). Passes through 5 states: UP (Mirzapur/Naini), MP, Chhattisgarh, Odisha, Andhra Pradesh.",
+    note_hi: "IST = 82°30' पूर्व (GMT से +5:30 घंटे आगे)। 5 राज्यों से गुजरती है: UP (मिर्जापुर/नैनी), MP, छत्तीसगढ़, ओडिशा, आंध्र प्रदेश।",
+    explanation_en: "The 82°30' E longitude passes near Mirzapur (and Naini near Prayagraj) in UP and runs through 5 Indian states.",
+    explanation_hi: "82°30' पूर्वी देशांतर रेखा उत्तर प्रदेश के मिर्जापुर (एवं प्रयागराज के नैनी) से होकर कुल 5 भारतीय राज्यों से गुजरती है।",
+    trick_en: "5 IST States = 'UMCOA' (UP, MP, Chhattisgarh, Odisha, Andhra Pradesh).",
+    trick_hi: "5 IST राज्य = 'UMCOA' (UP, MP, छत्तीसगढ़, ओडिशा, आंध्र प्रदेश)।"
   },
   {
     id: "geo-phy-002",
@@ -29,10 +33,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "In which layer of the Earth's atmosphere is the protective Ozone Layer primarily concentrated?",
     q_hi: "पृथ्वी के वायुमंडल की किस परत में सुरक्षात्मक ओजोन परत मुख्य रूप से पाई जाती है?",
     options: ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+    options_hi: ["क्षोभमंडल (Troposphere)", "समतापमंडल (Stratosphere)", "मध्यमंडल (Mesosphere)", "तापमंडल (Thermosphere)"],
     answerIndex: 1,
-    note: "Atmosphere order (bottom→top): Troposphere (weather), Stratosphere (ozone layer & jets), Mesosphere (coldest, meteors burn), Thermosphere/Ionosphere (radio waves), Exosphere.",
-    explanation: "About 90% of atmospheric ozone resides in the Stratosphere (approx. 15–35 km altitude), absorbing harmful UV-B radiation.",
-    trick: "T-S-M-T-E: 'Trust Me In The Exam' → S (Stratosphere) = S (Safety from UV / Ozone)."
+    note_en: "Atmosphere order (bottom→top): Troposphere (weather), Stratosphere (ozone layer & jets), Mesosphere (coldest, meteors burn), Thermosphere/Ionosphere (radio waves), Exosphere.",
+    note_hi: "वायुमंडल क्रम (नीचे→ऊपर): क्षोभमंडल (मौसम घटनाएँ), समतापमंडल (ओजोन परत व विमान), मध्यमंडल (सबसे ठंडा, उल्का जलना), आयनमंडल (रेडियो तरंगें), बहिर्मंडल।",
+    explanation_en: "About 90% of atmospheric ozone resides in the Stratosphere (approx. 15–35 km altitude), absorbing harmful UV-B radiation.",
+    explanation_hi: "वायुमंडल की लगभग 90% ओजोन समतापमंडल (15–35 km ऊँचाई) में पाई जाती है और हानिकारक पराबैंगनी (UV) किरणों को सोख लेती है।",
+    trick_en: "T-S-M-T-E ('Trust Me In The Exam') → 'S' (Stratosphere) = 'S' (Safety from UV).",
+    trick_hi: "समतापमंडल (S) = सुरक्षा (UV किरणों से ओजोन सुरक्षा)!"
   },
 
   // ── Indian Rivers & Lakes ──
@@ -47,10 +55,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "Which river is the longest Peninsular river in India and is popularly called 'Dakshin Ganga'?",
     q_hi: "भारत की सबसे लंबी प्रायद्वीपीय नदी कौन सी है, जिसे 'दक्षिण गंगा' भी कहा जाता है?",
     options: ["Krishna", "Godavari", "Kaveri", "Narmada"],
+    options_hi: ["कृष्णा", "गोदावरी", "कावेरी", "नर्मदा"],
     answerIndex: 1,
-    note: "Godavari (~1,465 km) = Longest peninsular river (origin: Trimbakeshwar, Nasik). Narmada & Tapi are major west-flowing rift-valley rivers forming estuaries.",
-    explanation: "The Godavari is India's second-longest river overall (after the Ganga) and the longest in Peninsular India, earning the name 'Dakshin Ganga'.",
-    trick: "Godavari = 'G' se Ganga, 'G' se Godavari = Dakshin Ganga!"
+    note_en: "Godavari (~1,465 km) = Longest peninsular river (origin: Trimbakeshwar, Nasik). Narmada & Tapi are major west-flowing rift-valley rivers forming estuaries.",
+    note_hi: "गोदावरी (~1,465 km) = सबसे लंबी प्रायद्वीपीय नदी (उद्गम: त्र्यंबकेश्वर, नासिक)। नर्मदा व ताप्ती पश्चिम-वाहिनी भ्रंश घाटी नदियाँ हैं (ज्वारनदमुख बनाती हैं)।",
+    explanation_en: "The Godavari is India's second-longest river overall (after the Ganga) and the longest in Peninsular India, earning the name 'Dakshin Ganga'.",
+    explanation_hi: "गोदावरी गंगा के बाद भारत की दूसरी सबसे लंबी और प्रायद्वीपीय भारत की सबसे लंबी नदी है, इसलिए इसे 'दक्षिण गंगा' / 'वृद्ध गंगा' कहते हैं।",
+    trick_en: "G = Ganga, G = Godavari = Dakshin Ganga!",
+    trick_hi: "G से गंगा, G से गोदावरी = दक्षिण गंगा!"
   },
   {
     id: "geo-riv-002",
@@ -63,10 +75,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "Which is the largest brackish water lagoon lake in India?",
     q_hi: "भारत की सबसे बड़ी खारे पानी की लैगून झील कौन सी है?",
     options: ["Wular Lake", "Chilika Lake", "Loktak Lake", "Sambhar Lake"],
+    options_hi: ["वुलर झील", "चिल्का झील", "लोकटक झील", "सांभर झील"],
     answerIndex: 1,
-    note: "Chilika (Odisha) = Largest brackish lagoon & 1st Ramsar site in India (1981). Wular (J&K) = Largest freshwater lake. Loktak (Manipur) = Only floating National Park (Keibul Lamjao). Sambhar (Rajasthan) = Largest inland salt lake.",
-    explanation: "Chilika Lake in Odisha is Asia's largest and the world's second-largest coastal lagoon, designated as India's first Ramsar Wetland site.",
-    trick: "Chilika = Chile (Bird) udte hain Odisha ki sabse badi lagoon par!"
+    note_en: "Chilika (Odisha) = Largest brackish lagoon & 1st Ramsar site in India (1981). Wular (J&K) = Largest freshwater lake. Loktak (Manipur) = Only floating National Park (Keibul Lamjao). Sambhar (Rajasthan) = Largest inland salt lake.",
+    note_hi: "चिल्का (ओडिशा) = सबसे बड़ी खारे पानी की लैगून व भारत की पहली रामसर साइट (1981)। वुलर (J&K) = सबसे बड़ी मीठे पानी की झील। लोकटक (मणिपुर) = तैरता नेशनल पार्क। सांभर (राजस्थान) = सबसे बड़ी अंतर्देशीय खारी झील।",
+    explanation_en: "Chilika Lake in Odisha is Asia's largest and the world's second-largest coastal lagoon, designated as India's first Ramsar Wetland site.",
+    explanation_hi: "ओडिशा की चिल्का झील एशिया की सबसे बड़ी तटीय लैगून झील है और यह भारत का पहला रामसर आर्द्रभूमि स्थल (1981) घोषित हुई थी।",
+    trick_en: "Chilika (Odisha) = 'Chil' (Eagle) flies over India's largest lagoon!",
+    trick_hi: "चिल्का = 'चील' उड़ती है ओडिशा की सबसे बड़ी खारी लैगून झील पर!"
   },
 
   // ── Climate & Soils ──
@@ -81,10 +97,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "Which soil type in India is also known as 'Regur Soil' and is ideal for growing cotton?",
     q_hi: "भारत की किस मिट्टी को 'रेगुर मिट्टी' भी कहा जाता है और यह कपास की खेती के लिए सर्वोत्तम है?",
     options: ["Alluvial Soil", "Black Soil", "Laterite Soil", "Red Soil"],
+    options_hi: ["जलोढ़ मिट्टी", "काली मिट्टी", "लैटेराइट मिट्टी", "लाल मिट्टी"],
     answerIndex: 1,
-    note: "Black Soil (Regur): Deccan Plateau, lava origin, self-ploughing, best for cotton. Alluvial Soil covers largest area in India (~40%, UP/Bihar/WB plains).",
-    explanation: "Black soil (Regur soil) is rich in clay, lime, iron, magnesia, and alumina, retaining moisture well and making it ideal for cotton cultivation.",
-    trick: "Kapas (Cotton) = Kaali Mitti (Black Soil = Regur)."
+    note_en: "Black Soil (Regur): Deccan Plateau, lava origin, self-ploughing, best for cotton. Alluvial Soil covers largest area in India (~40%, UP/Bihar/WB plains).",
+    note_hi: "काली मिट्टी (रेगुर): दक्कन पठार, लावा जनित, स्वतः जुताई वाली, कपास हेतु सर्वोत्तम। जलोढ़ मिट्टी भारत के सर्वाधिक क्षेत्रफल (~40%, UP/बिहार मैदानी भाग) पर फैली है।",
+    explanation_en: "Black soil (Regur soil) is rich in clay, lime, iron, magnesia, and alumina, retaining moisture well and making it ideal for cotton cultivation.",
+    explanation_hi: "काली (रेगुर) मिट्टी नमी धारण करने की उच्च क्षमता और चूना, लोहा, मैग्नीशिया की प्रचुरता के कारण कपास की खेती हेतु सर्वोत्तम है।",
+    trick_en: "Cotton = Black Cotton Soil (Regur).",
+    trick_hi: "कपास = काली मिट्टी (रेगुर मिट्टी) — 'क' से कपास, 'क' से काली!"
   },
   {
     id: "geo-cs-002",
@@ -97,10 +117,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "Which Indian state receives the majority of its annual rainfall from the retreating (North-East) monsoon during winter?",
     q_hi: "भारत का कौन सा राज्य अपनी वार्षिक वर्षा का अधिकांश भाग शीतकाल में लौटते हुए (उत्तर-पूर्वी) मानसून से प्राप्त करता है?",
     options: ["Kerala", "Maharashtra", "Tamil Nadu", "Gujarat"],
+    options_hi: ["केरल", "महाराष्ट्र", "तमिलनाडु", "गुजरात"],
     answerIndex: 2,
-    note: "South-West Monsoon (June–Sep): hits Kerala first (Malabar coast). North-East / Retreating Monsoon (Oct–Dec): gives heavy rain to Coromandel Coast (Tamil Nadu).",
-    explanation: "Tamil Nadu lies in the rain-shadow area of the Western Ghats during the South-West Monsoon, so it gets most rainfall from the retreating North-East Monsoon over the Bay of Bengal.",
-    trick: "Jaata Monsoon = Tamil Nadu (T se Thunder in Nov-Dec)."
+    note_en: "South-West Monsoon (June–Sep): hits Kerala first (Malabar coast). North-East / Retreating Monsoon (Oct–Dec): gives heavy rain to Coromandel Coast (Tamil Nadu).",
+    note_hi: "दक्षिण-पश्चिम मानसून (जून–सितं.): सबसे पहले केरल (मालाबार तट)। उत्तर-पूर्वी / लौटता मानसून (अक्टू.–दिसं.): कोरोमंडल तट (तमिलनाडु) में भारी वर्षा।",
+    explanation_en: "Tamil Nadu lies in the rain-shadow area of the Western Ghats during the South-West Monsoon, so it gets most rainfall from the retreating North-East Monsoon over the Bay of Bengal.",
+    explanation_hi: "तमिलनाडु दक्षिण-पश्चिम मानसून में पश्चिमी घाट के वृष्टि-छाया क्षेत्र में पड़ता है, इसलिए उसे मुख्य वर्षा शीतकाल में बंगाल की खाड़ी से आने वाले लौटते मानसून से मिलती है।",
+    trick_en: "Arriving monsoon → Kerala; Retreating winter monsoon → Tamil Nadu.",
+    trick_hi: "आता मानसून → केरल; जाता (लौटता) मानसून → तमिलनाडु!"
   },
 
   // ── National Parks & Resources ──
@@ -115,10 +139,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "Kaziranga National Park in Assam is globally renowned for conserving which endangered species?",
     q_hi: "असम का काजीरंगा राष्ट्रीय उद्यान विश्व स्तर पर किस लुप्तप्राय जीव के संरक्षण के लिए प्रसिद्ध है?",
     options: ["Asiatic Lion", "One-Horned Rhinoceros", "Snow Leopard", "Sangai Deer"],
+    options_hi: ["एशियाई शेर", "एक सींग वाला गैंडा", "हिम तेंदुआ", "संगाई हिरण"],
     answerIndex: 1,
-    note: "Key Parks: Kaziranga (Assam) = One-Horned Rhino; Gir (Gujarat) = Asiatic Lion; Hemis (Ladakh) = Snow Leopard; Keibul Lamjao (Manipur) = Sangai Deer; Jim Corbett (UK) = India's 1st National Park (1936).",
-    explanation: "Kaziranga National Park, a UNESCO World Heritage Site in Assam, hosts roughly two-thirds of the world's great one-horned rhinoceros population.",
-    trick: "Kazi = Rhino (ek seeng wala Genda, Assam)."
+    note_en: "Key Parks: Kaziranga (Assam) = One-Horned Rhino; Gir (Gujarat) = Asiatic Lion; Hemis (Ladakh) = Snow Leopard; Keibul Lamjao (Manipur) = Sangai Deer; Jim Corbett (UK) = India's 1st National Park (1936).",
+    note_hi: "प्रमुख पार्क: काजीरंगा (असम) = एक सींग वाला गैंडा; गिर (गुजरात) = एशियाई शेर; हेमिस (लद्दाख) = हिम तेंदुआ; केइबुल लामजाओ (मणिपुर) = संगाई हिरण; जिम कॉर्बेट (UK) = प्रथम नेशनल पार्क (1936)।",
+    explanation_en: "Kaziranga National Park, a UNESCO World Heritage Site in Assam, hosts roughly two-thirds of the world's great one-horned rhinoceros population.",
+    explanation_hi: "असम में स्थित UNESCO विश्व धरोहर स्थल काजीरंगा राष्ट्रीय उद्यान विश्व के लगभग दो-तिहाई एक सींग वाले गैंडों का घर है।",
+    trick_en: "Kaziranga (Assam) = Great One-Horned Rhino.",
+    trick_hi: "काजीरंगा (असम) = एक सींग वाला गैंडा (सुपर हिट PYQ)!"
   },
   {
     id: "geo-np-002",
@@ -131,10 +159,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "How many Indian states does the Tropic of Cancer (23°30' N) pass through?",
     q_hi: "कर्क रेखा (23°30' उत्तर) भारत के कितने राज्यों से होकर गुजरती है?",
     options: ["6 states", "7 states", "8 states", "9 states"],
+    options_hi: ["6 राज्य", "7 राज्य", "8 राज्य", "9 राज्य"],
     answerIndex: 2,
-    note: "8 States on Tropic of Cancer (West→East): Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. Note: It does NOT pass through UP!",
-    explanation: "The Tropic of Cancer divides India into roughly two equal halves and passes through exactly 8 states. It does not cross Uttar Pradesh.",
-    trick: "'Mitra Par Gamchha Jhaar' → Mizoram, Tripura, Paschim Bangal, Rajasthan, Gujarat, MP, Chhattisgarh, Jharkhand."
+    note_en: "8 States on Tropic of Cancer (West→East): Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. Note: It does NOT pass through UP!",
+    note_hi: "कर्क रेखा के 8 राज्य (पश्चिम→पूर्व): गुजरात, राजस्थान, MP, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा, मिजोरम। ध्यान दें: यह UP से नहीं गुजरती!",
+    explanation_en: "The Tropic of Cancer divides India into roughly two equal halves and passes through exactly 8 states. It does not cross Uttar Pradesh.",
+    explanation_hi: "कर्क रेखा भारत को लगभग दो बराबर भागों में बाँटती हुई ठीक 8 राज्यों से गुजरती है। यह उत्तर प्रदेश से नहीं गुजरती।",
+    trick_en: "8 States: GJ, RJ, MP, CG, JH, WB, TR, MZ ('Mitra Par Gamchha Jhaar').",
+    trick_hi: "'मित्र पर गमछा झार' → मिजोरम, त्रिपुरा, प. बंगाल, राजस्थान, गुजरात, MP, छत्तीसगढ़, झारखंड।"
   },
   {
     id: "geo-np-003",
@@ -147,10 +179,14 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "Which water channel separates the Andaman Islands from the Nicobar Islands?",
     q_hi: "कौन सा जल चैनल अंडमान द्वीप समूह को निकोबार द्वीप समूह से अलग करता है?",
     options: ["Eight Degree Channel", "Nine Degree Channel", "Ten Degree Channel", "Palk Strait"],
+    options_hi: ["आठ डिग्री चैनल", "नौ डिग्री चैनल", "दस डिग्री चैनल", "पाक जलडमरूमध्य"],
     answerIndex: 2,
-    note: "8° Channel = Minicoy & Maldives; 9° Channel = Lakshadweep & Minicoy; 10° Channel = Andaman & Nicobar; Palk Strait = India & Sri Lanka.",
-    explanation: "The Ten Degree Channel (located at 10° N latitude) lies between Little Andaman and Car Nicobar in the Bay of Bengal.",
-    trick: "A-N = 10° (Andaman-Nicobar = Dus number!). 8 = Maldives, 9 = Minicoy-Lakshadweep."
+    note_en: "8° Channel = Minicoy & Maldives; 9° Channel = Lakshadweep & Minicoy; 10° Channel = Andaman & Nicobar; Palk Strait = India & Sri Lanka.",
+    note_hi: "8° चैनल = मिनीकॉय व मालदीव; 9° चैनल = लक्षद्वीप व मिनीकॉय; 10° चैनल = अंडमान व निकोबार; पाक जलडमरूमध्य = भारत व श्रीलंका।",
+    explanation_en: "The Ten Degree Channel (located at 10° N latitude) lies between Little Andaman and Car Nicobar in the Bay of Bengal.",
+    explanation_hi: "10° उत्तरी अक्षांश पर स्थित दस डिग्री चैनल बंगाल की खाड़ी में लिटिल अंडमान और कार निकोबार को अलग करता है।",
+    trick_en: "A-N = 10° (Andaman–Nicobar), 9° = Minicoy–Lakshadweep, 8° = Maldives.",
+    trick_hi: "अंडमान–निकोबार = 10° ('दस नंबर')! 8 = मालदीव, 9 = लक्षद्वीप-मिनीकॉय।"
   },
   {
     id: "geo-np-004",
@@ -163,9 +199,13 @@ window.UPSI_DATA_BANK.geography = [
     q_en: "Which planet is known as 'Earth's Twin' and is the hottest planet in our Solar System?",
     q_hi: "किस ग्रह को 'पृथ्वी की जुड़वां बहन' कहा जाता है और यह सौरमंडल का सबसे गर्म ग्रह है?",
     options: ["Mercury", "Venus", "Mars", "Jupiter"],
+    options_hi: ["बुध (Mercury)", "शुक्र (Venus)", "मंगल (Mars)", "बृहस्पति (Jupiter)"],
     answerIndex: 1,
-    note: "Venus: Hottest planet (CO2 greenhouse), rotates East→West (retrograde), Morning/Evening Star. Mars: Red Planet. Jupiter: Largest planet.",
-    explanation: "Even though Mercury is closer to the Sun, Venus is hotter due to its dense carbon dioxide atmosphere causing a runaway greenhouse effect.",
-    trick: "Venus = 'V' for Very Hot & Twin (Evening/Morning Star)."
+    note_en: "Venus: Hottest planet (CO2 greenhouse), rotates East→West (retrograde), Morning/Evening Star. Mars: Red Planet. Jupiter: Largest planet.",
+    note_hi: "शुक्र: सबसे गर्म ग्रह (CO₂ ग्रीनहाउस), पूर्व→पश्चिम घूर्णन, भोर/सांझ का तारा। मंगल: लाल ग्रह। बृहस्पति: सबसे बड़ा ग्रह।",
+    explanation_en: "Even though Mercury is closer to the Sun, Venus is hotter due to its dense carbon dioxide atmosphere causing a runaway greenhouse effect.",
+    explanation_hi: "बुध सूर्य के अधिक निकट होने के बावजूद, शुक्र अपने सघन कार्बन डाइऑक्साइड वायुमंडल (ग्रीनहाउस प्रभाव) के कारण सौरमंडल का सबसे गर्म ग्रह है।",
+    trick_en: "Venus = 'V' for Very Hot & Earth's Twin (Morning/Evening Star).",
+    trick_hi: "शुक्र (Venus) = भोर व सांझ का तारा, पृथ्वी की जुड़वां बहन व सबसे गर्म!"
   }
 ];

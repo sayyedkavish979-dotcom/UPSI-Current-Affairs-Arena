@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#020B2B">
   <meta name="description" content="Universal UPSI 2026 Practice Arena with Hinglish voice briefing, Start Gate, Bilingual MCQs, Notes, Tricks, Timer, Resume & Red Zone.">
   <title>Arena — UPSI 2026 GS &amp; Law Practice Hub</title>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
   <link rel="manifest" href="./manifest.json">
   <link rel="stylesheet" href="./styles.css">
 </head>
@@ -13,7 +15,7 @@
   <main class="app" id="arenaApp">
     <header class="hero">
       <div class="hero-brand">
-        <img class="hero-logo" src="./up-police-logo.png" alt="UP Police emblem" onerror="this.style.display='none'">
+        <img class="hero-logo" src="./icon-512.png" alt="UP Police emblem" onerror="this.src='./up-police-logo.png'">
         <div class="hero-copy">
           <div class="eyebrow" id="arenaEyebrow">UPSI 2026 Hub</div>
           <h1 id="arenaTitle">UPSI Practice Arena</h1>
@@ -112,7 +114,14 @@
     <section id="notesView" class="mode-view">
       <div class="section-title">
         <h2>📌 Concise Revision Notes &amp; Tricks</h2>
-        <span id="notesCount"></span>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <span id="notesCount"></span>
+          <div class="lang-toggle" id="notesLangToggle" aria-label="Notes language">
+            <button type="button" class="active" data-lang="Both">Both</button>
+            <button type="button" data-lang="HI">HI</button>
+            <button type="button" data-lang="EN">EN</button>
+          </div>
+        </div>
       </div>
       <div class="card-grid-2" id="notesList"></div>
     </section>

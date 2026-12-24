@@ -13,10 +13,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "Which Indus Valley Civilization site is famous for having a well-engineered tidal dockyard?",
     q_hi: "सिंधु घाटी सभ्यता का कौन सा स्थल अपने सुविकसित गोदीबाड़ा (Dockyard) के लिए प्रसिद्ध है?",
     options: ["Harappa", "Mohenjo-daro", "Lothal", "Kalibangan"],
+    options_hi: ["हड़प्पा", "मोहनजोदड़ो", "लोथल", "कालीबंगा"],
     answerIndex: 2,
-    note: "Lothal (Gujarat, Bhogwa River): Dockyard, rice husk, fire altars, bead factory. Kalibangan (Rajasthan): Ploughed field. Dholavira (Gujarat): 3-part town & water management (UNESCO 2021).",
-    explanation: "Lothal, situated near the Gulf of Khambhat on the Bhogwa river in Gujarat, served as an important maritime trade centre with an artificial tidal dockyard.",
-    trick: "Lothal = 'Lo-Thal' (Samudri Jahaz Thaharne ka Sthan = Dockyard)."
+    note_en: "Lothal (Gujarat, Bhogwa River): Dockyard, rice husk, fire altars, bead factory. Kalibangan (Rajasthan): Ploughed field. Dholavira (Gujarat): 3-part town & water management (UNESCO 2021).",
+    note_hi: "लोथल (गुजरात, भोगवा नदी): गोदीबाड़ा, धान की भूसी, अग्निवेदिका, मनका कारखाना। कालीबंगा (राजस्थान): जुता हुआ खेत। धोलावीरा (गुजरात): 3-स्तरीय नगर व जल प्रबंधन (UNESCO 2021)।",
+    explanation_en: "Lothal, situated near the Gulf of Khambhat on the Bhogwa river in Gujarat, served as an important maritime trade centre with an artificial tidal dockyard.",
+    explanation_hi: "गुजरात में खंभात की खाड़ी के पास भोगवा नदी तट पर स्थित लोथल कृत्रिम ज्वारीय गोदीबाड़ा (Dockyard) के कारण प्रमुख समुद्री व्यापार केंद्र था।",
+    trick_en: "Lothal = 'Port Thal' (ships stop at Lothal dockyard).",
+    trick_hi: "लोथल = 'लो-थल' (समुद्री जहाज़ ठहरने का स्थान = गोदीबाड़ा)।"
   },
   {
     id: "his-anc-002",
@@ -29,10 +33,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "In which year was the decisive Battle of Plassey fought between the British East India Company and Siraj-ud-Daulah?",
     q_hi: "ब्रिटिश ईस्ट इंडिया कंपनी और नवाब सिराजुद्दौला के बीच निर्णायक प्लासी का युद्ध किस वर्ष लड़ा गया था?",
     options: ["1757", "1761", "1764", "1857"],
+    options_hi: ["1757", "1761", "1764", "1857"],
     answerIndex: 0,
-    note: "Battle of Plassey: 23 June 1757 (Clive vs Siraj-ud-Daulah). Third Battle of Panipat: 1761. Battle of Buxar: 22 Oct 1764 (Hector Munro vs combined forces).",
-    explanation: "The Battle of Plassey (23 June 1757) marked the beginning of British political dominance in India after Robert Clive defeated Nawab Siraj-ud-Daulah with the help of Mir Jafar's conspiracy.",
-    trick: "1757 = Plassey (100 saal baad 1857 Kranti!)."
+    note_en: "Battle of Plassey: 23 June 1757 (Clive vs Siraj-ud-Daulah). Third Battle of Panipat: 1761. Battle of Buxar: 22 Oct 1764 (Hector Munro vs combined forces).",
+    note_hi: "प्लासी का युद्ध: 23 जून 1757 (क्लाइव बनाम सिराजुद्दौला)। पानीपत का तीसरा युद्ध: 1761। बक्सर का युद्ध: 22 अक्टूबर 1764 (हेक्टर मुनरो बनाम संयुक्त सेना)।",
+    explanation_en: "The Battle of Plassey (23 June 1757) marked the beginning of British political dominance in India after Robert Clive defeated Nawab Siraj-ud-Daulah with the help of Mir Jafar's conspiracy.",
+    explanation_hi: "23 जून 1757 के प्लासी युद्ध में मीर जाफर के विश्वासघात की मदद से रॉबर्ट क्लाइव ने सिराजुद्दौला को हराया और भारत में ब्रिटिश शासन की नींव रखी।",
+    trick_en: "1757 = Plassey (exactly 100 years before the 1857 Revolt!).",
+    trick_hi: "1757 = प्लासी (ठीक 100 साल बाद 1857 की क्रांति!)।"
   },
   {
     id: "his-mod-001",
@@ -45,10 +53,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "Following the Chauri Chaura incident of February 1922 in Gorakhpur, which movement was called off by Mahatma Gandhi?",
     q_hi: "फरवरी 1922 में गोरखपुर के चौरी-चौरा कांड के बाद महात्मा गांधी ने कौन सा आंदोलन स्थगित कर दिया था?",
     options: ["Civil Disobedience Movement", "Non-Cooperation Movement", "Quit India Movement", "Swadeshi Movement"],
+    options_hi: ["सविनय अवज्ञा आंदोलन", "असहयोग आंदोलन", "भारत छोड़ो आंदोलन", "स्वदेशी आंदोलन"],
     answerIndex: 1,
-    note: "Chauri Chaura (Gorakhpur, UP): 4 Feb 1922. Led Gandhi to suspend the Non-Cooperation Movement (started 1 Aug 1920) on 12 Feb 1922 at Bardoli.",
-    explanation: "After a violent clash at Chauri Chaura in Gorakhpur district where a police station was burned down, Gandhi withdrew the Non-Cooperation Movement on grounds of ahimsa (non-violence).",
-    trick: "22 = Chauri Chaura (22 policeman) → Non-Cooperation (Asahyog) Band!"
+    note_en: "Chauri Chaura (Gorakhpur, UP): 4 Feb 1922. Led Gandhi to suspend the Non-Cooperation Movement (started 1 Aug 1920) on 12 Feb 1922 at Bardoli.",
+    note_hi: "चौरी-चौरा (गोरखपुर, UP): 4 फरवरी 1922। इसके बाद गांधीजी ने 12 फरवरी 1922 को बारदोली में असहयोग आंदोलन (शुरू: 1 अगस्त 1920) स्थगित कर दिया।",
+    explanation_en: "After a violent clash at Chauri Chaura in Gorakhpur district where a police station was burned down, Gandhi withdrew the Non-Cooperation Movement on grounds of ahimsa (non-violence).",
+    explanation_hi: "गोरखपुर जिले के चौरी-चौरा में थाना जलाने की हिंसक घटना के बाद अहिंसा के सिद्धांत पर गांधीजी ने असहयोग आंदोलन वापस ले लिया।",
+    trick_en: "1922 = Chauri Chaura (22 policemen) → Non-Cooperation halted.",
+    trick_hi: "1922 = चौरी-चौरा (22 पुलिसकर्मी) → असहयोग आंदोलन बंद!"
   },
   {
     id: "his-mod-002",
@@ -61,10 +73,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "Which revolutionary organization carried out the historic Kakori Train Action near Lucknow in August 1925?",
     q_hi: "अगस्त 1925 में लखनऊ के पास ऐतिहासिक 'काकोरी ट्रेन एक्शन' को किस क्रांतिकारी संगठन ने अंजाम दिया था?",
     options: ["Ghadar Party", "Hindustan Republican Association (HRA)", "Anushilan Samiti", "Indian National Army"],
+    options_hi: ["गदर पार्टी", "हिंदुस्तान रिपब्लिकन एसोसिएशन (HRA)", "अनुशीलन समिति", "आज़ाद हिंद फ़ौज"],
     answerIndex: 1,
-    note: "Kakori Train Action: 9 Aug 1925 (renamed from Kakori Conspiracy by UP Govt in 2021). Led by HRA (founded 1924, Kanpur) — Bismil, Ashfaqulla Khan, Roshan Singh, Rajendra Lahiri.",
-    explanation: "Members of the Hindustan Republican Association (HRA) executed the Kakori Train Action on 9 August 1925 to seize government treasury funds to support the freedom struggle.",
-    trick: "Kakori 1925 = HRA (Hindustan Republican Association); 1928 mein 'S' jud kar HSRA bana."
+    note_en: "Kakori Train Action: 9 Aug 1925 (renamed from Kakori Conspiracy by UP Govt in 2021). Led by HRA (founded 1924, Kanpur) — Bismil, Ashfaqulla Khan, Roshan Singh, Rajendra Lahiri.",
+    note_hi: "काकोरी ट्रेन एक्शन: 9 अगस्त 1925 (UP सरकार ने 2021 में नाम बदला)। HRA (स्थापना 1924, कानपुर) — बिस्मिल, अशफाकउल्ला खां, रोशन सिंह, राजेंद्र लाहिड़ी।",
+    explanation_en: "Members of the Hindustan Republican Association (HRA) executed the Kakori Train Action on 9 August 1925 to seize government treasury funds to support the freedom struggle.",
+    explanation_hi: "स्वतंत्रता संग्राम के लिए धन जुटाने हेतु हिंदुस्तान रिपब्लिकन एसोसिएशन (HRA) के क्रांतिकारियों ने 9 अगस्त 1925 को काकोरी ट्रेन एक्शन को अंजाम दिया।",
+    trick_en: "Kakori 1925 = HRA (later became HSRA in 1928 with 'Socialist').",
+    trick_hi: "काकोरी 1925 = HRA; 1928 में 'S' जुड़कर HSRA बना।"
   },
   {
     id: "his-ref-001",
@@ -77,10 +93,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "Who founded the 'Satyashodhak Samaj' in 1873 to fight caste discrimination and promote education?",
     q_hi: "जातिगत भेदभाव के विरुद्ध और शिक्षा को बढ़ावा देने के लिए 1873 में 'सत्यशोधक समाज' की स्थापना किसने की थी?",
     options: ["Raja Ram Mohan Roy", "Swami Dayananda Saraswati", "Jyotirao Phule", "E.V. Ramasamy Periyar"],
+    options_hi: ["राजा राममोहन राय", "स्वामी दयानंद सरस्वती", "ज्योतिराव फुले", "ई.वी. रामास्वामी पेरियार"],
     answerIndex: 2,
-    note: "Key Reformers: Brahmo Samaj (1828) – Raja Ram Mohan Roy; Arya Samaj (1875) – Dayananda Saraswati; Satyashodhak Samaj (1873) – Jyotirao Phule (Book: Gulamgiri); Ramakrishna Mission (1897) – Vivekananda.",
-    explanation: "Jyotirao Phule founded the Satyashodhak Samaj (Truth-Seekers' Society) on 24 September 1873 in Pune to champion equal social rights for marginalized communities and women.",
-    trick: "Satya = Phule (Satya ke Phool khilte hain = Jyotirao Phule)."
+    note_en: "Key Reformers: Brahmo Samaj (1828) – Raja Ram Mohan Roy; Arya Samaj (1875) – Dayananda Saraswati; Satyashodhak Samaj (1873) – Jyotirao Phule (Book: Gulamgiri); Ramakrishna Mission (1897) – Vivekananda.",
+    note_hi: "प्रमुख सुधारक: ब्रह्म समाज (1828) – राजा राममोहन राय; आर्य समाज (1875) – दयानंद सरस्वती; सत्यशोधक समाज (1873) – ज्योतिराव फुले (पुस्तक: गुलामगिरी); रामकृष्ण मिशन (1897) – विवेकानंद।",
+    explanation_en: "Jyotirao Phule founded the Satyashodhak Samaj (Truth-Seekers' Society) on 24 September 1873 in Pune to champion equal social rights for marginalized communities and women.",
+    explanation_hi: "ज्योतिराव फुले ने वंचित वर्गों व महिलाओं के समान सामाजिक अधिकारों और शिक्षा के लिए 24 सितंबर 1873 को पुणे में सत्यशोधक समाज की स्थापना की।",
+    trick_en: "Satyashodhak (1873) = Phule (Truth blossoms like flowers = Phule).",
+    trick_hi: "सत्य = फुले ('सत्य के फूल खिलते हैं' = ज्योतिराव फुले)।"
   },
   {
     id: "his-ref-002",
@@ -93,10 +113,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "At which session did the Indian National Congress pass the resolution for 'Purna Swaraj' (Complete Independence)?",
     q_hi: "भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में 'पूर्ण स्वराज' का प्रस्ताव पारित किया गया था?",
     options: ["Calcutta Session, 1928", "Lahore Session, 1929", "Karachi Session, 1931", "Lucknow Session, 1916"],
+    options_hi: ["कलकत्ता अधिवेशन, 1928", "लाहौर अधिवेशन, 1929", "कराची अधिवेशन, 1931", "लखनऊ अधिवेशन, 1916"],
     answerIndex: 1,
-    note: "Lahore Session (Dec 1929, Ravi river bank): President Jawaharlal Nehru. Resolution for Purna Swaraj passed; 26 Jan 1930 celebrated as first Independence Day (hence Republic Day on 26 Jan).",
-    explanation: "The Lahore Session of December 1929 declared Purna Swaraj (complete independence) as the Congress's goal and fixed 26 January 1930 to hoist the tricolour.",
-    trick: "1929 Lahore = Ravi nadi par Nehru ne Purna Swaraj ki 'Lahar' chalai."
+    note_en: "Lahore Session (Dec 1929, Ravi river bank): President Jawaharlal Nehru. Resolution for Purna Swaraj passed; 26 Jan 1930 celebrated as first Independence Day (hence Republic Day on 26 Jan).",
+    note_hi: "लाहौर अधिवेशन (दिसंबर 1929, रावी नदी तट): अध्यक्ष जवाहरलाल नेहरू। पूर्ण स्वराज प्रस्ताव पारित; 26 जनवरी 1930 को प्रथम स्वतंत्रता दिवस मनाया गया (इसीलिए 26 जनवरी को गणतंत्र दिवस)।",
+    explanation_en: "The Lahore Session of December 1929 declared Purna Swaraj (complete independence) as the Congress's goal and fixed 26 January 1930 to hoist the tricolour.",
+    explanation_hi: "दिसंबर 1929 के लाहौर अधिवेशन में कांग्रेस ने 'पूर्ण स्वराज' को अपना लक्ष्य घोषित किया और 26 जनवरी 1930 को तिरंगा फहराने का निर्णय लिया।",
+    trick_en: "1929 Lahore = Nehru raised the 'Wave' (Lahar) of Purna Swaraj.",
+    trick_hi: "1929 लाहौर = रावी तट पर नेहरू ने पूर्ण स्वराज की 'लहर' चलाई!"
   },
 
   // ── Internal Sub-Tab 2: UP Special ──
@@ -111,10 +135,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "Which district of Uttar Pradesh shares its boundary with the maximum number of states (four states)?",
     q_hi: "उत्तर प्रदेश का कौन सा जिला सर्वाधिक चार राज्यों की सीमा को स्पर्श करता है?",
     options: ["Saharanpur", "Sonbhadra", "Ballia", "Lalitpur"],
+    options_hi: ["सहारनपुर", "सोनभद्र", "बलिया", "ललितपुर"],
     answerIndex: 1,
-    note: "Sonbhadra touches 4 states: MP, Chhattisgarh, Jharkhand, Bihar. Saharanpur touches 3 states (UK, HP, HR). Lalitpur is surrounded on 3 sides by MP. Largest district: Lakhimpur Kheri; Smallest: Hapur.",
-    explanation: "Sonbhadra in south-eastern UP is the only district in India that borders four states: Madhya Pradesh, Chhattisgarh, Jharkhand, and Bihar.",
-    trick: "Sonbhadra = 'Sona 4-States se ghira' (MP, CG, JH, BR)."
+    note_en: "Sonbhadra touches 4 states: MP, Chhattisgarh, Jharkhand, Bihar. Saharanpur touches 3 states (UK, HP, HR). Lalitpur is surrounded on 3 sides by MP. Largest district: Lakhimpur Kheri; Smallest: Hapur.",
+    note_hi: "सोनभद्र 4 राज्यों (MP, छत्तीसगढ़, झारखंड, बिहार) को छूता है। सहारनपुर 3 राज्यों (UK, HP, HR) को। ललितपुर 3 ओर से MP से घिरा है। सबसे बड़ा जिला: लखीमपुर खीरी; सबसे छोटा: हापुड़।",
+    explanation_en: "Sonbhadra in south-eastern UP is the only district in India that borders four states: Madhya Pradesh, Chhattisgarh, Jharkhand, and Bihar.",
+    explanation_hi: "दक्षिण-पूर्वी उत्तर प्रदेश का सोनभद्र भारत का एकमात्र जिला है जो चार राज्यों — मध्य प्रदेश, छत्तीसगढ़, झारखंड और बिहार — की सीमा को छूता है।",
+    trick_en: "Sonbhadra = 'Sona' bordered by 4 states (MP, CG, JH, BR).",
+    trick_hi: "सोनभद्र = 'सोना 4 राज्यों से घिरा' (MP, CG, JH, BR)।"
   },
   {
     id: "up-geo-002",
@@ -127,10 +155,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "Dudhwa National Park, the only National Park in Uttar Pradesh, is located in which district?",
     q_hi: "उत्तर प्रदेश का एकमात्र राष्ट्रीय उद्यान 'दुधवा राष्ट्रीय उद्यान' किस जिले में स्थित है?",
     options: ["Pilibhit", "Lakhimpur Kheri", "Bahraich", "Mirzapur"],
+    options_hi: ["पीलीभीत", "लखीमपुर खीरी", "बहराइच", "मिर्जापुर"],
     answerIndex: 1,
-    note: "Dudhwa National Park (Lakhimpur Kheri): Est. 1977, Tiger Reserve in 1987. UP State Animal: Barasingha (Swamp Deer); State Bird: Sarus Crane; State Tree: Ashoka; State Flower: Palash.",
-    explanation: "Dudhwa National Park lies in the Terai belt of Lakhimpur Kheri district near the Indo-Nepal border and is renowned for Barasingha (swamp deer) and tigers.",
-    trick: "Lakhimpur Kheri = 'Kheer' banti hai 'Doodh' se = Dudhwa!"
+    note_en: "Dudhwa National Park (Lakhimpur Kheri): Est. 1977, Tiger Reserve in 1987. UP State Animal: Barasingha (Swamp Deer); State Bird: Sarus Crane; State Tree: Ashoka; State Flower: Palash.",
+    note_hi: "दुधवा राष्ट्रीय उद्यान (लखीमपुर खीरी): स्थापना 1977, टाइगर रिजर्व 1987। UP राजकीय पशु: बारहसिंगा; पक्षी: सारस क्रेन; वृक्ष: अशोक; पुष्प: पलाश।",
+    explanation_en: "Dudhwa National Park lies in the Terai belt of Lakhimpur Kheri district near the Indo-Nepal border and is renowned for Barasingha (swamp deer) and tigers.",
+    explanation_hi: "दुधवा राष्ट्रीय उद्यान भारत-नेपाल सीमा के पास लखीमपुर खीरी के तराई क्षेत्र में स्थित है और बारहसिंगा व बाघों के लिए प्रसिद्ध है।",
+    trick_en: "Lakhimpur Kheri → 'Kheer' is made from 'Milk' (Doodh) = Dudhwa!",
+    trick_hi: "लखीमपुर खीरी → 'खीर' बनती है 'दूध' से = दुधवा!"
   },
   {
     id: "up-cul-001",
@@ -143,10 +175,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "The famous traditional folk dance 'Charkula', involving balancing 108 oil lamps, belongs to which region of UP?",
     q_hi: "108 तेल के दीयों का संतुलन बनाकर किया जाने वाला प्रसिद्ध लोक नृत्य 'चरकुला' उत्तर प्रदेश के किस क्षेत्र से संबंधित है?",
     options: ["Awadh", "Bundelkhand", "Braj", "Purvanchal"],
+    options_hi: ["अवध", "बुंदेलखंड", "ब्रज", "पूर्वांचल"],
     answerIndex: 2,
-    note: "UP Folk Dances: Braj = Charkula, Raslila; Bundelkhand = Rai, Dhuria, Pai-Danda; Purvanchal = Kajri, Chaitali, Dhobia; Awadh = Jogini; Sonbhadra = Karma.",
-    explanation: "Charkula is a celebrated folk dance of the Braj region (Mathura-Vrindavan) traditionally performed on the third day after Holi.",
-    trick: "Braj mein Krishna ji + Charkula (108 deepakon ki mala)."
+    note_en: "UP Folk Dances: Braj = Charkula, Raslila; Bundelkhand = Rai, Dhuria, Pai-Danda; Purvanchal = Kajri, Chaitali, Dhobia; Awadh = Jogini; Sonbhadra = Karma.",
+    note_hi: "UP लोक नृत्य: ब्रज = चरकुला, रासलीला; बुंदेलखंड = राई, धुरिया, पाई-डंडा; पूर्वांचल = कजरी, चैताली, धोबिया; अवध = जोगिनी; सोनभद्र = करमा।",
+    explanation_en: "Charkula is a celebrated folk dance of the Braj region (Mathura-Vrindavan) traditionally performed on the third day after Holi.",
+    explanation_hi: "चरकुला ब्रज क्षेत्र (मथुरा-वृंदावन) का प्रसिद्ध पारंपरिक लोक नृत्य है, जो परंपरागत रूप से होली के तीसरे दिन किया जाता है।",
+    trick_en: "Braj (Mathura) = Charkula (108 lamps pyramid).",
+    trick_hi: "ब्रज में कृष्ण जी + चरकुला (108 दीपकों का पिरामिड)!"
   },
   {
     id: "up-cul-002",
@@ -159,10 +195,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "In which city of Uttar Pradesh is the famous Hindu-Muslim unity festival 'Sulh-e-Kul' celebrated?",
     q_hi: "उत्तर प्रदेश के किस शहर में हिंदू-मुस्लिम एकता का प्रतीक प्रसिद्ध 'सुलह-ए-कुल' उत्सव मनाया जाता है?",
     options: ["Varanasi", "Lucknow", "Agra", "Prayagraj"],
+    options_hi: ["वाराणसी", "लखनऊ", "आगरा", "प्रयागराज"],
     answerIndex: 2,
-    note: "UP Famous Festivals: Sulh-e-Kul = Agra; Taj Mahotsav = Agra; Kumbh/Magh Mela = Prayagraj; Lathmar Holi = Barsana (Mathura); Deva Sharif Mela = Barabanki; Nauchandi Mela = Meerut.",
-    explanation: "Sulh-e-Kul (meaning 'universal peace') is celebrated annually in Agra reflecting Emperor Akbar's policy of religious harmony.",
-    trick: "Sulh-e-Kul = Akbar = Agra (sab 'A' se)."
+    note_en: "UP Famous Festivals: Sulh-e-Kul = Agra; Taj Mahotsav = Agra; Kumbh/Magh Mela = Prayagraj; Lathmar Holi = Barsana (Mathura); Deva Sharif Mela = Barabanki; Nauchandi Mela = Meerut.",
+    note_hi: "UP प्रसिद्ध उत्सव/मेले: सुलह-ए-कुल व ताज महोत्सव = आगरा; कुंभ/माघ मेला = प्रयागराज; लठमार होली = बरसाना (मथुरा); देवा शरीफ मेला = बाराबंकी; नौचंदी मेला = मेरठ।",
+    explanation_en: "Sulh-e-Kul (meaning 'universal peace') is celebrated annually in Agra reflecting Emperor Akbar's policy of religious harmony.",
+    explanation_hi: "सुलह-ए-कुल (अर्थ: 'सार्वभौमिक शांति') प्रतिवर्ष आगरा में सम्राट अकबर की धार्मिक सद्भाव नीति के प्रतीक के रूप में मनाया जाता है।",
+    trick_en: "Sulh-e-Kul = Akbar = Agra (both start with 'A').",
+    trick_hi: "सुलह-ए-कुल = अकबर = आगरा (दोनों 'अ' से)!"
   },
   {
     id: "up-gov-001",
@@ -175,10 +215,14 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "On which occasion did Uttar Pradesh launch the 'One District One Product' (ODOP) scheme in 2018?",
     q_hi: "उत्तर प्रदेश में 'एक जिला एक उत्पाद' (ODOP) योजना वर्ष 2018 में किस अवसर पर शुरू की गई थी?",
     options: ["Republic Day", "Uttar Pradesh Diwas (24 January)", "Independence Day", "Gandhi Jayanti"],
+    options_hi: ["गणतंत्र दिवस", "उत्तर प्रदेश दिवस (24 जनवरी)", "स्वतंत्रता दिवस", "गांधी जयंती"],
     answerIndex: 1,
-    note: "UP Foundation Day (UP Diwas): 24 January (on 24 Jan 1950 United Provinces was renamed Uttar Pradesh). ODOP launched on 24 Jan 2018. Key ODOP: Moradabad=Brass, Aligarh=Locks, Meerut=Sports goods, Bhadohi=Carpets.",
-    explanation: "The UP Government launched the flagship ODOP scheme on 24 January 2018 (Uttar Pradesh Diwas) to promote unique traditional crafts and industries across all 75 districts.",
-    trick: "24 Jan 1950 = Naam Mila (UP); 24 Jan 2018 = Kaam Mila (ODOP)!"
+    note_en: "UP Foundation Day (UP Diwas): 24 January (on 24 Jan 1950 United Provinces was renamed Uttar Pradesh). ODOP launched on 24 Jan 2018. Key ODOP: Moradabad=Brass, Aligarh=Locks, Meerut=Sports goods, Bhadohi=Carpets.",
+    note_hi: "UP दिवस: 24 जनवरी (24 जन. 1950 को यूनाइटेड प्रोविंस से नाम बदलकर उत्तर प्रदेश हुआ)। ODOP शुरुआत: 24 जन. 2018। मुरादाबाद=पीतल, अलीगढ़=ताले, मेरठ=खेल सामान, भदोही=कालीन।",
+    explanation_en: "The UP Government launched the flagship ODOP scheme on 24 January 2018 (Uttar Pradesh Diwas) to promote unique traditional crafts and industries across all 75 districts.",
+    explanation_hi: "सभी 75 जिलों के पारंपरिक शिल्प और उद्योगों को बढ़ावा देने के लिए UP सरकार ने 24 जनवरी 2018 (उत्तर प्रदेश दिवस) को ODOP योजना शुरू की।",
+    trick_en: "24 Jan 1950 = UP got its Name; 24 Jan 2018 = ODOP launched!",
+    trick_hi: "24 जनवरी 1950 = नाम मिला (UP); 24 जनवरी 2018 = काम मिला (ODOP)!"
   },
   {
     id: "up-gov-002",
@@ -191,9 +235,13 @@ window.UPSI_DATA_BANK["history-up"] = [
     q_en: "How many Lok Sabha and Rajya Sabha seats does Uttar Pradesh have respectively?",
     q_hi: "उत्तर प्रदेश में क्रमशः लोकसभा और राज्यसभा की कितनी सीटें हैं?",
     options: ["75 and 30", "80 and 31", "84 and 32", "78 and 28"],
+    options_hi: ["75 और 30", "80 और 31", "84 और 32", "78 और 28"],
     answerIndex: 1,
-    note: "UP Legislature: Lok Sabha = 80, Rajya Sabha = 31, Vidhan Sabha = 403 (bicameral), Vidhan Parishad = 100. Districts = 75, Divisions (Mandal) = 18.",
-    explanation: "Being India's most populous state, UP holds the highest parliamentary representation with 80 Lok Sabha seats and 31 Rajya Sabha seats.",
-    trick: "80 LS, 31 RS, 403 VS, 100 VP — '80-31, 403-100'!"
+    note_en: "UP Legislature: Lok Sabha = 80, Rajya Sabha = 31, Vidhan Sabha = 403 (bicameral), Vidhan Parishad = 100. Districts = 75, Divisions (Mandal) = 18.",
+    note_hi: "UP विधायिका: लोकसभा = 80, राज्यसभा = 31, विधानसभा = 403 (द्विसदनीय), विधान परिषद = 100। जिले = 75, मंडल = 18।",
+    explanation_en: "Being India's most populous state, UP holds the highest parliamentary representation with 80 Lok Sabha seats and 31 Rajya Sabha seats.",
+    explanation_hi: "भारत का सर्वाधिक जनसंख्या वाला राज्य होने के कारण UP के पास संसद में सर्वाधिक 80 लोकसभा और 31 राज्यसभा सीटें हैं।",
+    trick_en: "Memorize '80-31, 403-100' (LS-RS, VS-VP).",
+    trick_hi: "रट लो: '80-31, 403-100' (लोकसभा-राज्यसभा, विधानसभा-विधान परिषद)!"
   }
 ];

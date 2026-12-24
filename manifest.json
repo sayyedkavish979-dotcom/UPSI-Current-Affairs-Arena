@@ -1,7 +1,7 @@
 {
   "name": "UPSI 2026 GS & Law Practice Hub",
-  "short_name": "UPSI 2026 Hub",
-  "description": "Multi-subject UPSI 2026 GS & Law Practice Hub with Hinglish voice briefings, bilingual MCQs, notes, tricks, 40Q combine mock tests, PYQ vault, and Red Zone revision.",
+  "short_name": "UPSI Hub",
+  "description": "Multi-subject bilingual UPSI 2026 GS & Law Practice Hub with Hinglish voice briefings, bilingual MCQs, Quick Notes, Memory Tricks, 40Q combine mock tests, PYQ vault, and Red Zone revision.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -11,8 +11,14 @@
   "lang": "en-IN",
   "icons": [
     {
-      "src": "./up-police-logo.png",
-      "sizes": "any",
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     }

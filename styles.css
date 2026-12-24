@@ -1173,9 +1173,31 @@ select, input[type="search"] {
 }
 
 .feedback.show { display: block; }
-.feedback p { margin: 5px 0; color: var(--muted); }
+.feedback p { margin: 6px 0; color: var(--muted); }
 .feedback strong { color: var(--text); }
 .feedback .trick-line { color: var(--gold); font-weight: 700; }
+
+/* ── Bilingual Text Helpers (Both / HI / EN) ── */
+.opt-en, .opt-hi { display: inline; }
+.opt-sep { color: var(--muted); font-weight: 500; margin: 0 4px; }
+.opt-hi { color: var(--muted); font-weight: 600; }
+.option.correct .opt-hi, .option.wrong .opt-hi { color: inherit; opacity: .92; }
+.bi-block { margin: 6px 0; }
+.bi-hi { display: block; color: var(--muted); margin-top: 2px; font-weight: 500; }
+.bi-en { display: block; }
+.note-trick .bi-hi, .feedback .trick-line .bi-hi { color: rgba(255, 212, 0, .88); }
+[data-theme="light"] .note-trick .bi-hi,
+[data-theme="light"] .feedback .trick-line .bi-hi { color: #6e4800; }
+.note-card h3 .bi-hi { font-size: .92rem; color: var(--muted); font-weight: 700; margin-top: 3px; }
+.news-card h3 .bi-hi { font-size: .92rem; color: var(--muted); font-weight: 700; margin-top: 3px; }
+.note-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
 
 /* ── Session Summary Banner ── */
 .result-summary {

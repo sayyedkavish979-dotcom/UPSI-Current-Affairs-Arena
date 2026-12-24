@@ -13,10 +13,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under the Bharatiya Nyaya Sanhita (BNS), 2023, which section prescribes the punishment for murder?",
     q_hi: "भारतीय न्याय संहिता (BNS), 2023 की किस धारा में हत्या (मर्डर) की सजा निर्धारित की गई है?",
     options: ["Section 101", "Section 103", "Section 109", "Section 302"],
+    options_hi: ["धारा 101", "धारा 103", "धारा 109", "धारा 302"],
     answerIndex: 1,
-    note: "BNS 2023 replaced IPC 1860 (effective 1 July 2024). Total 358 sections. Section 101 defines murder; Section 103 prescribes punishment (103(2) covers mob lynching by 5+ persons).",
-    explanation: "Section 302 of the old IPC has been replaced by Section 103 in BNS 2023. Section 101 defines murder, Section 103 prescribes punishment, and Section 109 covers attempt to murder.",
-    trick: "101 = Definition of Murder, 103 = Saza (1-0-3 = 'Ek Zero Three', Murder ki Saza free nahi!)."
+    note_en: "BNS 2023 replaced IPC 1860 (effective 1 July 2024). Total 358 sections. Section 101 defines murder; Section 103 prescribes punishment (103(2) covers mob lynching by 5+ persons).",
+    note_hi: "BNS 2023 ने IPC 1860 को बदला (1 जुलाई 2024 से लागू)। कुल 358 धाराएँ हैं। धारा 101 हत्या की परिभाषा और धारा 103 हत्या की सजा बताती है (103(2) मॉब लिंचिंग)।",
+    explanation_en: "Section 302 of the old IPC has been replaced by Section 103 in BNS 2023. Section 101 defines murder, Section 103 prescribes punishment, and Section 109 covers attempt to murder.",
+    explanation_hi: "पुरानी IPC की धारा 302 को BNS 2023 में धारा 103 से बदल दिया गया है। धारा 101 हत्या को परिभाषित करती है, धारा 103 दंड देती है, और धारा 109 हत्या के प्रयास से जुड़ी है।",
+    trick_en: "101 = Definition of Murder, 103 = Punishment (remember old 302 ends in 02, new 103 is one step after 101).",
+    trick_hi: "101 = हत्या की परिभाषा, 103 = सज़ा ('एक-जीरो-तीन', मर्डर की सज़ा फ्री नहीं!)"
   },
   {
     id: "mool-bns-002",
@@ -29,10 +33,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Which section of BNS 2023 introduces 'Organised Crime' as a new standalone offence?",
     q_hi: "BNS 2023 की किस धारा में 'संगठित अपराध' (Organised Crime) को एक नए स्वतंत्र अपराध के रूप में शामिल किया गया है?",
     options: ["Section 111", "Section 112", "Section 304", "Section 318"],
+    options_hi: ["धारा 111", "धारा 112", "धारा 304", "धारा 318"],
     answerIndex: 0,
-    note: "BNS Section 111 = Organised Crime; Section 112 = Petty Organised Crime; Section 304 = Snatching; Section 318 = Cheating (old IPC 420).",
-    explanation: "Section 111 of BNS 2023 defines and punishes organised crime including kidnapping, robbery, vehicle theft, extortion, land grabbing, and cyber-crimes committed by a syndicate.",
-    trick: "Triple One (111) = Gang of One-One-One acting together = Organised Crime."
+    note_en: "BNS Section 111 = Organised Crime; Section 112 = Petty Organised Crime; Section 304 = Snatching; Section 318 = Cheating (old IPC 420).",
+    note_hi: "BNS धारा 111 = संगठित अपराध; धारा 112 = छोटा संगठित अपराध; धारा 304 = झपटमारी (Snatching); धारा 318 = धोखाधड़ी (पुरानी IPC 420)।",
+    explanation_en: "Section 111 of BNS 2023 defines and punishes organised crime including kidnapping, robbery, vehicle theft, extortion, land grabbing, and cyber-crimes committed by a syndicate.",
+    explanation_hi: "BNS 2023 की धारा 111 किसी सिंडिकेट द्वारा किए गए अपहरण, डकैती, वाहन चोरी, जबरन वसूली, भूमि कब्जा और साइबर अपराध जैसे संगठित अपराधों को परिभाषित एवं दंडित करती है।",
+    trick_en: "Triple One (111) = A gang of '1-1-1' acting together as a syndicate = Organised Crime.",
+    trick_hi: "ट्रिपल वन (111) = एक-एक-एक मिलकर गैंग बनाएँ = संगठित अपराध (Organised Crime)।"
   },
   {
     id: "mool-bns-003",
@@ -45,10 +53,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Which new form of punishment was formally introduced under Section 4(f) of BNS 2023?",
     q_hi: "BNS 2023 की धारा 4(f) के अंतर्गत किस नए प्रकार के दंड को औपचारिक रूप से शामिल किया गया है?",
     options: ["Solitary confinement", "Community service", "House arrest", "Public apology"],
+    options_hi: ["एकांत कारावास", "सामुदायिक सेवा (Community Service)", "नज़रबंदी (House Arrest)", "सार्वजनिक माफी"],
     answerIndex: 1,
-    note: "BNS Section 4 lists 6 types of punishments: Death, Life imprisonment, Imprisonment (rigorous/simple), Forfeiture of property, Fine, and Community service (4(f)).",
-    explanation: "Community service was introduced under Section 4(f) of BNS 2023 for minor offences like petty theft (under ₹5,000 if restored), defamation, and misconduct in public by an intoxicated person.",
-    trick: "4(f) = 'F' for Free Service = Community Service!"
+    note_en: "BNS Section 4 lists 6 types of punishments: Death, Life imprisonment, Imprisonment (rigorous/simple), Forfeiture of property, Fine, and Community service (4(f)).",
+    note_hi: "BNS धारा 4 में 6 प्रकार के दंड हैं: मृत्युदंड, आजीवन कारावास, कारावास (कठोर/साधारण), संपत्ति ज़ब्ती, जुर्माना, और सामुदायिक सेवा (4(f))।",
+    explanation_en: "Community service was introduced under Section 4(f) of BNS 2023 for minor offences like petty theft (under ₹5,000 if restored), defamation, and misconduct in public by an intoxicated person.",
+    explanation_hi: "छोटे अपराधों (जैसे ₹5,000 से कम की चोरी यदि सामान लौट जाए, मानहानि, नशे में सार्वजनिक दुर्व्यवहार) के लिए BNS धारा 4(f) में सामुदायिक सेवा को नए दंड के रूप में जोड़ा गया है।",
+    trick_en: "4(f) = 'F' for Free Service = Community Service.",
+    trick_hi: "4(f) = 'F' से फ्री सेवा = सामुदायिक सेवा (Community Service)!"
   },
 
   // ── BNSS (Bharatiya Nagarik Suraksha Sanhita, 2023) ──
@@ -63,10 +75,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under BNSS 2023, which section legally recognizes Zero FIR and electronic filing of FIR (e-FIR)?",
     q_hi: "BNSS 2023 की किस धारा के तहत ज़ीरो एफआईआर (Zero FIR) और ई-एफआईआर (e-FIR) को कानूनी मान्यता दी गई है?",
     options: ["Section 35", "Section 105", "Section 173(1)", "Section 176(3)"],
+    options_hi: ["धारा 35", "धारा 105", "धारा 173(1)", "धारा 176(3)"],
     answerIndex: 2,
-    note: "BNSS Section 173(1) replaces CrPC 154: allows Zero FIR (irrespective of jurisdiction) & e-FIR (must be signed within 3 days). Section 173(3) allows 14-day preliminary inquiry for 3–7 yr offences with DSP approval.",
-    explanation: "Section 173(1) of BNSS mandates registration of information of a cognizable offence irrespective of territorial jurisdiction (Zero FIR) and permits filing via electronic communication (e-FIR).",
-    trick: "173 = 'Ek-Saat-Teen' = Saath mein har thaane mein FIR = Zero FIR & e-FIR."
+    note_en: "BNSS Section 173(1) replaces CrPC 154: allows Zero FIR (irrespective of jurisdiction) & e-FIR (must be signed within 3 days). Section 173(3) allows 14-day preliminary inquiry for 3–7 yr offences with DSP approval.",
+    note_hi: "BNSS धारा 173(1) पुरानी CrPC 154 के स्थान पर है: इसमें Zero FIR (क्षेत्राधिकार से परे) और e-FIR (3 दिन में हस्ताक्षर अनिवार्य) मान्य हैं। धारा 173(3) में 3–7 वर्ष सजा वाले अपराधों हेतु 14 दिन की प्रारंभिक जांच (DSP अनुमति से)।",
+    explanation_en: "Section 173(1) of BNSS mandates registration of information of a cognizable offence irrespective of territorial jurisdiction (Zero FIR) and permits filing via electronic communication (e-FIR).",
+    explanation_hi: "BNSS की धारा 173(1) किसी संज्ञेय अपराध की सूचना क्षेत्राधिकार की परवाह किए बिना दर्ज करने (Zero FIR) और इलेक्ट्रॉनिक माध्यम से दर्ज कराने (e-FIR) को कानूनी मान्यता देती है।",
+    trick_en: "173 = '1-7-3' — 'Saath' (7) in every police station = Zero FIR & e-FIR.",
+    trick_hi: "173 = 'एक-साथ-तीन' = साथ में हर थाने में FIR (Zero FIR व e-FIR)।"
   },
   {
     id: "mool-bnss-002",
@@ -79,10 +95,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under BNSS Section 176(3), a forensic expert's visit to the crime scene is mandatory for offences punishable with imprisonment of at least:",
     q_hi: "BNSS की धारा 176(3) के अनुसार, कम से कम कितने वर्ष की सजा वाले अपराधों में फोरेंसिक विशेषज्ञ का घटनास्थल पर जाना अनिवार्य है?",
     options: ["3 years", "5 years", "7 years", "10 years"],
+    options_hi: ["3 वर्ष", "5 वर्ष", "7 वर्ष", "10 वर्ष"],
     answerIndex: 2,
-    note: "BNSS Section 176(3): Mandatory forensic team visit for offences punishable with 7 years or more. Section 105: Mandatory audio-video recording of search and seizure.",
-    explanation: "To strengthen evidence quality and conviction rates, BNSS Section 176(3) mandates forensic experts to collect evidence and videograph the process for all offences punishable with 7 years or more.",
-    trick: "7 saal ki saza = Saat-Forensic = Section 176(3)."
+    note_en: "BNSS Section 176(3): Mandatory forensic team visit for offences punishable with 7 years or more. Section 105: Mandatory audio-video recording of search and seizure.",
+    note_hi: "BNSS धारा 176(3): 7 वर्ष या अधिक सजा वाले अपराधों में फोरेंसिक टीम का निरीक्षण अनिवार्य। धारा 105: तलाशी एवं जब्ती की ऑडियो-वीडियो रिकॉर्डिंग अनिवार्य।",
+    explanation_en: "To strengthen evidence quality and conviction rates, BNSS Section 176(3) mandates forensic experts to collect evidence and videograph the process for all offences punishable with 7 years or more.",
+    explanation_hi: "साक्ष्य की गुणवत्ता बढ़ाने के लिए BNSS धारा 176(3) में 7 वर्ष या उससे अधिक दंडनीय सभी अपराधों में फोरेंसिक विशेषज्ञ द्वारा घटनास्थल पर साक्ष्य संग्रह और वीडियोग्राफी अनिवार्य है।",
+    trick_en: "7 years = '7' inside 176(3) — easy visual anchor!",
+    trick_hi: "176(3) के बीच में भी '7' है = 7 वर्ष या अधिक सजा → फोरेंसिक अनिवार्य!"
   },
   {
     id: "mool-bnss-003",
@@ -95,10 +115,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Which section of BNSS 2023 replaced Section 41 of the CrPC regarding arrest without warrant?",
     q_hi: "बिना वारंट गिरफ्तारी से संबंधित CrPC की धारा 41 को BNSS 2023 की किस धारा से बदला गया है?",
     options: ["Section 35", "Section 43", "Section 105", "Section 187"],
+    options_hi: ["धारा 35", "धारा 43", "धारा 105", "धारा 187"],
     answerIndex: 0,
-    note: "BNSS Section 35 replaces CrPC 41 (arrest without warrant & notice of appearance). Section 35(7) requires DSP permission before arresting infirm/elderly (60+) persons for offences punishable below 3 years.",
-    explanation: "Section 35 of BNSS consolidates the provisions of CrPC Sections 41 and 41A concerning power of police to arrest without warrant and issuing notice of appearance.",
-    trick: "35 = Old 41; '35 mein police kare arrest bina warrant'."
+    note_en: "BNSS Section 35 replaces CrPC 41 (arrest without warrant & notice of appearance). Section 35(7) requires DSP permission before arresting infirm/elderly (60+) persons for offences punishable below 3 years.",
+    note_hi: "BNSS धारा 35 पुरानी CrPC 41 के स्थान पर है (बिना वारंट गिरफ्तारी व उपस्थिति नोटिस)। धारा 35(7) में 3 वर्ष से कम सजा वाले अपराध हेतु 60+ आयु/बीमार व्यक्ति की गिरफ्तारी से पहले DSP की अनुमति अनिवार्य है।",
+    explanation_en: "Section 35 of BNSS consolidates the provisions of CrPC Sections 41 and 41A concerning power of police to arrest without warrant and issuing notice of appearance.",
+    explanation_hi: "BNSS की धारा 35 में CrPC की धारा 41 और 41A को मिलाकर बिना वारंट गिरफ्तारी की शक्ति और उपस्थिति नोटिस जारी करने के प्रावधान रखे गए हैं।",
+    trick_en: "35 replaces 41 (41 − 6 = 35): Police power to arrest without warrant.",
+    trick_hi: "35 = पुरानी 41; '35 में पुलिस करे बिना वारंट गिरफ्तारी'।"
   },
 
   // ── BSA (Bharatiya Sakshya Adhiniyam, 2023) ──
@@ -113,10 +137,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under BSA 2023, which section governs the admissibility of electronic or digital records (replacing Section 65B of the Evidence Act)?",
     q_hi: "BSA 2023 की किस धारा में इलेक्ट्रॉनिक या डिजिटल रिकॉर्ड की स्वीकार्यता का प्रावधान है (जो साक्ष्य अधिनियम की धारा 65B के स्थान पर आई है)?",
     options: ["Section 23", "Section 26", "Section 57", "Section 63"],
+    options_hi: ["धारा 23", "धारा 26", "धारा 57", "धारा 63"],
     answerIndex: 3,
-    note: "BSA 2023 has 170 sections (replaced Indian Evidence Act 1872). Section 63 = Admissibility of electronic records (hash value certificate in Schedule). Section 57 = Primary evidence.",
-    explanation: "Section 63 of the Bharatiya Sakshya Adhiniyam (BSA) replaces Section 65B of the Indian Evidence Act, treating electronic records as secondary evidence admissible with a standardized certificate including hash value.",
-    trick: "65B → 63 (Sirf 2 number ghat gaye! 65 - 2 = 63 = Electronic Evidence)."
+    note_en: "BSA 2023 has 170 sections (replaced Indian Evidence Act 1872). Section 63 = Admissibility of electronic records (hash value certificate in Schedule). Section 57 = Primary evidence.",
+    note_hi: "BSA 2023 में 170 धाराएँ हैं (भारतीय साक्ष्य अधिनियम 1872 के स्थान पर)। धारा 63 = इलेक्ट्रॉनिक रिकॉर्ड की स्वीकार्यता (हैश वैल्यू प्रमाणपत्र सहित)। धारा 57 = प्राथमिक साक्ष्य।",
+    explanation_en: "Section 63 of the Bharatiya Sakshya Adhiniyam (BSA) replaces Section 65B of the Indian Evidence Act, treating electronic records as secondary evidence admissible with a standardized certificate including hash value.",
+    explanation_hi: "BSA की धारा 63 पुरानी धारा 65B के स्थान पर है। इसके तहत इलेक्ट्रॉनिक रिकॉर्ड एक मानकीकृत प्रमाणपत्र (हैश वैल्यू सहित) देने पर न्यायालय में साक्ष्य के रूप में मान्य होता है।",
+    trick_en: "65B → 63 (just subtract 2: 65 − 2 = 63 = Electronic Evidence).",
+    trick_hi: "65B → 63 (बस 2 घट गए! 65 − 2 = 63 = इलेक्ट्रॉनिक साक्ष्य)।"
   },
   {
     id: "mool-bsa-002",
@@ -129,10 +157,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under which section of BSA 2023 is a confession made to a police officer generally inadmissible as evidence?",
     q_hi: "BSA 2023 की किस धारा के अनुसार पुलिस अधिकारी के समक्ष किया गया संस्वीकरण (Confession) साक्ष्य के रूप में अमान्य है?",
     options: ["Section 23", "Section 26(a)", "Section 57", "Section 63"],
+    options_hi: ["धारा 23", "धारा 26(a)", "धारा 57", "धारा 63"],
     answerIndex: 0,
-    note: "BSA Section 23 merges old IEA Sections 25 & 26 (confession to police officer / in police custody inadmissible unless before a Magistrate). Section 26(a) covers Dying Declaration (old IEA 32(1)).",
-    explanation: "Section 23 of BSA 2023 states that no confession made to a police officer shall be proved as against a person accused of any offence, safeguarding against coerced confessions.",
-    trick: "23 = Police ko 'No Confession Free' (25+26 combine hokar 23 ban gaya)."
+    note_en: "BSA Section 23 merges old IEA Sections 25 & 26 (confession to police officer / in police custody inadmissible unless before a Magistrate). Section 26(a) covers Dying Declaration (old IEA 32(1)).",
+    note_hi: "BSA धारा 23 पुरानी साक्ष्य अधिनियम की धारा 25 व 26 को जोड़ती है (पुलिस के समक्ष या अभिरक्षा में संस्वीकरण अमान्य, जब तक मजिस्ट्रेट के सामने न हो)। धारा 26(a) मृत्युकालिक कथन (पुरानी 32(1)) है।",
+    explanation_en: "Section 23 of BSA 2023 states that no confession made to a police officer shall be proved as against a person accused of any offence, safeguarding against coerced confessions.",
+    explanation_hi: "BSA धारा 23 कहती है कि पुलिस अधिकारी के समक्ष किया गया कोई भी इकबालिया बयान आरोपी के खिलाफ साबित नहीं किया जा सकता, जिससे जबरन कबूलनामे से सुरक्षा मिलती है।",
+    trick_en: "23 = Old 25 & 26 merged into 23 ('No Confession Free to Police').",
+    trick_hi: "23 = पुरानी 25+26 मिलकर 23 बन गईं (पुलिस के सामने कबूलनामा अमान्य)!"
   },
 
   // ── IT Act, 2000 ──
@@ -147,10 +179,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "In which landmark Supreme Court judgment was Section 66A of the Information Technology Act, 2000 struck down?",
     q_hi: "सर्वोच्च न्यायालय के किस ऐतिहासिक निर्णय में सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 66A को असंवैधानिक घोषित कर निरस्त किया गया?",
     options: ["K.S. Puttaswamy v. Union of India", "Shreya Singhal v. Union of India", "Navtej Singh Johar v. Union of India", "Maneka Gandhi v. Union of India"],
+    options_hi: ["के.एस. पुट्टस्वामी बनाम भारत संघ", "श्रेया सिंघल बनाम भारत संघ", "नवतेज सिंह जौहर बनाम भारत संघ", "मेनका गांधी बनाम भारत संघ"],
     answerIndex: 1,
-    note: "Shreya Singhal v. Union of India (2015): Section 66A of IT Act 2000 struck down for violating Article 19(1)(a) (Freedom of Speech & Expression).",
-    explanation: "In Shreya Singhal v. Union of India (2015), the Supreme Court struck down Section 66A of the IT Act as vague, overbroad, and violative of Article 19(1)(a).",
-    trick: "66A = Online Speech = Shreya Singhal (S for Speech, S for Shreya)."
+    note_en: "Shreya Singhal v. Union of India (2015): Section 66A of IT Act 2000 struck down for violating Article 19(1)(a) (Freedom of Speech & Expression).",
+    note_hi: "श्रेया सिंघल बनाम भारत संघ (2015): IT अधिनियम 2000 की धारा 66A को अनुच्छेद 19(1)(a) (वाक् और अभिव्यक्ति की स्वतंत्रता) के उल्लंघन में निरस्त किया गया।",
+    explanation_en: "In Shreya Singhal v. Union of India (2015), the Supreme Court struck down Section 66A of the IT Act as vague, overbroad, and violative of Article 19(1)(a).",
+    explanation_hi: "श्रेया सिंघल बनाम भारत संघ (2015) मामले में सुप्रीम कोर्ट ने धारा 66A को अस्पष्ट, अत्यधिक व्यापक और अनुच्छेद 19(1)(a) का उल्लंघन मानते हुए रद्द कर दिया।",
+    trick_en: "66A = Online Speech = Shreya Singhal ('S' for Speech, 'S' for Shreya).",
+    trick_hi: "66A = ऑनलाइन स्पीच (Speech) = श्रेया सिंघल (S से Speech, S से Shreya)।"
   },
   {
     id: "mool-it-002",
@@ -163,10 +199,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Which section of the IT Act, 2000 deals with punishment for 'Identity Theft' (fraudulent use of password, electronic signature, etc.)?",
     q_hi: "आईटी अधिनियम, 2000 की किस धारा में 'पहचान की चोरी' (Identity Theft) के लिए दंड का प्रावधान है?",
     options: ["Section 43", "Section 66C", "Section 66D", "Section 67"],
+    options_hi: ["धारा 43", "धारा 66C", "धारा 66D", "धारा 67"],
     answerIndex: 1,
-    note: "IT Act: Sec 43 = Damage to computer; Sec 66C = Identity theft (up to 3 yrs + ₹1 lakh); Sec 66D = Cheating by personation using computer; Sec 67 = Obscene material.",
-    explanation: "Section 66C punishes fraudulent or dishonest use of another person's electronic signature, password, or unique identification feature with imprisonment up to 3 years and fine up to ₹1 lakh.",
-    trick: "66C = 'C' for Card/Password Chori (Identity Theft). 66D = 'D' for Dhoka (Cheating by personation)."
+    note_en: "IT Act: Sec 43 = Damage to computer; Sec 66C = Identity theft (up to 3 yrs + ₹1 lakh); Sec 66D = Cheating by personation using computer; Sec 67 = Obscene material.",
+    note_hi: "IT अधिनियम: धारा 43 = कंप्यूटर को क्षति; धारा 66C = पहचान चोरी (3 वर्ष तक जेल + ₹1 लाख); धारा 66D = कंप्यूटर द्वारा छद्म रूप से धोखाधड़ी; धारा 67 = अश्लील सामग्री।",
+    explanation_en: "Section 66C punishes fraudulent or dishonest use of another person's electronic signature, password, or unique identification feature with imprisonment up to 3 years and fine up to ₹1 lakh.",
+    explanation_hi: "धारा 66C किसी अन्य के इलेक्ट्रॉनिक हस्ताक्षर, पासवर्ड या विशिष्ट पहचान चिह्न के धोखाधड़ीपूर्ण उपयोग पर 3 वर्ष तक कारावास और ₹1 लाख तक जुर्माने का प्रावधान करती है।",
+    trick_en: "66C = 'C' for Credential/Card Theft (Identity Theft); 66D = 'D' for Deception (Personation).",
+    trick_hi: "66C = 'C' से कार्ड/पासवर्ड चोरी (Identity Theft); 66D = 'D' से धोखा (छद्म ठगी)।"
   },
 
   // ── Traffic (Motor Vehicles Act, 1988 / Amendment 2019) ──
@@ -181,10 +221,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under Section 185 of the Motor Vehicles Act, 1988, what is the permissible Blood Alcohol Content (BAC) limit beyond which driving becomes an offence?",
     q_hi: "मोटर वाहन अधिनियम, 1988 की धारा 185 के अंतर्गत रक्त में अल्कोहल की अधिकतम सीमा क्या है, जिससे अधिक होने पर ड्राइविंग अपराध मानी जाती है?",
     options: ["15 mg per 100 ml", "30 mg per 100 ml", "50 mg per 100 ml", "80 mg per 100 ml"],
+    options_hi: ["15 mg प्रति 100 ml", "30 mg प्रति 100 ml", "50 mg प्रति 100 ml", "80 mg प्रति 100 ml"],
     answerIndex: 1,
-    note: "MV Act 1988 (2019 Amendment): Sec 185 = Drunk driving (>30 mg alcohol/100 ml blood). First offence: ₹10,000 fine / 6 months jail.",
-    explanation: "Section 185 prescribes punishment for driving by a drunken person where alcohol exceeds 30 mg per 100 ml of blood detected by a breath analyser.",
-    trick: "185 = '30' mg in 100 ml (Teen zero = drunk zero tolerance)."
+    note_en: "MV Act 1988 (2019 Amendment): Sec 185 = Drunk driving (>30 mg alcohol/100 ml blood). First offence: ₹10,000 fine / 6 months jail.",
+    note_hi: "मोटर वाहन अधिनियम 1988 (2019 संशोधन): धारा 185 = शराब पीकर ड्राइविंग (>30 mg/100 ml रक्त)। पहली बार: ₹10,000 जुर्माना / 6 माह जेल।",
+    explanation_en: "Section 185 prescribes punishment for driving by a drunken person where alcohol exceeds 30 mg per 100 ml of blood detected by a breath analyser.",
+    explanation_hi: "धारा 185 के अनुसार यदि ब्रेथ एनालाइज़र से जांच में प्रति 100 ml रक्त में 30 mg से अधिक अल्कोहल पाया जाता है, तो ड्राइविंग दंडनीय अपराध है।",
+    trick_en: "Sec 185 = Limit 30 mg/100 ml ('3-0' zero tolerance).",
+    trick_hi: "धारा 185 = 30 mg / 100 ml ('तीन-जीरो' लिमिट याद रखो)।"
   },
   {
     id: "mool-traf-002",
@@ -197,10 +241,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Which section of the Motor Vehicles Act provides legal protection to a 'Good Samaritan' who helps a road accident victim?",
     q_hi: "मोटर वाहन अधिनियम की किस धारा के अंतर्गत सड़क दुर्घटना पीड़ित की मदद करने वाले 'नेक व्यक्ति' (Good Samaritan) को कानूनी सुरक्षा दी गई है?",
     options: ["Section 112", "Section 129", "Section 134A", "Section 194D"],
+    options_hi: ["धारा 112", "धारा 129", "धारा 134A", "धारा 194D"],
     answerIndex: 2,
-    note: "MV Act Sec 134A = Good Samaritan protection (no civil/criminal liability). Sec 129 = Mandatory helmet. Sec 162 = Golden Hour cashless treatment.",
-    explanation: "Section 134A, inserted by the Motor Vehicles (Amendment) Act, 2019, shields Good Samaritans from civil or criminal liability when voluntarily rendering emergency assistance to road accident victims.",
-    trick: "134A = 'A' for Angel (Good Samaritan who saves a life)."
+    note_en: "MV Act Sec 134A = Good Samaritan protection (no civil/criminal liability). Sec 129 = Mandatory helmet. Sec 162 = Golden Hour cashless treatment.",
+    note_hi: "MV अधिनियम धारा 134A = नेक व्यक्ति (Good Samaritan) सुरक्षा (कोई सिविल/आपराधिक दायित्व नहीं)। धारा 129 = हेलमेट अनिवार्य। धारा 162 = गोल्डन ऑवर कैशलेस उपचार।",
+    explanation_en: "Section 134A, inserted by the Motor Vehicles (Amendment) Act, 2019, shields Good Samaritans from civil or criminal liability when voluntarily rendering emergency assistance to road accident victims.",
+    explanation_hi: "मोटर वाहन (संशोधन) अधिनियम, 2019 द्वारा जोड़ी गई धारा 134A दुर्घटना पीड़ितों की स्वेच्छा से मदद करने वाले नेक व्यक्तियों को किसी भी दीवानी या फौजदारी मुकदमे से बचाती है।",
+    trick_en: "134A = 'A' for Angel (Good Samaritan who saves a life).",
+    trick_hi: "134A = 'A' से एंजेल (जान बचाने वाला नेक व्यक्ति / Good Samaritan)।"
   },
 
   // ── Women/Child Laws ──
@@ -215,10 +263,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under Section 2(1)(d) of the POCSO Act, 2012, a 'child' is defined as any person below the age of:",
     q_hi: "पॉक्सो (POCSO) अधिनियम, 2012 की धारा 2(1)(d) के अंतर्गत 'बच्चा' (Child) किसे माना गया है, जिसकी आयु इससे कम हो?",
     options: ["14 years", "16 years", "18 years", "21 years"],
+    options_hi: ["14 वर्ष", "16 वर्ष", "18 वर्ष", "21 वर्ष"],
     answerIndex: 2,
-    note: "POCSO Act 2012: Enforced 14 Nov 2012 (Children's Day). Child = below 18 yrs (Sec 2(1)(d)). Gender-neutral law. Mandatory reporting = Sec 19. Special Court = Sec 28.",
-    explanation: "POCSO Act 2012 defines a child as any person below the age of 18 years, regardless of gender, and mandates child-friendly reporting and trial procedures.",
-    trick: "POCSO = 14 Nov 2012 (Bal Diwas) + Child < 18 years (vote age se neeche = child)."
+    note_en: "POCSO Act 2012: Enforced 14 Nov 2012 (Children's Day). Child = below 18 yrs (Sec 2(1)(d)). Gender-neutral law. Mandatory reporting = Sec 19. Special Court = Sec 28.",
+    note_hi: "POCSO अधिनियम 2012: 14 नवंबर 2012 (बाल दिवस) से लागू। बच्चा = 18 वर्ष से कम (धारा 2(1)(d))। लिंग-तटस्थ कानून। अनिवार्य सूचना = धारा 19। विशेष न्यायालय = धारा 28।",
+    explanation_en: "POCSO Act 2012 defines a child as any person below the age of 18 years, regardless of gender, and mandates child-friendly reporting and trial procedures.",
+    explanation_hi: "POCSO अधिनियम 2012 लिंग के भेदभाव के बिना 18 वर्ष से कम आयु के प्रत्येक व्यक्ति को 'बच्चा' मानता है और बाल-अनुकूल जांच व सुनवाई का निर्देश देता है।",
+    trick_en: "POCSO = Enforced on Children's Day (14 Nov 2012) + Child < 18 yrs (below voting age).",
+    trick_hi: "POCSO = बाल दिवस (14 नवंबर 2012) + 18 वर्ष से कम (मतदान उम्र से नीचे = बच्चा)।"
   },
   {
     id: "mool-wc-002",
@@ -231,10 +283,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under Section 3 of the Dowry Prohibition Act, 1961, what is the minimum imprisonment for giving or taking dowry?",
     q_hi: "दहेज प्रतिषेध अधिनियम, 1961 की धारा 3 के अंतर्गत दहेज देने या लेने पर न्यूनतम कितनी सजा निर्धारित है?",
     options: ["1 year", "3 years", "5 years", "7 years"],
+    options_hi: ["1 वर्ष", "3 वर्ष", "5 वर्ष", "7 वर्ष"],
     answerIndex: 2,
-    note: "Dowry Prohibition Act 1961 (enforced 1 July 1961): Sec 3 = Giving/taking dowry (min 5 yrs + ₹15,000 or dowry value). Sec 4 = Demanding dowry (6 months–2 yrs).",
-    explanation: "Section 3 of the Dowry Prohibition Act, 1961 prescribes a minimum imprisonment of 5 years and a fine of not less than ₹15,000 or the amount of the value of dowry, whichever is more.",
-    trick: "Dowry Sec 3 = 5 fingers (min 5 years jail) + ₹15k fine."
+    note_en: "Dowry Prohibition Act 1961 (enforced 1 July 1961): Sec 3 = Giving/taking dowry (min 5 yrs + ₹15,000 or dowry value). Sec 4 = Demanding dowry (6 months–2 yrs).",
+    note_hi: "दहेज प्रतिषेध अधिनियम 1961 (1 जुलाई 1961 से लागू): धारा 3 = दहेज देना/लेना (न्यूनतम 5 वर्ष + ₹15,000 या दहेज मूल्य)। धारा 4 = दहेज मांगना (6 माह–2 वर्ष)।",
+    explanation_en: "Section 3 of the Dowry Prohibition Act, 1961 prescribes a minimum imprisonment of 5 years and a fine of not less than ₹15,000 or the amount of the value of dowry, whichever is more.",
+    explanation_hi: "दहेज प्रतिषेध अधिनियम 1961 की धारा 3 में दहेज देने या लेने पर न्यूनतम 5 वर्ष का कारावास और ₹15,000 या दहेज की राशि (जो अधिक हो) का जुर्माना निर्धारित है।",
+    trick_en: "Dowry Sec 3 = 5 fingers (minimum 5 yrs jail) + ₹15k fine.",
+    trick_hi: "दहेज धारा 3 = हाथ की 5 उंगली (न्यूनतम 5 साल जेल) + ₹15,000 जुर्माना।"
   },
 
   // ── Land Laws ──
@@ -249,10 +305,14 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "On which date did the Uttar Pradesh Revenue Code, 2006 come into full force across UP?",
     q_hi: "उत्तर प्रदेश राजस्व संहिता, 2006 पूरे प्रदेश में पूर्ण रूप से किस तिथि को लागू हुई थी?",
     options: ["15 August 2012", "11 February 2016", "1 July 2017", "26 January 2019"],
+    options_hi: ["15 अगस्त 2012", "11 फरवरी 2016", "1 जुलाई 2017", "26 जनवरी 2019"],
     answerIndex: 1,
-    note: "UP Revenue Code 2006 replaced UPZALR Act 1950 and came into full force on 11 Feb 2016. Sec 34 = Mutation (dakhil-kharij); Sec 116 = Division of holding (batwara).",
-    explanation: "The UP Revenue Code, 2006 consolidated and simplified UP land revenue laws and came into full force on 11 February 2016 (Section 1 became effective on 18 Dec 2015).",
-    trick: "UPRC 2006 → 10 saal baad lagu = 2016 (11 Feb 2016)."
+    note_en: "UP Revenue Code 2006 replaced UPZALR Act 1950 and came into full force on 11 Feb 2016. Sec 34 = Mutation (dakhil-kharij); Sec 116 = Division of holding (batwara).",
+    note_hi: "UP राजस्व संहिता 2006 ने UP जमींदारी उन्मूलन अधिनियम 1950 का स्थान लिया और 11 फरवरी 2016 से पूर्ण लागू हुई। धारा 34 = नामांतरण (दाखिल-खारिज); धारा 116 = जोत विभाजन (बंटवारा)।",
+    explanation_en: "The UP Revenue Code, 2006 consolidated and simplified UP land revenue laws and came into full force on 11 February 2016 (Section 1 became effective on 18 Dec 2015).",
+    explanation_hi: "उत्तर प्रदेश राजस्व संहिता 2006 ने राज्य के भूमि राजस्व कानूनों को समेकित किया और 11 फरवरी 2016 से पूर्ण रूप से लागू हुई (धारा 1: 18 दिसंबर 2015 से)।",
+    trick_en: "UPRC 2006 → enforced 10 years later in 2016 (11 Feb 2016).",
+    trick_hi: "UP राजस्व संहिता 2006 → ठीक 10 साल बाद लागू = 11 फरवरी 2016।"
   },
   {
     id: "mool-land-002",
@@ -265,9 +325,13 @@ window.UPSI_DATA_BANK.moolvidhi = [
     q_en: "Under the Land Acquisition Act, 2013 (RFCTLARR), prior consent of what percentage of affected families is required for acquisition by private companies?",
     q_hi: "भूमि अधिग्रहण अधिनियम, 2013 (RFCTLARR) के तहत निजी कंपनियों द्वारा अधिग्रहण के लिए कितने प्रतिशत प्रभावित परिवारों की सहमति आवश्यक है?",
     options: ["50%", "60%", "70%", "80%"],
+    options_hi: ["50%", "60%", "70%", "80%"],
     answerIndex: 3,
-    note: "RFCTLARR Act 2013 (effective 1 Jan 2014): Consent = 80% for Private Companies, 70% for PPP projects. Social Impact Assessment (SIA) under Section 4.",
-    explanation: "Section 2(2) of the RFCTLARR Act, 2013 mandates prior consent of at least 80% of affected families for private company projects and 70% for Public-Private Partnership (PPP) projects.",
-    trick: "Private = 80% (P se bada 80), PPP = 70% (ek step kam 70)."
+    note_en: "RFCTLARR Act 2013 (effective 1 Jan 2014): Consent = 80% for Private Companies, 70% for PPP projects. Social Impact Assessment (SIA) under Section 4.",
+    note_hi: "RFCTLARR अधिनियम 2013 (1 जनवरी 2014 से लागू): सहमति = निजी कंपनियों हेतु 80%, PPP परियोजनाओं हेतु 70%। धारा 4 में सामाजिक प्रभाव आकलन (SIA)।",
+    explanation_en: "Section 2(2) of the RFCTLARR Act, 2013 mandates prior consent of at least 80% of affected families for private company projects and 70% for Public-Private Partnership (PPP) projects.",
+    explanation_hi: "अधिनियम 2013 की धारा 2(2) के अनुसार निजी कंपनियों के प्रोजेक्ट के लिए कम से कम 80% और PPP प्रोजेक्ट के लिए 70% प्रभावित परिवारों की पूर्व सहमति अनिवार्य है।",
+    trick_en: "Private = 80% (higher threshold), PPP = 70% (one step lower).",
+    trick_hi: "प्राइवेट = 80% (ज़्यादा बड़ा), PPP = 70% (एक कदम कम)।"
   }
 ];
