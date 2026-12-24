@@ -1,8 +1,8 @@
 {
-  "name": "UPSI 2026 Current Affairs Arena",
-  "short_name": "UPSI Arena",
-  "description": "Listen-first Hinglish current affairs and bilingual UPSI MCQ practice.",
-  "start_url": "./",
+  "name": "UPSI 2026 GS & Law Practice Hub",
+  "short_name": "UPSI 2026 Hub",
+  "description": "Multi-subject UPSI 2026 GS & Law Practice Hub with Hinglish voice briefings, bilingual MCQs, notes, tricks, 40Q combine mock tests, PYQ vault, and Red Zone revision.",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#020B2B",

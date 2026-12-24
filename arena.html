@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#020B2B">
+  <meta name="description" content="Universal UPSI 2026 Practice Arena with Hinglish voice briefing, Start Gate, Bilingual MCQs, Notes, Tricks, Timer, Resume & Red Zone.">
+  <title>Arena — UPSI 2026 GS &amp; Law Practice Hub</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app" id="arenaApp">
+    <header class="hero">
+      <div class="hero-brand">
+        <img class="hero-logo" src="./up-police-logo.png" alt="UP Police emblem" onerror="this.style.display='none'">
+        <div class="hero-copy">
+          <div class="eyebrow" id="arenaEyebrow">UPSI 2026 Hub</div>
+          <h1 id="arenaTitle">UPSI Practice Arena</h1>
+          <p class="subtitle" id="arenaSubtitle">Suno Pehle, Fir MCQ Lagao</p>
+        </div>
+      </div>
+      <div class="motivation">
+        <span class="hindi">मेहनत ही सफलता की कुंजी है</span>
+        <span class="english">Dream Big... Work Hard...</span>
+        <span id="arenaHeroCompleteBadge" class="badge done-badge hidden" style="margin-left:8px;vertical-align:middle">✓ ARENA COMPLETED</span>
+      </div>
+      <div class="hero-row">
+        <div class="hero-actions">
+          <a class="back-hub" href="./index.html">← All 7 Arenas</a>
+          <button class="countdown" id="countdown" type="button" title="Click to set your exam date">UPSI 2026 • Target Date</button>
+        </div>
+        <div class="hero-actions">
+          <button class="btn primary small" id="arenaCompleteBtn" type="button">○ Mark Arena Completed</button>
+          <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle color theme">☾ Theme</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="stats" aria-label="Arena stats">
+      <div class="stat"><strong id="attemptedStat">0/0</strong><span>Arena Solved</span></div>
+      <div class="stat green"><strong id="accuracyStat">0%</strong><span>Overall Accuracy</span></div>
+      <div class="stat"><strong id="streakStat">0</strong><span>Daily Streak</span></div>
+      <div class="stat red"><strong id="vaultStat">0</strong><span>Total Red Zone</span></div>
+    </section>
+
+    <section class="panel" aria-label="Sub-tabs, topics, and modes">
+      <!-- Internal Sub-Tabs (shown for History|UP Special, Physics|Chemistry|Biology, Combine Test|PYQ Vault) -->
+      <div class="subtabs hidden" id="subTabsContainer" role="tablist" aria-label="Arena sub-sections"></div>
+
+      <span class="filter-label" id="filterSectionLabel">SECTIONS / TOPICS</span>
+      <div class="category-scroller">
+        <button class="category-arrow" id="categoryLeft" type="button" aria-label="Scroll categories left">◀</button>
+        <div class="chips" id="categoryChips" aria-label="Topic filters"></div>
+        <button class="category-arrow" id="categoryRight" type="button" aria-label="Scroll categories right">▶</button>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Arena practice modes">
+        <button class="tab active" data-mode="listen" role="tab" aria-selected="true">
+          1. Listen<small>Hinglish Briefing</small>
+        </button>
+        <button class="tab" data-mode="practice" role="tab" aria-selected="false">
+          2. Practice<small>Start Gate &amp; MCQ</small>
+        </button>
+        <button class="tab" data-mode="notes" role="tab" aria-selected="false">
+          3. Notes<small>Quick Revision</small>
+        </button>
+        <button class="tab redzone-tab" data-mode="redzone" role="tab" aria-selected="false">
+          4. Red Zone<small id="redZoneTabCount">0 Wrong</small>
+        </button>
+      </div>
+    </section>
+
+    <!-- Mode 1: Listen Briefing -->
+    <section id="listenView" class="mode-view active">
+      <div class="section-title">
+        <h2>🎧 Hinglish Voice Briefing</h2>
+        <span id="listenCount"></span>
+      </div>
+      <div class="audio-bar" aria-label="Voice controls">
+        <button class="btn primary" id="playAll" type="button">▶ Play All Briefing</button>
+        <button class="btn" id="pauseResume" type="button">Ⅱ Pause / Resume</button>
+        <button class="btn" id="stopSpeech" type="button">■ Stop</button>
+        <select id="speedSelect" aria-label="Voice speed">
+          <option value="0.8">0.8x Speed</option>
+          <option value="0.98" selected>0.98x Natural</option>
+          <option value="1">1.0x Speed</option>
+          <option value="1.25">1.25x Speed</option>
+          <option value="1.5">1.5x Speed</option>
+        </select>
+        <div class="voice-field">
+          <label for="voiceSelect">VOICE SELECTOR • Female Indian voice recommended (Pitch 1.05 • Rate 0.98)</label>
+          <select id="voiceSelect" aria-label="Select reading voice">
+            <option value="">Loading available voices...</option>
+          </select>
+        </div>
+      </div>
+      <div class="card-grid-2" id="newsList"></div>
+      <button class="btn primary start-quiz-full" id="startQuizFromListen" type="button">Proceed to Start Gate &amp; Bilingual MCQs →</button>
+    </section>
+
+    <!-- Mode 2: Practice (Start Gate + Timer + Resume + Bilingual MCQs) -->
+    <section id="practiceView" class="mode-view">
+      <div class="section-title">
+        <h2>📝 Bilingual MCQ Arena</h2>
+        <span id="practiceCount"></span>
+      </div>
+      <div id="practiceContainer"></div>
+    </section>
+
+    <!-- Mode 3: Quick Revision Notes & Tricks -->
+    <section id="notesView" class="mode-view">
+      <div class="section-title">
+        <h2>📌 Concise Revision Notes &amp; Tricks</h2>
+        <span id="notesCount"></span>
+      </div>
+      <div class="card-grid-2" id="notesList"></div>
+    </section>
+
+    <!-- Mode 4: Red Zone (Wrong Answers Vault) -->
+    <section id="redzoneView" class="mode-view">
+      <div class="section-title">
+        <h2>🔴 Red Zone (Wrong Vault)</h2>
+        <span id="redZoneSubtitle">Answer correctly once to remove</span>
+      </div>
+      <div class="subtabs" id="redZoneScopeWrap" style="margin-bottom:10px">
+        <button class="subtab active" type="button" data-rz-scope="arena">This Arena Only</button>
+        <button class="subtab" type="button" data-rz-scope="all">All Arenas Red Zone</button>
+      </div>
+      <div class="card-grid-2" id="redZoneList"></div>
+    </section>
+
+    <section class="panel" aria-label="Backup and Utilities">
+      <div class="section-title" style="margin-top:0">
+        <h2>Backup &amp; Utilities</h2>
+        <span>Export/Import JSON progress safely</span>
+      </div>
+      <div class="utility">
+        <button class="btn" id="exportBtn" type="button">↓ Export JSON Backup</button>
+        <button class="btn" id="importBtn" type="button">↑ Import JSON Backup</button>
+        <button class="btn ghost-danger danger-slot" id="resetBtn" type="button">Reset All Progress</button>
+        <input id="importFile" type="file" accept="application/json" class="hidden">
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Modular Subject Data Files -->
+  <script src="./data/moolvidhi.js"></script>
+  <script src="./data/polity.js"></script>
+  <script src="./data/history-up.js"></script>
+  <script src="./data/geography.js"></script>
+  <script src="./data/economy.js"></script>
+  <script src="./data/science.js"></script>
+  <script src="./data/tests-pyq.js"></script>
+  <!-- Shared Hub & Voice Engine -->
+  <script src="./app.js"></script>
+</body>
+</html>
